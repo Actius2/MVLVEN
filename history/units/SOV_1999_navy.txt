@@ -1,0 +1,58 @@
+﻿
+units = {
+
+	##### ソビエト太平洋艦隊 #####
+	fleet = {
+		name = "太平洋艦隊" 
+		naval_base = 13238 
+		task_force = {
+			name = "第一船団" 
+			location = 13238 
+			ship = { name = "SOV ソビエツキー・ソユーズ" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = SOV version_name = "Yamato Class" } } }
+			ship = { name = "SOV キーロフ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+			ship = { name = "SOV カリーニン" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+			ship = { name = "SOV ユーリ・アンドロポフ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+		}				
+		task_force = {
+			name = "第二船団" 
+			location = 13238 
+			ship = { name = "SOV ソビエツカヤ・ベロルーシヤ" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = SOV version_name = "Yamato Class" } } }
+			ship = { name = "SOV フルンゼ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+			ship = { name = "SOV スヴェルドロフ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+			ship = { name = "SOV ロシア" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+		}				
+		task_force = {
+			name = "第三船団" 
+			location = 13238 
+			ship = { name = "SOV スターリングラード" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = SOV version_name = "Kongo Class" } } }
+			ship = { name = "SOV モスクワ" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = SOV version_name = "Kongo Class" } } }
+			ship = { name = "SOV クロンシュタット" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = SOV version_name = "Kongo Class" } } }
+			ship = { name = "SOV ジェルジンスキー" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+			ship = { name = "SOV ジダーノフ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+			ship = { name = "SOV ジェレスニャコフ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = SOV version_name = "Mogami Class"} } }
+		}				
+		task_force = {
+			name = "第四船団" 
+			location = 13238 
+			#スラヴァ級
+			ship = { name = "SOV スラヴァ" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = SOV version_name = "Sendai Class" } } }
+			ship = { name = "SOV アドミラル・フロタ・ロボフ" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = SOV version_name = "Sendai Class" } } }
+			ship = { name = "SOV チェルヴォナ・ウクライナ" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = SOV version_name = "Sendai Class" } } }
+			ship = { name = "SOV コムソモーレツ" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = SOV version_name = "Sendai Class" } } }
+			#ウダロイ級
+			ship = { name = "SOV アドミラル・ザハロフ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV アドミラル・スピリドノフ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV アドミラル・トリブル" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }	
+			ship = { name = "SOV マルシャル・シャポシニコフ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV アドミラル・ヴィノグラドフ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV アドミラル・パンテレーエフ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			#ソヴレメンヌイ級
+			ship = { name = "SOV オスモトリーテリヌイ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }		
+			ship = { name = "SOV ボエヴォイ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV ストーイキイ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV ブールヌイ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV ブィーストルイ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+			ship = { name = "SOV ベズボヤーズネンヌイ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = SOV version_name = "Fubuki Class" } } }
+		}				
+	}
+} 

@@ -1,0 +1,177 @@
+﻿MVLV_ARM_01 = {
+	name = "戦車師団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"medium_armor"
+		
+	}
+	fallback_name = "第%d戦車師団"
+}
+
+MVLV_ARM_02 = {
+	name = "戦車旅団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"medium_armor"
+		
+	}
+	fallback_name = "第%d戦車旅団"
+}
+
+MVLV_INF_01 = {
+	name = "歩兵師団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"infantry"
+	}
+	fallback_name = "第%d歩兵師団"
+}
+
+MVLV_INF_02 = {
+	name = "歩兵旅団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"infantry"
+	}
+	fallback_name = "第%d歩兵旅団"
+}
+###
+MVLV_INF_03 = {
+	name = "步兵旅"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"infantry"
+	}
+	fallback_name = "第%d步兵旅"
+}
+
+MVLV_INF_04 = {
+	name = "轻装旅"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"infantry"
+	}
+	fallback_name = "第%d轻装旅"
+}
+##
+MVLV_TSF_01 = {
+	name = "戦術機師団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"MVLV_tsf_battalion"
+	}
+	fallback_name = "第%d戦術機師団"
+}
+
+MVLV_TSF_02 = {
+	name = "戦術機旅団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"MVLV_tsf_battalion"
+	}
+	fallback_name = "第%d戦術機旅団"
+}
+
+MVLV_PAR_01 = {
+	name = "軌道降下兵団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"paratrooper"
+	}
+	fallback_name = "第%d軌道降下兵団"
+}
+
+MVLV_TSA_01 = {
+	name = "戦術攻撃機師団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"MVLV_tsa_battalion"
+	}
+	fallback_name = "第%d戦術攻撃機師団"
+}
+
+MVLV_TSA_02 = {
+	name = "戦術攻撃機旅団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"MVLV_tsa_battalion"
+	}
+	fallback_name = "第%d戦術攻撃機旅団"
+}
+
+MVLV_ASA_01 = {
+	name = "強襲攻撃機師団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"MVLV_tsa_battalion"
+	}
+	fallback_name = "第%d強襲攻撃機師団"
+}
+
+MVLV_ASA_02 = {
+	name = "強襲攻撃機旅団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"MVLV_tsa_battalion"
+	}
+	fallback_name = "第%d強襲攻撃機旅団"
+}
+
+MVLV_GUNSHIP_01 = {
+	name = "強襲ヘリ師団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"light_armor"
+	}
+	fallback_name = "第%d強襲ヘリ師団"
+}
+
+MVLV_JEG_01 = {
+	name = "斯衛師団"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"mountaineers"
+	}
+	fallback_name = "第%d斯衛師団"
+}
+
+MVLV_JEG_02 = {
+	name = "斯衛連隊"
+	can_use = {
+		always = yes
+	}
+	division_types = {
+		"mountaineers"
+	}
+	fallback_name = "第%d斯衛連隊"
+}

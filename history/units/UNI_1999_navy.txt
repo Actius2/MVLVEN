@@ -1,0 +1,274 @@
+﻿
+units = {
+
+	####### NAVAL UNITS #######
+	##### ATRANTIC FLEET #####
+	fleet = {
+		name = "大西洋方面総軍第一艦隊"
+		naval_base = 3878
+		task_force = {				
+			name = "第一戦隊"
+			location = 3878
+			ship = { name = "USS ウィスコンシン" pride_of_the_fleet = yes definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class"} } }
+			ship = { name = "HMS キング・ジョージ5世" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class"} } }
+			ship = { name = "HMS デューク・オブ・ヨーク" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class"} } }
+		}
+		task_force = {
+			name = "第七戦隊" 
+			location = 3878
+			ship = { name = "USS デ・モイン" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = UNI version_name = "Mogami Class"} } }
+			ship = { name = "USS セイラム" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = UNI version_name = "Mogami Class"} } }
+			ship = { name = "USS ダラス" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = UNI version_name = "Mogami Class"} } }
+			ship = { name = "USS ニューポート・ニューズ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = UNI version_name = "Mogami Class"} } }
+		}
+		task_force = {
+			name = "第八戦隊" 
+			location = 3878
+			ship = { name = "USS ウースター" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = UNI version_name = "Mogami Class" } } }
+			ship = { name = "USS ロアノーク" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = UNI version_name = "Mogami Class" } } }
+		}
+		task_force = {
+			name = "第一戦隊"
+			location = 3878
+			#Flagship
+			ship = { name = "USS ヴィンセンス" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = UNI version_name = "Sendai Class" } } }
+			#第一駆逐隊
+			ship = { name = "USS ウィリアム・V・プラット" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS ダールグレン" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS マハン" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS キング" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			#第六駆逐隊
+			ship = { name = "USS クーンツ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS マクドノー" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS ルース" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS ファラガット" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			#第十一駆逐隊
+			ship = { name = "USS ウィルキンソン" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "USS ウィリス・A・リー" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "USS ジョン・S・マッケーン" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "USS ミッチャー" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+		}
+		task_force = {
+			name = "第五戦隊"
+			location = 3878
+			#Flagship
+			ship = { name = "IJN 矢矧" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = UNI version_name = "Sendai Class"} } }
+			#第四駆逐隊
+			ship = { name = "IJN 初雪" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "IJN 白雪" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "IJN 峰雪" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "IJN 浜雪" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			#第九駆逐隊
+			ship = { name = "IJN 磯雪" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "IJN 沢霧" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "IJN 朝霧" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "IJN 浜霧" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			#第十五駆逐隊
+			ship = { name = "IJN 夕霧" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "IJN 海霧" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "IJN 島雪" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "IJN 松雪" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+		}
+	}
+	
+	##### 第二艦隊 #####
+	fleet = {
+		name = "大西洋方面総軍第二艦隊"
+		task_force = {
+			name = "第四戦隊" 
+			location = 4180
+			ship = { name = "USS アラスカ" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = UNI version_name = "Kongo Class" } } }
+			ship = { name = "USS グアム" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = UNI version_name = "Kongo Class" } } }
+			ship = { name = "USS ハワイ" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = UNI version_name = "Kongo Class" } } }
+			ship = { name = "USS フィリピンズ" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = UNI version_name = "Kongo Class" } } }
+			ship = { name = "USS プエルトリコ" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = UNI version_name = "Kongo Class" } } }
+			ship = { name = "USS サモア" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = UNI version_name = "Kongo Class" } } }
+		}
+		task_force = {
+			name = "第五戦隊" 
+			base = 4180
+			location = 4180
+			ship = { name = "USS ペンサコーラ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }
+			ship = { name = "USS ソルトレイクシティー" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }
+		}
+		task_force = {
+			name = "第二水雷戦隊"
+			location = 4180
+			#Flagship
+			ship = { name = "USS ゲティスバーグ" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = UNI version_name = "Sendai Class" } } }
+			#第二駆逐隊
+			ship = { name = "USS クロード・V・リケッツ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ローレンス" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ジョン・キング" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS チャールズ・F・アダムズ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			#第七駆逐隊
+			ship = { name = "USS パーソンズ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }		
+			ship = { name = "USS サマーズ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ディケーター" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ジョン・ポール・ジョーンズ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			#第十二駆逐隊
+			ship = { name = "IJN 朝霜" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }		
+			ship = { name = "IJN 沖波" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }
+			ship = { name = "IJN 天津風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }
+			ship = { name = "IJN 漣" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }
+		}
+		task_force = {
+			name = "第四水雷戦隊"
+			location = 4180
+			#Flagship
+			ship = { name = "USS ヨークタウン" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = UNI version_name = "Sendai Class" } } }
+			#第十七駆逐隊
+			ship = { name = "IJN 鈴波" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "IJN 旭日" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS カニンガム" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			ship = { name = "USS ジョセフ・ストラウス" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class"} } }
+			#第十駆逐隊
+			ship = { name = "USS バークレイ" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }		
+			ship = { name = "USS ブキャナン" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "HMAS シドニー" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "HMAS ホバート" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			#第七駆逐隊
+			ship = { name = "USS オーレック" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }		
+			ship = { name = "USS ブリンクレイ・バス" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ステイッケル" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS オヘーア" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+		}
+	}
+	
+	##### 国連太平洋艦隊 #####
+	fleet = {
+		name = "極東国連軍艦隊"
+		naval_base = 7169
+		task_force = {
+			name = "第二戦隊"
+			location = 7169
+			ship = { name = "USS ニュージャージー" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class"} } }
+			ship = { name = "USS アイオワ" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class"} } }
+			ship = { name = "USS ミズーリ" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class" } } }
+			ship = { name = "USS イリノイ" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class" } } }
+			ship = { name = "USS ケンタッキー" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class" } } }
+		}
+		task_force = {
+			name = "第六戦隊" 
+			location = 7169
+			ship = { name = "USS ポートランド" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }
+			ship = { name = "USS インディアナポリス" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }
+		}
+		task_force = {
+			name = "第三水雷戦隊"
+			location = 7169
+			#Flagship
+			ship = { name = "USS ロングビーチ" definition = light_cruiser equipment = { ship_hull_cruiser_1 = { amount = 1 owner = UNI version_name = "Sendai Class" } } }
+			#第二駆逐隊
+			ship = { name = "USS フェクテラー" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ダメイト" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS フォレスト・ロイアル" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ホーキンス" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			#第七駆逐隊
+			ship = { name = "USS ダンカン" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }		
+			ship = { name = "USS ヘンリー・W・タッカー" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ロジャース" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS パーキンス" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			#第十二駆逐隊
+			ship = { name = "USS ヴェゾール" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }		
+			ship = { name = "USS リアリー" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }
+			ship = { name = "USS ダイス" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }
+			ship = { name = "USS ボーデロン" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }
+			#第二駆逐隊
+			ship = { name = "USS ファース" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ニューマン・K・ペリー" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS フロイド・B・パークス" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "USS ジョン・R・クレイグ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+		}
+		task_force = {
+			name = "第一潜水戦隊" 
+			location = 7169
+			#第一潜水隊
+			ship = { name = "USS ピン" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS ダラドー" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS カンバー" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			#第三潜水隊
+			ship = { name = "USS パンサー" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS ティブロン" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS バラクーダ" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			#第五潜水隊
+			ship = { name = "USS バス" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "USS ボニタ" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "USS ニードルフィッシュ" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+		}
+		task_force = {
+			name = "第二潜水戦隊"
+			location = 7169
+			#第二潜水隊
+			ship = { name = "USS ユニ" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS ウルフフィッシュ" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS ホワイティング" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			#第四潜水隊
+			ship = { name = "USS ピカレル" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS グレナディア" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			ship = { name = "USS ウルア" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = UNI version_name = "Ro-26 Class" } } }
+			#第六潜水隊
+			ship = { name = "USS ウォールラス" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "USS アンバージャック" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "USS ヴォラドア" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+		}
+	}
+
+	##### 国連地中海艦隊 #####
+	fleet = {
+		name = "地中海方面総軍艦隊"
+		naval_base = 4076
+		task_force = {
+			name = "第二戦隊"
+			location = 4076
+			ship = { name = "FS クレマンソー" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class" } } }
+			ship = { name = "FS リシュリュー" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class" } } }
+			ship = { name = "FS ジャン・バール" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI version_name = "Yamato Class" } } }
+			ship = { name = "MMI イタリア" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI  version_name = "Yamato Class" } } }
+			ship = { name = "MMI ヴィットリオ・ヴェネト" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = UNI  version_name = "Yamato Class" } } }
+		}
+		task_force = {
+			name = "第七戦隊" 
+			location = 4076
+			ship = { name = "FGS ベルリン" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }
+			ship = { name = "FGS ケルン" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }
+		}
+		task_force = {
+			name = "第三水雷戦隊"
+			location = 4076
+			#Flagship
+			ship = { name = "FS セーヌ" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Katori Class" } } }
+			#
+			ship = { name = "HMAS ダーウィン" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "INS ムンバイ" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }		
+			ship = { name = "SNG シンガポール" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "HS アテネ" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			#
+			ship = { name = "HNLMS アムステルダム" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }		
+			ship = { name = "FNS ヘルシンキ" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }		
+			ship = { name = "BNS ブリュッセル" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "SPS マドリード" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			#
+			ship = { name = "NRP リスボン" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class" } } }
+			ship = { name = "KD クアラルンプール" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+			ship = { name = "ROS ブカレスト" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }	
+			ship = { name = "UMS ラングーン" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			#
+			ship = { name = "ARA ブエノスアイレス" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "BRP マニラ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "BRP レイテ" definition = destroyer equipment = { ship_hull_light_1 = {amount = 1 owner = UNI version_name = "Fubuki Class" } } }
+			ship = { name = "INS デリー" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = UNI version_name = "Kagero Class"} } }
+		}
+		task_force = {
+			name = "輸送潜水戦隊" 
+			location = 4076 
+			#タイフーン型
+			ship = { name = "SOV ドミートリー・ドンスコイ" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "SOV ウラジミール・モノマフ" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "SOV シンビルスク" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "SOV セヴァストポリ" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "SOV アルハンゲリスク" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+			ship = { name = "SOV セヴェルスターリ" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = UNI version_name = "A1/B1 Class" } } }
+		}
+	}
+}
