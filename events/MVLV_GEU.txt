@@ -7,7 +7,7 @@ country_event = {
 	option = {
 		name = mvlv_geu.1.a
 		GEU = {
-			load_oob = GEU_back
+			# load_oob = GEU_back  (file does not exist)
 		}
 	}
 }

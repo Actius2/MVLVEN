@@ -246,7 +246,11 @@ shared_focus = {
 	icon = GFX_goal_generic_national_unity
 	x = 2
 	y = 0
-	relative_position_id = common_adopt_powered_suits
+	offset = {
+		x = 35
+		y = 0
+		trigger = { NOT = { OR = { tag = JAP tag = OSE } } }
+	}
 	cancel_if_invalid = yes
 	cost = 10
 	completion_reward = {

@@ -401,6 +401,8 @@
 # UNI_Jumping_unit_improvement_desc:0 "跳躍ユニットはロケットエンジンとジェットエンジンを単一ユニットとして複合したハイブリッドエンジンである。"
  UNI_Manipulator_improvement:0 "Manipulator Improvement"
  UNI_Manipulator_improvement_desc:0 "Manipulator improvements would improve the deployment speed of sluggish TSFs."
+ UNI_Carrying_ammunition_increase:0 "Increased Ammunition Carriage"
+ UNI_Carrying_ammunition_increase_desc:0 "Improved manipulators let TSFs carry more ammunition into battle."
 
  tsf_sub_weapons_equipment_1:0 "Rheinmetall Mk-57 squadron support guns."
  tsf_sub_weapons_equipment_1_short:0 "Mk-57 squadron support artillery"

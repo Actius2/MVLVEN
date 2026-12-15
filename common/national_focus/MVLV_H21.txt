@@ -29,7 +29,7 @@ focus_tree = {
 		cost = 8
 
 		completion_reward = { 
-			load_oob = H21_yokohama2
+			# load_oob = H21_yokohama2  (file does not exist)
 			add_timed_idea =  { 
 				idea = H21_sado
 				days = 50

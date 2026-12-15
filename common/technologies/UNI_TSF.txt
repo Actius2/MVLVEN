@@ -9,7 +9,7 @@ technologies = {
 		start_year = 1970
 #完了したらどうなるか#
 		on_research_complete = {
-			hidden_effect = { load_oob = "unlock_tsf" }
+			hidden_effect = { }  # removed: load_oob of missing file unlock_tsf
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
 		}
 
@@ -2390,7 +2390,7 @@ generic_F-35 = { enable_equipments = { tsf_equipment_F-35 }
 		ai_will_do = { factor = 1 }
 	}
 	
-	UNI_Manipulator_improvement = {
+	UNI_Carrying_ammunition_increase = {
 
 		research_cost = 1
 		start_year = 1990
@@ -2409,7 +2409,7 @@ generic_F-35 = { enable_equipments = { tsf_equipment_F-35 }
 
 		path = { leads_to_tech = generic_A-12 research_cost_coeff = 1 }
 
-		folder = { name = UNI_tsf_folder position = { x = -6 y = 8 } }
+		folder = { name = UNI_tsf_folder position = { x = -6 y = 10 } }
 		categories = { MVLV_tsf_tech }
 		ai_will_do = { factor = 1 }
 	}	

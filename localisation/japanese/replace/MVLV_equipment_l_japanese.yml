@@ -464,6 +464,8 @@
  UNI_Jumping_unit_improvement_desc:0 "跳躍ユニットはロケットエンジンとジェットエンジンを単一ユニットとして複合したハイブリッドエンジンである。"
  UNI_Manipulator_improvement:0 "マニピュレータ改良"
  UNI_Manipulator_improvement_desc:0 "マニピュレータの改良によって、鈍重な攻撃機の展開速度の向上が図れるだろう。"
+ UNI_Carrying_ammunition_increase:0 "携行弾数増加"
+ UNI_Carrying_ammunition_increase_desc:0 "マニピュレータの改良により、携行できる弾薬が増加する。"
 
  tsf_sub_weapons_equipment_1:0 "ラインメイタル Mk-57中隊支援砲"
  tsf_sub_weapons_equipment_1_short:0 "Mk-57中隊支援砲"

@@ -8,7 +8,7 @@ technologies = {
 		#完了したらどうなるか#
 		on_research_complete = {
 			hidden_effect = {
-				load_oob = "unlock_xg"
+				# load_oob = "unlock_xg"  (file does not exist)
 			}
 		}
 		#どれに繋がるか#

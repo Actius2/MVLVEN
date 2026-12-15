@@ -467,6 +467,8 @@
  UNI_Jumping_unit_improvement_desc:0 "跳跃单元是火箭发动机和喷气发动机作为单一单元复合的混合动力发动机。"
  UNI_Manipulator_improvement:0 "机械臂改良"
  UNI_Manipulator_improvement_desc:0 "通过改良机械臂，可以提高笨重攻击机的展开速度。"
+ UNI_Carrying_ammunition_increase:0 "携弹量增加"
+ UNI_Carrying_ammunition_increase_desc:0 "改良后的机械臂可以携带更多弹药。"
 
  tsf_sub_weapons_equipment_1:0 "Mk-57中队支援炮"
  tsf_sub_weapons_equipment_1_short:0 "Mk-57中队支援炮"

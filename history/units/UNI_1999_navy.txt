@@ -74,6 +74,7 @@ units = {
 	##### 第二艦隊 #####
 	fleet = {
 		name = "大西洋方面総軍第二艦隊"
+		naval_base = 4180
 		task_force = {
 			name = "第四戦隊" 
 			location = 4180
@@ -86,7 +87,6 @@ units = {
 		}
 		task_force = {
 			name = "第五戦隊" 
-			base = 4180
 			location = 4180
 			ship = { name = "USS ペンサコーラ" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }
 			ship = { name = "USS ソルトレイクシティー" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = UNI version_name = "Mogami Class" } } }

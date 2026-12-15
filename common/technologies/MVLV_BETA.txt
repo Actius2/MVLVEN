@@ -27,7 +27,7 @@ technologies = {
 
 		on_research_complete = {
 			hidden_effect = {
-				load_oob = "unlock_bet"
+				# load_oob = "unlock_bet"  (file does not exist)
 			}
 
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE

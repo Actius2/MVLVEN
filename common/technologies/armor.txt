@@ -102,10 +102,6 @@ technologies = {
 		enable_equipments = {
 			light_tank_equipment_2
 		}
-		path = {
-			leads_to_tech = advanced_light_tank
-			research_cost_coeff = 1
-		}
 		#path = { leads_to_tech = amphibious_tank research_cost_coeff = 1 }
 		research_cost = 2
 		start_year = 1990
