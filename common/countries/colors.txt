@@ -200,168 +200,174 @@
 # }
 
 #modded
+# Muted, desaturated palette: nations get distinct earthy hues; BETA and its hives are
+# near-black reds that still show borders; color_ui is a brighter twin for readable text.
 
 USA = {
-	color = rgb { 67 123 237 }
-	color_ui = rgb { 87 160 255 }
+	color = rgb { 64 96 150 }
+	color_ui = rgb { 108 151 223 }
 }
 JAP = {
-	color = hsv { 0.05 0.3 1 }
-	color_ui = hsv { 0.05 0.25 1.2 }
+	color = rgb { 170 86 78 }
+	color_ui = rgb { 250 139 128 }
 }
 SOV = {
-	color = rgb { 125 13 24 }
-	color_ui = rgb { 163 17 31 }
+	color = rgb { 112 38 38 }
+	color_ui = rgb { 172 70 70 }
 }
 CAN = {
-	color = rgb { 101 56 93 }
-	color_ui = rgb { 125 73 111 }
+	color = rgb { 120 72 100 }
+	color_ui = rgb { 182 117 155 }
 }
 CHI = {
-	color = hsv { 0.18 0.6 0.9 } #255 244 190
-	color_ui = hsv { 0.18 0.3 0.9 }
+	color = rgb { 180 154 76 }
+	color_ui = rgb { 255 222 122 }
 }
 GEU = {
-	color = rgb { 171  190  152 }
-	color_ui = rgb { 185 200 160 }
+	color = rgb { 128 150 108 }
+	color_ui = rgb { 193 223 167 }
 }
 SOA = {
-	color = rgb { 76  145  63 }
-	color_ui = rgb { 85 155 71 }
+	color = rgb { 82 122 66 }
+	color_ui = rgb { 130 185 109 }
 }
 CEA = {
-	color = rgb { 197  92  106 }
-	color_ui = rgb { 215 102 118 }
+	color = rgb { 156 104 112 }
+	color_ui = rgb { 231 162 172 }
 }
 EEA = {
-	color = rgb { 255 120 71 }
-	color_ui = rgb { 265 130 81 }
+	color = rgb { 164 102 58 }
+	color_ui = rgb { 242 160 101 }
 }
 EUR = {
-	color = rgb {72  225  210 }
-	color_ui = rgb { 80 232 220 }
+	color = rgb { 62 124 130 }
+	color_ui = rgb { 104 188 196 }
 }
 OSE = {
-	color = rgb {203  99  232 }
-	color_ui = rgb {210  103  244 }
+	color = rgb { 118 98 150 }
+	color_ui = rgb { 180 153 223 }
 }
 AFR = {
-	color = rgb { 152  130  191 }
-	color_ui = rgb { 166 140  205 }
+	color = rgb { 142 124 86 }
+	color_ui = rgb { 212 188 137 }
 }
 UNI = {
-	color = rgb { 194 198 215 }
-	color_ui = rgb { 255 255 255 }
+	color = rgb { 128 152 182 }
+	color_ui = rgb { 187 217 255 }
+}
+SRD = {
+	color = rgb { 88 92 92 }
+	color_ui = rgb { 139 145 145 }
 }
 BET = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 34 28 28 }
+	color_ui = rgb { 150 120 115 }
 }
 M01 = {
-	color = rgb { 150 10 10 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 70 24 24 }
+	color_ui = rgb { 165 105 98 }
 }
 H00 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 43 28 28 }
+	color_ui = rgb { 165 105 98 }
 }
 H02 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 53 33 26 }
+	color_ui = rgb { 165 105 98 }
 }
 H03 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 62 37 35 }
+	color_ui = rgb { 165 105 98 }
 }
 H04 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 46 35 29 }
+	color_ui = rgb { 165 105 98 }
 }
 H05 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 56 32 26 }
+	color_ui = rgb { 165 105 98 }
 }
 H06 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 65 37 34 }
+	color_ui = rgb { 165 105 98 }
 }
 H07 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 49 36 29 }
+	color_ui = rgb { 165 105 98 }
 }
 H08 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 59 42 38 }
+	color_ui = rgb { 165 105 98 }
 }
 H09 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 43 22 22 }
+	color_ui = rgb { 165 105 98 }
 }
 H10 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 53 36 29 }
+	color_ui = rgb { 165 105 98 }
 }
 H11 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 62 42 38 }
+	color_ui = rgb { 165 105 98 }
 }
 H12 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 46 22 22 }
+	color_ui = rgb { 165 105 98 }
 }
 H13 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 56 36 29 }
+	color_ui = rgb { 165 105 98 }
 }
 H14 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 65 41 38 }
+	color_ui = rgb { 165 105 98 }
 }
 H15 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 49 38 32 }
+	color_ui = rgb { 165 105 98 }
 }
 H16 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 59 36 29 }
+	color_ui = rgb { 165 105 98 }
 }
 H17 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 43 26 24 }
+	color_ui = rgb { 165 105 98 }
 }
 H18 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 53 39 33 }
+	color_ui = rgb { 165 105 98 }
 }
 H19 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 62 35 29 }
+	color_ui = rgb { 165 105 98 }
 }
 H20 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 46 25 25 }
+	color_ui = rgb { 165 105 98 }
 }
 H21 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 56 39 33 }
+	color_ui = rgb { 165 105 98 }
 }
 H22 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 65 45 42 }
+	color_ui = rgb { 165 105 98 }
 }
 H23 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 49 25 25 }
+	color_ui = rgb { 165 105 98 }
 }
 H24 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 59 39 33 }
+	color_ui = rgb { 165 105 98 }
 }
 H25 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 43 29 27 }
+	color_ui = rgb { 165 105 98 }
 }
 H26 = {
-	color = rgb { 0 0 0 }
-	color_ui = rgb { 20 20 20 }
+	color = rgb { 53 35 25 }
+	color_ui = rgb { 165 105 98 }
 }

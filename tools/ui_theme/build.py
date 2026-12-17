@@ -48,7 +48,7 @@ def ramp(L, pts):
     return np.stack([np.interp(L, xs, cs[:, c]) for c in range(3)], -1)
 
 
-def rematerial(im, seed=11):
+def rematerial(im, seed=11, red_ramp=None):
     a = np.asarray(im).astype(np.float32)
     rgb, al = a[..., :3], a[..., 3]
     L = rgb @ np.array([0.299, 0.587, 0.114], np.float32)
@@ -66,7 +66,7 @@ def rematerial(im, seed=11):
     out = np.where(paper[..., None], ramp(L, PAPER_R), out)
     out = np.where(amber[..., None], ramp(L, AMBER_R), out)
     out = np.where(green[..., None], ramp(L, CRT_R), out)
-    out = np.where(red[..., None], ramp(L, RED_R), out)
+    out = np.where(red[..., None], ramp(L, red_ramp if red_ramp is not None else RED_R), out)
     h, w = L.shape
     tex = plate(h, w, np.array([100, 100, 100], np.float32), seed) / 100  # ~1.0 +- wear
     out = out * tex
@@ -291,13 +291,18 @@ REMATERIAL = [
 ]
 
 
+# textures whose rust/copper trim should read as brass, not alarm red
+NO_RED = {I + "stateview_bg.dds", "gfx/interface/stateview/stateview_bg.dds"}
+
+
 def build(path):
     src = original(path)
     if path in GENERATED:
         out = GENERATED[path](*src.size)
         assert out.size == src.size, (path, out.size, src.size)
         return src, out
-    return src, rematerial(src, seed=zlib.crc32(os.path.basename(path).encode()) % 1000)
+    return src, rematerial(src, seed=zlib.crc32(os.path.basename(path).encode()) % 1000,
+                           red_ramp=AMBER_R if path in NO_RED else None)
 
 
 def main(argv):
