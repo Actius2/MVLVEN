@@ -33,3 +33,6 @@ are set in the `ICONS` table. Run `python tools/ui_theme/unit_icons.py` (add `--
 `emblems.py` holds an original vector emblem for every unit counter except the standard TSF
 battalion, which keeps its cut-out silhouette. `unit_icons.py` maps each icon to its emblem
 (`EMBLEM`) and renders it at 76x42 for the counter and 30x12 for the map icon.
+
+`glyphs.py` holds a second, symbolic set (anchor, crosshair, shell, claw ...), which is the
+default build. `python tools/ui_theme/unit_icons.py --style figures` builds the unit drawings instead.

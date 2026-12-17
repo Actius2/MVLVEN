@@ -16,6 +16,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from materials import GUNMETAL, GUNMETAL_D, STEEL, STEEL_HI, INK, AMBER, plate
 import emblems
+import glyphs  # noqa: F401  (registers the g_* symbols)
 
 SOURCE_REV = "87ea154"
 LARGE, SMALL = "gfx/interface/counters/divisions_large/", "gfx/interface/counters/divisions_small/"
@@ -56,9 +57,23 @@ ICONS = {
     "support_unit_rocket_art_icon": (HUMAN, None, None),
     "support_unit_armored_recon_icon": (HUMAN, None, None),
 }
-# hand-drawn emblem per icon (tools/ui_theme/emblems.py); icons not listed keep their
-# original cut-out silhouette (the standard TSF battalion).
-EMBLEM = {
+# Two emblem sets. GLYPHS (default): simple symbols from glyphs.py. FIGURES: drawings of the
+# units from emblems.py (build with --style figures). Icons not listed keep their original
+# cut-out silhouette (the standard TSF battalion).
+GLYPHS = {
+    "tsf_sub_unit_icon": "g_shield_plus", "tsf_sf_unit_icon": "g_bolt", "MVLV_tsf_UAV_icon": "g_uav",
+    "asa_unit_icon": "g_anchor", "asa_sub_unit_icon": "g_waves_plus", "tsa_unit_icon": "g_crosshair",
+    "tsa_sub_unit_icon": "g_crate", "xg_unit_icon": "g_star", "unit_mountain_icon": "g_crown",
+    "unit_marine_icon": "dagger_wings", "unit_MVLV_combined_arms_battalion_icon": "g_crossed_swords",
+    "unit_medium_tank_icon": "g_track", "unit_light_tank_icon": "g_rotor", "unit_art_icon": "g_shell",
+    "unit_rocket_art_icon": "g_rockets", "support_unit_art_icon": "g_two_shells",
+    "support_unit_rocket_art_icon": "g_rocket", "support_unit_armored_recon_icon": "g_eye",
+    "beta_soldier_unit_icon": "g_jaws", "beta_warrior_unit_icon": "g_claw",
+    "beta_tank_unit_icon": "g_maw", "beta_grappler_unit_icon": "g_pincer",
+    "beta_destroyer_unit_icon": "g_shield_crack", "beta_fort_unit_icon": "g_stinger",
+    "beta_srf_unit_icon": "g_eye_rays", "beta_a_target_unit_icon": "g_hive",
+}
+FIGURES = {
     "tsf_sub_unit_icon": "tsf_support", "tsf_sf_unit_icon": "tsf_blade", "MVLV_tsf_UAV_icon": "uav",
     "asa_unit_icon": "asa", "asa_sub_unit_icon": "landing_craft", "tsa_unit_icon": "tsa",
     "tsa_sub_unit_icon": "tsa_carrier", "xg_unit_icon": "xg70", "unit_mountain_icon": "royal_guard",
@@ -89,6 +104,9 @@ SMALL_FROM_LARGE = {"onmap_unit_art_icon"}
 NEW = {
     "tsf_sf_unit_icon": ("tsf_unit_icon", HUMAN, "SF-TSF", "SF"),
 }
+
+
+EMBLEM = GLYPHS
 
 
 def original(path):
@@ -207,6 +225,10 @@ def jobs():
 
 
 def main(argv):
+    global EMBLEM
+    EMBLEM = GLYPHS
+    if argv[:2] == ["--style", "figures"]:
+        EMBLEM, argv = FIGURES, argv[2:]
     built = []
     for out, src_path, col, lab, small, sil, emb in jobs():
         src = original(src_path)
