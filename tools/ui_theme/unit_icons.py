@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from materials import GUNMETAL, GUNMETAL_D, STEEL, STEEL_HI, INK, AMBER, plate
+import emblems
 
 SOURCE_REV = "87ea154"
 LARGE, SMALL = "gfx/interface/counters/divisions_large/", "gfx/interface/counters/divisions_small/"
@@ -55,6 +56,22 @@ ICONS = {
     "support_unit_rocket_art_icon": (HUMAN, None, None),
     "support_unit_armored_recon_icon": (HUMAN, None, None),
 }
+# hand-drawn emblem per icon (tools/ui_theme/emblems.py); icons not listed keep their
+# original cut-out silhouette (the standard TSF battalion).
+EMBLEM = {
+    "tsf_sub_unit_icon": "tsf_bust", "tsf_sf_unit_icon": "tsf_crossed_blades", "MVLV_tsf_UAV_icon": "uav",
+    "asa_unit_icon": "asa", "asa_sub_unit_icon": "landing_craft", "tsa_unit_icon": "tsa",
+    "tsa_sub_unit_icon": "tsa_carrier", "xg_unit_icon": "xg70", "unit_mountain_icon": "royal_guard",
+    "unit_marine_icon": "dagger_wings", "unit_MVLV_combined_arms_battalion_icon": "ifv",
+    "unit_medium_tank_icon": "mbt", "unit_light_tank_icon": "attack_heli", "unit_art_icon": "sp_howitzer",
+    "unit_rocket_art_icon": "mlrs", "support_unit_art_icon": "towed_gun",
+    "support_unit_rocket_art_icon": "rocket_truck", "support_unit_armored_recon_icon": "scout_heli",
+    "beta_soldier_unit_icon": "beta_soldier", "beta_warrior_unit_icon": "beta_warrior",
+    "beta_tank_unit_icon": "beta_tank", "beta_grappler_unit_icon": "beta_grappler",
+    "beta_destroyer_unit_icon": "beta_destroyer", "beta_fort_unit_icon": "beta_fort",
+    "beta_srf_unit_icon": "beta_heavy_laser", "beta_a_target_unit_icon": "beta_hive",
+}
+
 # small on-map icons whose stem differs from the large one
 SMALL_MAP = {
     "onmap_tsf_unit_icon": "tsf_unit_icon", "onmap_MVLV_tsf_UAV_icon": "MVLV_tsf_UAV_icon",
@@ -152,7 +169,7 @@ def find_box(right):
     return xs.min(), ys.min(), xs.max() + 1, ys.max() + 1
 
 
-def build_icon(src, colour, label, small=False, sil_src=None):
+def build_icon(src, colour, label, small=False, sil_src=None, emblem=None):
     W, H = src.size
     half = W // 2
     left = (sil_src or src).crop((0, 0, half, H)) if sil_src is None else sil_src
@@ -164,14 +181,17 @@ def build_icon(src, colour, label, small=False, sil_src=None):
     else:
         draw_text(rgb, box, label, small)
     out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    out.alpha_composite(silhouette(left, colour), (0, 0))
+    if emblem:
+        out.alpha_composite(emblems.render(emblem, colour, half, H), (0, 0))
+    else:
+        out.alpha_composite(silhouette(left, colour), (0, 0))
     out.alpha_composite(Image.fromarray(np.dstack([rgb, a]).round().astype(np.uint8), "RGBA"), (half, 0))
     return out
 
 
 def jobs():
     for stem, (col, lab, _) in ICONS.items():
-        yield LARGE + stem + ".dds", LARGE + stem + ".dds", col, lab, False, None
+        yield LARGE + stem + ".dds", LARGE + stem + ".dds", col, lab, False, None, EMBLEM.get(stem)
     for small, big in SMALL_MAP.items():
         col, _, lab = ICONS[big]
         sil = None
@@ -180,17 +200,17 @@ def jobs():
             bb = b.getbbox(); b = b.crop(bb); s = min(28 / b.width, 12 / b.height)
             sil = Image.new("RGBA", (30, 12)); r = b.resize((max(1, int(b.width * s)), max(1, int(b.height * s))), Image.LANCZOS)
             sil.alpha_composite(r, ((30 - r.width) // 2, (12 - r.height) // 2))
-        yield SMALL + small + ".dds", SMALL + small + ".dds", col, lab, True, sil
+        yield SMALL + small + ".dds", SMALL + small + ".dds", col, lab, True, sil, EMBLEM.get(big)
     for stem, (base, col, lab_l, lab_s) in NEW.items():
-        yield LARGE + stem + ".dds", LARGE + base + ".dds", col, lab_l, False, None
-        yield SMALL + "onmap_" + stem + ".dds", SMALL + "onmap_" + base + ".dds", col, lab_s, True, None
+        yield LARGE + stem + ".dds", LARGE + base + ".dds", col, lab_l, False, None, EMBLEM.get(stem)
+        yield SMALL + "onmap_" + stem + ".dds", SMALL + "onmap_" + base + ".dds", col, lab_s, True, None, EMBLEM.get(stem)
 
 
 def main(argv):
     built = []
-    for out, src_path, col, lab, small, sil in jobs():
+    for out, src_path, col, lab, small, sil, emb in jobs():
         src = original(src_path)
-        built.append((out, src, build_icon(src, col, lab, small, sil)))
+        built.append((out, src, build_icon(src, col, lab, small, sil, emb)))
     if argv[:1] == ["--preview"]:
         rows = len(built)
         sheet = Image.new("RGBA", (2 * 340, ((rows + 1) // 2) * 60), (30, 31, 31, 255))

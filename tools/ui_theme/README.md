@@ -27,3 +27,9 @@ are not part of the theme.
 cut-out shape redrawn flat in a faction colour (UN steel for humans, muted red for BETA, amber for the
 XG-70) next to a gunmetal label plate with a text code or the original NATO symbol. Labels and colours
 are set in the `ICONS` table. Run `python tools/ui_theme/unit_icons.py` (add `--preview out.png` for a sheet).
+
+### Emblems
+
+`emblems.py` holds an original vector emblem for every unit counter except the standard TSF
+battalion, which keeps its cut-out silhouette. `unit_icons.py` maps each icon to its emblem
+(`EMBLEM`) and renders it at 76x42 for the counter and 30x12 for the map icon.
