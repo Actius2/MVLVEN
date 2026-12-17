@@ -91,3 +91,18 @@
  mvlv_eea.3.a: "Alright, let's start the procedure to officially join the European Union."
  mvlv_eea.3.b: "Hold until the end of the BETA war."
 
+ # --- translated from the Japanese localisation ---
+ EEA_I_1_desc:0 ""
+ EEA_I_2_desc:0 ""
+ EEA_I_3_desc:0 ""
+ EEA_I_4_desc:0 ""
+ EEA_I_5_desc:0 ""
+ EEA_I_6_desc:0 ""
+ EEA_I_7:0 "Dealings with the West"
+ EEA_I_7_desc:0 ""
+ EEA_P_6_AA:0 "The Iron Girl"
+ EEA_P_6_AA_desc:0 "It can start with something trivial.\nFor example, nobody imagined that a little girl who happened to be there\nwould strengthen the bond between East and West."
+ EEA_P_2_BB:0 "Industrial Support"
+ EEA_P_2_BB_desc:0 "Export our fine industrial machinery to the Soviet Union to increase our influence there."
+ EEA_generous_aid_from_eur:0 "Generous Aid from the European Union"
+ EEA_generous_aid_from_eur_desc:0 ""

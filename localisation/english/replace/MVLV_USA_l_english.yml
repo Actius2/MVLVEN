@@ -74,7 +74,7 @@
  USA_ConstructionMobilization: "Mobilizing for construction"
  USA_ConstructionMobilization_desc: "The United States of America is calling on you to help build a new homeland, a place where your names may not be known, but your deeds will be remembered forever."
  USA_ContinentResourcesDev: "Americas Energy and Mineral Resources Development Program"
- USA_ContinentResourcesDev_desc: "The engine of war cannot run at full speed without a steady supply of resources, and more guns, more equipment, and more resources are needed to have any hope of victory. ラテンアメリカでのさらなる資源探査と資源採掘。"
+ USA_ContinentResourcesDev_desc: "The engine of war cannot run at full speed without a steady supply of resources, and more guns, more equipment, and more resources are needed to have any hope of victory. Further resource exploration and extraction in Latin America."
  USA_ShaleOilProduction: "Shale Oil Development"
  USA_ShaleOilProduction_desc: "Humanity has lost most of its significant oil-producing territories and must begin developing new ways to obtain fuel in order to stabilize its fuel supply."
  USA_AmazonResourcesProduction: "Expanding Amazon plans"
@@ -110,7 +110,7 @@
  USA_tokyo_treaty: "Tokyo Protocol"
  USA_tokyo_treaty_desc: ""
  USA_repair_relation_with_japan: "Repairing U.S.-Japan relations"
- USA_repair_relation_with_japan_desc: "
+ USA_repair_relation_with_japan_desc: ""
  USA_cooperation_with_japan: "Japan-U.S. Cooperation"
  USA_cooperation_with_japan_desc: ""
  USA_joint_investment_in_geu: "Southeast Asia Joint Investment"
@@ -123,7 +123,7 @@
  USA_asia_pacific_base_desc: ""
  USA_guide_geu: "Leadership in Southeast Asia"
  USA_guide_geu_desc: ""
- USA_influence_geu: "Influence on Greater East Asia"
+ USA_influence_geu: "Influence on COSEAN"
  USA_influence_geu_desc: ""
  USA_influence_ose: "Impact on Australia"
  USA_influence_ose_desc: ""
@@ -132,7 +132,7 @@
  
  
  mvlv_usa.2.t: "G-Bomb Plan Called into Question"
- mvlv_usa.2.d: "The UN investigation team conducted a series of experiments in Yokohama after the G-bomb explosion and announced the results in public. The success of Operation MS verified the effectiveness of G-bombs, and the US military gained confidence in the feasibility of the G-bomb strategy, but what was unexpected was the so-called (threat of G-bombs) thrown out by the representatives of the frontline countries who heard the report. \n(Operation Star was successful because they dropped G-bombs, and the effect of G-bombs is obvious to everyone. Even if friendly forces were involved, it was because the situation was urgent and there was no time to discuss. In any case, if there were no G-bombs, would you still be here criticizing our methods?) - US representative protests at the UN conference\nDespite the strong protests of the US representative, the conference finally decided to make the G-bomb strategy the final preliminary plan. What was really bad was that there were also anti-G-bomb forces in the country, which hindered the promotion of the G-bomb strategy."
+ mvlv_usa.2.d: "The UN investigation team conducted a series of experiments in Yokohama after the G-Bomb explosion and announced the results in public. The success of Operation MS verified the effectiveness of G-Bombs, and the US military gained confidence in the feasibility of the G-Bomb strategy, but what was unexpected was the so-called (threat of G-Bombs) thrown out by the representatives of the frontline countries who heard the report. \n(Operation Star was successful because they dropped G-Bombs, and the effect of G-Bombs is obvious to everyone. Even if friendly forces were involved, it was because the situation was urgent and there was no time to discuss. In any case, if there were no G-Bombs, would you still be here criticizing our methods?) - US representative protests at the UN conference\nDespite the strong protests of the US representative, the conference finally decided to make the G-Bomb strategy the final preliminary plan. What was really bad was that there were also anti-G-Bomb forces in the country, which hindered the promotion of the G-Bomb strategy."
  mvlv_usa.2.a: "How ungrateful!"
  mvlv_usa.3.t: "The Beginning of the Lagrange Project"
  mvlv_usa.3.d: "The first technology verification immigrant ship at the Lagrange Point was completed after some twists and turns, but the good news is that all technical difficulties have been overcome. At the Lagrange Point, the work of transporting further components for the construction of the space dock and the dispatch of engineers has begun. All personnel involved in the project will be trained in space work."
@@ -154,10 +154,10 @@
  mvlv_usa.1.a: "Quarantine refugees. Move them to designated camp areas and deploy security forces to maintain order."
  mvlv_usa.1.b: "Naturalization of refugees. Special funds should be allocated to accommodate these poor people and to help them integrate into the local community."
  mvlv_usa.100.t: "Immigrant fleet completed"
- mvlv_usa.100.d: "The vast immigrant fleet built at the Lagrangian point is undoubtedly the largest creation in human history, and it is a complicated stroke of luck that humanity is (forced to) embark on interstellar exploration only half a century after it began space exploration. \n -The Alternative 5 Plan has been the subject of much controversy, but we are convinced that it is the right path. For the survival of human civilization, it is a great pioneer for the elite of humanity to leave Earth and head to the habitable planet Alpha Centauri Bb- ---- says one of the engineers involved in Alternative 5. \nThe immigrant fleet is complete, but candidates for the fleet must be carefully considered. Those who do not have a chance to board the fleet can remain on Earth and face the final battle with the BETA. The permission to use the G-bomb will be lifted after the immigrant ship departs, so no one knows what will happen after that. However, it is expected that the departure base will be surrounded by people wanting to depart before the immigrant ship officially departs, and a terrorist attack to destroy the departure base will occur."
- mvlv_usa.100.a: "Now we're ready for Alternative 5."
+ mvlv_usa.100.d: "The vast immigrant fleet built at the Lagrangian point is undoubtedly the largest creation in human history, and it is a complicated stroke of luck that humanity is (forced to) embark on interstellar exploration only half a century after it began space exploration. \n -The Alternative V Plan has been the subject of much controversy, but we are convinced that it is the right path. For the survival of human civilization, it is a great pioneer for the elite of humanity to leave Earth and head to the habitable planet Alpha Centauri Bb- ---- says one of the engineers involved in Alternative V. \nThe immigrant fleet is complete, but candidates for the fleet must be carefully considered. Those who do not have a chance to board the fleet can remain on Earth and face the final battle with the BETA. The permission to use the G-Bomb will be lifted after the immigrant ship departs, so no one knows what will happen after that. However, it is expected that the departure base will be surrounded by people wanting to depart before the immigrant ship officially departs, and a terrorist attack to destroy the departure base will occur."
+ mvlv_usa.100.a: "Now we're ready for Alternative V."
  mvlv_usa.101.t: "Project Dawn Action Plan"
- mvlv_usa.101.d: "The first phase of Alternative V is complete. The next phase is to manufacture G-shells from all available G-elements and prepare for an all-out attack on the BETA on an unprecedented scale. With the help of the orbital projector, we will launch G-shells directly into all Hive surface structures, destroying surface structures and shallow trunk structures underground, exposing the main shaft, and then send an orbital drop force into the main shaft to attack the reactor and disable it. Given the BETA's response capabilities, we must complete the operation in a short time. \n -This time, humanity will bet everything. Even if the continent becomes a wasteland, as long as the BETA is completely annihilated, humanity will rise again. Even if we fail, it will only be an early catastrophe.- --Commander-in-Chief of the Space Force"
+ mvlv_usa.101.d: "The first phase of Alternative V is complete. The next phase is to manufacture G-shells from all available G-elements and prepare for an all-out attack on the BETA on an unprecedented scale. With the help of the orbital projector, we will launch G-shells directly into all Hive surface structures, destroying surface structures and shallow trunk structures underground, exposing the main shaft, and then send an orbital diver force into the main shaft to attack the reactor and disable it. Given the BETA's response capabilities, we must complete the operation in a short time. \n -This time, humanity will bet everything. Even if the continent becomes a wasteland, as long as the BETA is completely annihilated, humanity will rise again. Even if we fail, it will only be an early catastrophe.- --Commander-in-Chief of the Space Force"
  mvlv_usa.101.a: "This is the final counterattack and a gamble for the future of humanity!"
 
  USA_dawn_plan_categories: "Project Dawn"
@@ -223,3 +223,7 @@
 
  USA_Informatization_army_construction: "Intelligence Corps"
  USA_Unmanned_assistance_unit: "Unmanned Assistance Module"
+ # --- translated from the Japanese localisation ---
+ USA_dawn_plan_categories_desc:0 "Project Dawn"
+ USA_Pacific_Strategy:0 "Pacific Strategy"
+ USA_Leadership_Southeast_Asia:0 "Leadership in Southeast Asia"
