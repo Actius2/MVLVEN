@@ -1,3 +1,7 @@
-﻿l_japanese:
+﻿l_english:
  MVLV_tsf_support_battalion: "Support Tactical Surface Fighter Battalion"
  
+ # --- translated from the Japanese localisation ---
+ MVLV_tsf_specialForces_battalion:0 "Special Operations TSF Unit"
+ category_MVLV_tsf_support_family:0 "Support TSF Companies"
+ category_line_tsf_family:0 "Frontline TSFs"

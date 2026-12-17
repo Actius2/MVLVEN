@@ -70,7 +70,7 @@
  ose_war3_11A_desc: "-It is a simple truth that all men are created equal.- Let us put an end to this long-standing tragedy with our own hands and bring peace to the world."
  
  ose_ghard1: "The Time is Near"
- ose_ghard1_desc: "Sad news has come from the Greater East Asian Union. The long-held defense line has finally collapsed. The time has come."
+ ose_ghard1_desc: "Sad news has come from COSEAN. The long-held defense line has finally collapsed. The time has come."
  ose_ghard2: "Emergency Summoning"
  ose_ghard2_desc: "A crisis is looming in our country. The government has declared a state of emergency and begun conscription."
  ose_ghard3: "Factory emergency requisition"
@@ -105,7 +105,7 @@
  OSE_tsf: "National TSF Factory"
  OSE_human: "The right person in the right place"
  OSE_tank: "National Tank Factory"
- OSE_geu: "Greater East Asia Union Emergency Assistance"
+ OSE_geu: "COSEAN Emergency Assistance"
  
  OSE_idea_ANZAC: "ANZAC"
  OSE_idea_ANZAC_desc: "-Australia and New Zealand Army Corps- The common name ANZAC stands for Australian and New Zealand military organization. Formed in 1914, they were sent to dangerous fronts as the vanguard of the British Commonwealth. Even now, when the unity of the Commonwealth has weakened, the spirit of ANZAC is inherited by the Oceania Army."
@@ -116,7 +116,7 @@
  OSE_idea_Refugee_Nation: "The Last Paradise"
  OSE_idea_Refugee_Nation_desc: "We have been oppressed by BETA and oppressive leaders for a long time. Let's take up arms to protect this land, which is our paradise, and to protect our freedom. We are no longer powerless refugees. Let's gather comrades from all over the world here. So that what we have done will not end in vain. And so that we can live safely tomorrow."
  
- OSE_esc_tsf_tt: "A five-division-sized force of Tactical Surface Fighter will be created, consisting of aircraft from Greater East Asia, America, and the United Nations."
+ OSE_esc_tsf_tt: "A five-division-sized force of Tactical Surface Fighter will be created, consisting of aircraft from COSEAN, America, and the United Nations."
  
  mvlv_ose.1.t: "Emergency Support"
  mvlv_ose.1.d: "Australia has come to our aid in our time of crisis!"

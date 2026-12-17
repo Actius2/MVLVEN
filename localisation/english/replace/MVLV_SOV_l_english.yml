@@ -182,7 +182,7 @@
  SOV_TotalWar: "Total War"
  SOV_TotalWar_desc: "The war against BETA is far more tragic than any war in history, and the total power of the nation must be mobilized to fight."
  SOV_EliteForces: "Elite Forces"
- SOV_EliteForces_desc: "It is simply too costly and almost impossible to destroy BETA with a large ground force. Orbital drop operations are far more feasible and far less costly."
+ SOV_EliteForces_desc: "It is simply too costly and almost impossible to destroy BETA with a large ground force. Orbital dive operations are far more feasible and far less costly."
  SOV_FloodOfSteel: "Flood of Steel"
  SOV_FloodOfSteel_desc: "By fully utilizing the established mechanized army system and enhancing the synergy between units, it is possible to quickly organize and quickly reinforce."
  SOV_GuardianOfTheMotherland: "Guardian of the Motherland"
@@ -218,7 +218,7 @@
  SOV_NegotiateWithUN: "Negotiations with the United Nations"
  SOV_NegotiateWithUN_desc: "Despite encountering many inconvenient issues for the federation to temporarily resolve, we still hold two additional votes in the General Assembly."
  SOV_OfferAdditionalInfoAboutAL3ToUN: "Providing Information on Alternative III"
- SOV_OfferAdditionalInfoAboutAL3ToUN_desc: "Dr. Kozuki seems to have a strong interest in the results of Project П3, and she may not hesitate to pay a price for more -monsters-."
+ SOV_OfferAdditionalInfoAboutAL3ToUN_desc: "Dr. Kouzuki seems to have a strong interest in the results of Project П3, and she may not hesitate to pay a price for more -monsters-."
 
 #events
  mvlv_sov.1.t: "Operation Red Storm"
@@ -242,9 +242,9 @@
  SOV_comunist_party_desc: "The Communist Party, the only party in the Soviet Union, had absolute power. This power transformed the Soviet Union, which had been ravaged by the BETA war, into a military state where all citizens were conscripted from birth."
  SOV_russian2: "Russian Leadership"
  SOV_russian3: "Multiethnicity in Leadership"
- SOV_ru7: "Suppression of Laser Class"
- SOV_ru9: "Armored Infantry Factory"
- SOV_ru11: "Special Forces"
+# (duplicate key, disabled) SOV_ru7: "Suppression of Laser Class"
+# (duplicate key, disabled) SOV_ru9: "Armored Infantry Factory"
+# (duplicate key, disabled) SOV_ru11: "Special Forces"
  SOV_storm: "Tank Factory"
  SOV_storm2: "Compensation"
  SOV_storm3: "Red Storm Operation"
@@ -288,3 +288,5 @@
  
  SOV_defend_the_last: "The Last Land"
  SOV_defend_the_last_desc: ""
+ # --- translated from the Japanese localisation ---
+ SOV_ru9_desc:0 ""

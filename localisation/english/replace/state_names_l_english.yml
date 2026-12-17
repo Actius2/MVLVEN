@@ -811,3 +811,10 @@
  STATE_810:0 "Koryak"
  STATE_811:0 "Magadan"
  STATE_812:0 "Original Hive"
+ # --- translated from the Japanese localisation ---
+ STATE_813:0 "Mongolia Area"
+ STATE_814:0 "Sudovia"
+ STATE_815:0 "Aukštaitija"
+ STATE_816:0 "Eastern Alaska"
+ STATE_817:0 "Soviet Patrol Zone"
+ STATE_818:0 "Khovd"
