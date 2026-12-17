@@ -18,7 +18,16 @@ class Pen:
         self.W, self.H, self.k, self.ox, self.oy, self.min_px = W, H, scale, ox, oy, min_px
         self.body = Image.new("L", (W * SS, H * SS), 0)
         self.cut = Image.new("L", (W * SS, H * SS), 0)
-        self.db, self.dc = ImageDraw.Draw(self.body), ImageDraw.Draw(self.cut)
+        self.tone = Image.new("L", (W * SS, H * SS), 200)
+        self.db, self.dc, self.dt = ImageDraw.Draw(self.body), ImageDraw.Draw(self.cut), ImageDraw.Draw(self.tone)
+        self.t, self.seam = 200, False
+
+    def set(self, tone=None, seam=None):
+        """tone 0..1 (part brightness) and whether new parts get a seam line around them"""
+        if tone is not None:
+            self.t = int(tone * 255)
+        if seam is not None:
+            self.seam = seam
 
     def _p(self, pts):
         return [((x * self.k + self.ox) * SS, (y * self.k + self.oy) * SS) for x, y in pts]
@@ -28,14 +37,25 @@ class Pen:
             return self.dc, 0 if erase else 255
         return self.db, 0 if erase else 255
 
-    def poly(self, pts, cut=False, erase=False):
+    def poly(self, pts, cut=False, erase=False, seam=None):
         d, f = self._d(cut, erase)
-        d.polygon(self._p(pts), fill=f)
+        P = self._p(pts)
+        d.polygon(P, fill=f)
+        if not cut and not erase:
+            self.dt.polygon(P, fill=self.t)
+            self.dc.polygon(P, fill=0)
+            if self.seam if seam is None else seam:
+                self.dc.line(P + [P[0]], fill=255, width=max(1, round(self._w(0.6) * SS)))
 
     def ell(self, x0, y0, x1, y1, cut=False, erase=False):
         d, f = self._d(cut, erase)
         (a, b), (c, e) = self._p([(x0, y0), (x1, y1)])
         d.ellipse([a, b, c, e], fill=f)
+        if not cut and not erase:
+            self.dt.ellipse([a, b, c, e], fill=self.t)
+            self.dc.ellipse([a, b, c, e], fill=0)
+            if self.seam:
+                self.dc.ellipse([a, b, c, e], fill=0, outline=255, width=max(1, round(self._w(0.6) * SS)))
 
     def ring(self, x0, y0, x1, y1, w, cut=True):
         d, f = self._d(cut)
@@ -46,6 +66,9 @@ class Pen:
         d, f = self._d(cut, erase)
         (a, b), (c, e) = self._p([(x0, y0), (x1, y1)])
         d.rounded_rectangle([a, b, c, e], radius=r * self.k * SS, fill=f)
+        if not cut and not erase:
+            self.dt.rounded_rectangle([a, b, c, e], radius=r * self.k * SS, fill=self.t)
+            self.dc.rounded_rectangle([a, b, c, e], radius=r * self.k * SS, fill=0)
 
     def _w(self, w):
         return max(w * self.k, self.min_px)
@@ -54,15 +77,29 @@ class Pen:
         d, f = self._d(cut, erase)
         P = self._p(pts)
         ww = self._w(w) * SS
-        d.line(P, fill=f, width=max(1, round(ww)), joint="curve")
-        if cap:
-            for x, y in (P[0], P[-1]):
-                d.ellipse([x - ww / 2, y - ww / 2, x + ww / 2, y + ww / 2], fill=f)
+        ds = [(d, f)] + ([(self.dt, self.t), (self.dc, 0)] if not cut and not erase else [])
+        for dd, ff in ds:
+            dd.line(P, fill=ff, width=max(1, round(ww)), joint="curve")
+            if cap:
+                for x, y in (P[0], P[-1]):
+                    dd.ellipse([x - ww / 2, y - ww / 2, x + ww / 2, y + ww / 2], fill=ff)
 
     def masks(self):
         b = np.asarray(self.body.resize((self.W, self.H), Image.LANCZOS)).astype(np.float32) / 255
         c = np.asarray(self.cut.resize((self.W, self.H), Image.LANCZOS)).astype(np.float32) / 255
         return np.clip(b, 0, 1), np.clip(c, 0, 1) * np.clip(b, 0, 1)
+
+    def lighting(self, soft=1.1):
+        """volume shading from the silhouette (emboss lit from the top left) times part tone"""
+        hb = self.body.filter(ImageFilter.GaussianBlur(float(soft * SS * max(self.k, 0.5))))
+        h = np.asarray(hb).astype(np.float32) / 255
+        gy, gx = np.gradient(h)
+        lam = np.clip(0.5 - (gx * -0.55 + gy * -0.83) * SS * 2.2, 0, 1)
+        lam = np.where(np.asarray(self.body) > 0, lam, 0.5)
+        t = np.asarray(self.tone).astype(np.float32) / 255
+        out = Image.fromarray((np.clip(lam, 0, 1) * 255).astype(np.uint8)).resize((self.W, self.H), Image.LANCZOS)
+        tt = Image.fromarray((t * 255).astype(np.uint8)).resize((self.W, self.H), Image.BOX)
+        return np.asarray(out).astype(np.float32) / 255, np.asarray(tt).astype(np.float32) / 255
 
 
 def curve(p0, p1, p2, n=16):
@@ -205,54 +242,6 @@ def dagger_wings(p):
 
 # ---------------------------------------------------------------- TSF family
 
-def tsf_bust(p):  # support / leader: TSF upper body, jump units over the shoulders
-    for f in ((lambda q: q), mirror):
-        p.poly(f([(24, 20), (12, 3), (16, 1), (29, 17)]))
-        p.line(f([(14.5, 5), (20, 13)]), 0.6, cut=True)
-    p.poly([(26, 20), (50, 20), (48, 32), (43, 41), (33, 41), (28, 32)])
-    for f in ((lambda q: q), mirror):
-        p.poly(f([(9, 21), (16, 15), (29, 15), (30, 28), (20, 31), (8, 28)]))
-        p.line(f([(11, 24), (29, 21)]), 0.6, cut=True)
-        p.poly(f([(12, 30), (20, 30), (19.5, 41), (13, 41)]))
-        p.line(f([(12.5, 35), (19.5, 35)]), 0.6, cut=True)
-    p.rect(34.5, 14, 41.5, 20)
-    p.poly([(32, 6), (44, 6), (46.5, 11), (43, 16), (33, 16), (29.5, 11)])
-    p.line([(42, 6.5), (46, 0)], 1.0)
-    p.line([(33, 10.5), (43, 10.5)], 1.2, cut=True)
-    p.line([(38, 21), (38, 31)], 0.6, cut=True)
-    p.line([(30, 25), (46, 25)], 0.6, cut=True)
-    p.line([(31, 33), (45, 33)], 0.6, cut=True)
-
-
-def tsf_crossed_blades(p):  # special forces
-    for f in ((lambda q: q), mirror):
-        p.poly(f([(8, 37), (61, 4), (66, 2.5), (63.5, 7), (10.5, 40)]))
-        p.line(f([(14, 30), (20, 39)]), 1.6)
-        p.line(f([(4, 41), (12, 36)]), 2.2)
-    p.ell(25, 10, 51, 36)
-    p.ring(27.5, 12.5, 48.5, 33.5, 0.7)
-    p.poly([(32, 15), (44, 15), (46.5, 21), (43, 29), (33, 29), (29.5, 21)], erase=True)
-    p.poly([(33, 16), (43, 16), (45.5, 21), (42.3, 28), (33.7, 28), (30.5, 21)])
-    p.line([(33, 20.5), (43, 20.5)], 1.1, cut=True)
-    p.line([(36, 16), (32, 8)], 1.1)
-    p.line([(40, 16), (44, 8)], 1.1)
-
-
-def royal_guard(p):  # samurai-crested TSF helm
-    p.ell(16, -10, 60, 17)
-    p.ell(20, -16, 56, 11, erase=True)
-    p.poly([(31, 11), (45, 11), (47.5, 19), (43.5, 27), (32.5, 27), (28.5, 19)])
-    p.rect(35.5, 6, 40.5, 12)
-    for f in ((lambda q: q), mirror):
-        p.poly(f([(21, 15), (30, 12.5), (30.5, 24), (24, 25)]))
-    p.poly([(22, 26), (54, 26), (51, 35), (25, 35)])
-    p.poly([(26, 35), (50, 35), (47, 41), (29, 41)])
-    for y in (29, 32, 38):
-        p.line([(24, y), (52, y)], 0.55, cut=True)
-    p.line([(32, 18), (44, 18)], 1.3, cut=True)
-    p.line([(38, 20), (38, 26)], 0.6, cut=True)
-
-
 def waves(p, y=34, amp=1.6, n=4, x0=2, x1=74, thick=3.2):
     pts = [(x, y + amp * np.sin((x - x0) / (x1 - x0) * n * 2 * np.pi)) for x in np.linspace(x0, x1, 60)]
     p.poly(pts + [(x1, y + thick + 4), (x0, y + thick + 4)])
@@ -260,179 +249,430 @@ def waves(p, y=34, amp=1.6, n=4, x0=2, x1=74, thick=3.2):
     p.line(pts2, 0.7, cut=True, cap=False)
 
 
-def asa(p):  # amphibious assault mech wading
-    waves(p, 34)
-    p.ell(16, 6, 54, 34)
-    p.poly([(44, 10), (58, 12), (60, 20), (48, 24)])
-    p.line([(48, 15.5), (58, 16.5)], 1.1, cut=True)
-    p.line([(46, 23), (60, 25), (73, 24)], 3.4)
-    p.line([(20, 24), (12, 30), (8, 27)], 3)
-    p.line([(22, 13), (36, 9)], 0.6, cut=True)
-    p.line([(19, 21), (44, 19)], 0.6, cut=True)
-    p.poly([(22, 3), (25, 3), (26, 8), (22, 8)])
-    p.poly([(28, 7), (34, 2), (42, 2), (45, 8)])
-    p.line([(33, 5), (41, 5)], 0.9, cut=True)
 
 
-def landing_craft(p):  # ASA support
+# ---------------------------------------------------------------- TSF figures (v2)
+# A standing TSF in three-quarter profile facing right, ~40 units tall. Parts are drawn
+# back to front with tones (far side darker) and seams so the armour plates read.
+
+def _shift(pts, dx=0, dy=0):
+    return [(x + dx, y + dy) for x, y in pts]
+
+
+def tsf_figure(p, x=0, y=0, jump=True, head=True, far_arm=True, near_arm="low", stance=0):
+    S = lambda pts: _shift(pts, x, y)
+    p.set(seam=True)
+    # far leg
+    p.set(tone=0.45)
+    p.poly(S([(29 - stance, 20), (34 - stance, 20), (33 - stance, 29), (29 - stance, 29)]))
+    p.poly(S([(28 - stance * 1.6, 29), (33 - stance * 1.4, 29), (32 - stance * 1.8, 38.5), (27 - stance * 2, 38.5)]))
+    p.poly(S([(24 - stance * 2, 38.5), (33 - stance * 1.8, 38.5), (33 - stance * 1.8, 41), (23 - stance * 2, 41)]))
+    if jump:  # hip jump units
+        p.set(tone=0.6)
+        p.poly(S([(31, 14), (22, 24.5), (19, 24), (18.5, 21), (28, 12)]))
+        p.poly(S([(22, 24.5), (19.5, 28), (16.5, 26.5), (19, 24)]))
+        p.line(S([(27.5, 15), (21, 22.5)]), 0.45, cut=True)
+    if far_arm:
+        p.set(tone=0.42)
+        p.poly(S([(28, 7.5), (33, 7.5), (33, 12.5), (28, 12.5)]))
+        p.poly(S([(29, 12), (32, 12), (31.5, 19), (28.5, 19)]))
+    # torso
+    p.set(tone=0.95)
+    p.poly(S([(31, 7), (40, 6.5), (42.5, 11.5), (40.5, 17.5), (32, 17.5), (30, 12)]))
+    p.set(tone=0.7)
+    p.poly(S([(32.5, 17.5), (40, 17.5), (39, 21.5), (33.5, 21.5)]))
+    # near leg
+    p.set(tone=0.85)
+    p.poly(S([(34.5 + stance, 21), (40.5 + stance, 21), (40.5 + stance, 29.5), (35.5 + stance, 30.5)]))
+    p.poly(S([(36.5 + stance * 1.4, 30), (41.5 + stance * 1.4, 30), (42.5 + stance * 1.6, 38.5), (36.5 + stance * 1.6, 38.5)]))
+    p.set(tone=1.0)
+    p.poly(S([(38.5 + stance * 1.3, 27.5), (43 + stance * 1.3, 28.5), (42 + stance * 1.4, 33), (38 + stance * 1.3, 32)]))
+    p.set(tone=0.8)
+    p.poly(S([(35.5 + stance * 1.6, 38.5), (45.5 + stance * 1.6, 38.5), (46.5 + stance * 1.6, 41), (34.5 + stance * 1.6, 41)]))
+    if head:
+        p.set(tone=1.0)
+        p.poly(S([(33.5, 1.8), (39, 1.8), (40.5, 4.5), (38.5, 7), (34.5, 7), (33, 4.5)]))
+        p.line(S([(35.5, 2), (32, -0.5)]), 0.55)
+        p.line(S([(36, 4.2), (40.2, 4.2)]), 0.7, cut=True)
+    # near shoulder block
+    p.set(tone=1.0)
+    p.poly(S([(36.5, 6.5), (44.5, 5.5), (46, 12.5), (39, 14)]))
+    p.line(S([(38, 9.5), (45, 8.6)]), 0.45, cut=True)
+    p.set(tone=0.9)
+    if near_arm == "low":
+        p.poly(S([(39, 13), (42.5, 13), (42, 19.5), (38.5, 19.5)]))
+        p.poly(S([(38.5, 19), (42.5, 19), (42, 25), (39, 25)]))
+    p.set(seam=False)
+    return S
+
+
+def _rifle(p, S, tone=0.75):
+    p.set(tone=tone, seam=True)
+    p.poly(S([(38, 16.5), (40, 13.5), (52, 12.5), (52, 15.8), (43, 17.6)]))
+    p.poly(S([(52, 13.3), (66, 12.6), (66, 14.4), (52, 15)]))
+    p.poly(S([(44, 16.8), (47, 16.4), (46.5, 21), (43.8, 21)]))
+    p.set(tone=0.9)
+    p.poly(S([(39, 13), (42.5, 12.5), (45.5, 16.5), (42, 18)]))
+    p.set(seam=False)
+
+
+def tsf_rifle(p):  # (not used for the kept battalion icon; handy base)
+    S = tsf_figure(p, near_arm=None)
+    _rifle(p, S)
+
+
+def tsf_support(p):  # TSF behind a tall multipurpose shield, container on the back
+    p.set(tone=0.55, seam=True)
+    p.rect(17, 7, 28, 25, r=1)
+    p.line([(18.5, 13), (26.5, 13)], 0.45, cut=True)
+    p.line([(18.5, 19), (26.5, 19)], 0.45, cut=True)
+    S = tsf_figure(p, x=-2, jump=False, near_arm=None)
+    p.set(tone=0.85, seam=True)
+    p.poly([(41, 5), (50, 6.5), (51, 33), (47, 37), (42, 36), (41.5, 20)])
+    p.poly([(50, 6.5), (53, 8.5), (53.5, 31), (51, 33)])
+    p.set(tone=0.95)
+    p.poly([(38, 13), (42, 12.5), (44, 17), (40, 18.5)])
+    p.line([(43, 10), (49.5, 10.8)], 0.45, cut=True)
+    p.line([(43, 30), (49.5, 30.5)], 0.45, cut=True)
+    p.rect(44, 18, 48, 24, cut=True)
+    p.set(seam=False)
+
+
+def tsf_blade(p):  # special forces: lunging TSF, long blade forward, second on the back
+    p.set(tone=0.5, seam=True)
+    p.poly([(22, 18), (13, 2), (15, 1), (25, 16)])
+    S = tsf_figure(p, x=-6, stance=3, near_arm=None)
+    p.set(tone=0.9, seam=True)
+    p.poly([(33, 12), (37, 11.5), (41, 9), (43, 11.5), (38, 15), (34, 16)])
+    p.set(tone=1.0)
+    p.poly([(41, 10.5), (72, 1.5), (74, 1.8), (43, 12.3)])
+    p.set(tone=0.7)
+    p.poly([(39, 9.6), (41.2, 8.4), (44, 13.2), (41.8, 14.2)])
+    p.line([(46, 9.6), (70, 2.5)], 0.35, cut=True)
+    p.set(seam=False)
+
+
+def royal_guard(p):  # Imperial Royal Guard TSF: forward crest blade, katana held low
+    S = tsf_figure(p, x=-2, near_arm=None)
+    p.set(tone=1.0, seam=True)
+    p.poly([(36, 2.5), (40, 0.2), (49, -1.5), (41, 2), (38, 3.5)])
+    p.set(tone=0.9)
+    p.poly([(37, 13), (40.5, 12.5), (43, 19), (39.5, 20)])
+    p.poly([(39.5, 19), (43, 19), (45.5, 24), (42.5, 25)])
+    p.set(tone=1.0)
+    p.poly([(44, 23), (46, 24.5), (66, 38.5), (68, 40), (65, 39), (44.5, 25.5)])
+    p.set(tone=0.6)
+    p.poly([(41.5, 21.6), (44.2, 20.8), (46.4, 25.4), (44, 26.4)])
+    p.set(seam=False)
+
+
+def tsa(p):  # heavy tactical surface attacker: hunched, twin shoulder gun pods
+    p.set(seam=True)
+    p.set(tone=0.45)
+    p.poly([(25, 22), (31, 22), (30, 31), (25, 31)])
+    p.poly([(22, 31), (29, 31), (29, 38.5), (21, 38.5)])
+    p.poly([(18, 38.5), (30, 38.5), (30, 41), (17, 41)])
+    p.set(tone=0.55)
+    p.rect(14, 8, 28, 22, r=2)
+    p.set(tone=0.95)
+    p.poly([(22, 9), (38, 6), (46, 10), (47, 19), (40, 24), (24, 24), (20, 16)])
+    p.line([(24, 15), (44, 13)], 0.45, cut=True)
+    p.set(tone=0.8)
+    p.poly([(32, 23), (40, 23), (41, 31), (34, 32)])
+    p.poly([(34, 31), (41, 31), (43, 38.5), (34, 38.5)])
+    p.set(tone=1.0)
+    p.poly([(37, 27.5), (42.5, 28.5), (42, 33), (37, 32)])
+    p.set(tone=0.8)
+    p.poly([(32, 38.5), (46, 38.5), (47, 41), (31, 41)])
+    for yy, tt in ((7, 0.7), (14, 1.0)):
+        p.set(tone=tt)
+        p.rect(36, yy, 54, yy + 5.5, r=2.5)
+        p.line([(40, yy + 2.75), (52, yy + 2.75)], 0.4, cut=True)
+        p.set(tone=tt * 0.85)
+        for k in (1.4, 2.75, 4.1):
+            p.line([(54, yy + k), (68, yy + k)], 0.85, cut=False)
+    p.set(tone=0.9)
+    p.ell(32, 7, 38, 12)
+    p.line([(33.5, 9.5), (37.5, 9.5)], 0.6, cut=True)
+    p.set(seam=False)
+
+
+def tsa_carrier(p):  # TSA support: same frame, cargo container instead of guns
+    p.set(seam=True)
+    p.set(tone=0.45)
+    p.poly([(25, 22), (31, 22), (30, 31), (25, 31)])
+    p.poly([(22, 31), (29, 31), (29, 38.5), (21, 38.5)])
+    p.poly([(18, 38.5), (30, 38.5), (30, 41), (17, 41)])
+    p.set(tone=0.7)
+    p.rect(6, 2, 32, 17, r=1)
+    for xx in (12.5, 19, 25.5):
+        p.line([(xx, 3.5), (xx, 15.5)], 0.45, cut=True)
+    p.set(tone=0.95)
+    p.poly([(22, 12), (38, 9), (46, 13), (47, 21), (40, 25), (24, 25), (20, 18)])
+    p.set(tone=0.8)
+    p.poly([(32, 24), (40, 24), (41, 31), (34, 32)])
+    p.poly([(34, 31), (41, 31), (43, 38.5), (34, 38.5)])
+    p.set(tone=1.0)
+    p.poly([(37, 27.5), (42.5, 28.5), (42, 33), (37, 32)])
+    p.set(tone=0.8)
+    p.poly([(32, 38.5), (46, 38.5), (47, 41), (31, 41)])
+    p.poly([(42, 15), (48, 14), (52, 22), (48, 24)])
+    p.set(tone=0.9)
+    p.ell(33, 10, 39, 15)
+    p.line([(34.5, 12.5), (38.5, 12.5)], 0.6, cut=True)
+    p.set(seam=False)
+
+
+def asa(p):  # amphibious attacker: headless hull, arm gun pods, wading
+    p.set(seam=True)
+    p.set(tone=0.5)
+    p.poly([(26, 24), (32, 24), (31, 33), (26, 33)])
+    p.set(tone=0.95)
+    p.poly([(14, 14), (24, 6), (40, 4), (52, 9), (54, 17), (46, 24), (24, 26), (15, 22)])
+    p.line([(20, 13), (50, 11)], 0.45, cut=True)
+    p.line([(36, 5), (34, 25)], 0.45, cut=True)
+    p.set(tone=0.7)
+    p.poly([(44, 9), (51, 10), (51, 13.5), (45, 13)])
+    p.set(tone=0.85)
+    p.poly([(36, 24), (43, 24), (44, 34), (37, 34)])
+    p.set(tone=1.0)
+    p.rect(42, 15, 62, 21, r=2.5)
+    p.line([(62, 17), (72, 17)], 1.0)
+    p.line([(62, 19), (70, 19)], 1.0)
+    p.set(tone=0.6)
+    p.rect(10, 17, 26, 22, r=2.2)
+    p.set(seam=False)
+    p.set(tone=0.55)
     waves(p, 32)
-    p.poly([(6, 18), (60, 18), (71, 25), (66, 33), (10, 33)])
-    p.poly([(10, 18), (12, 10), (24, 10), (26, 18)])
-    p.rect(17, 4, 19, 10)
-    p.line([(13, 13.5), (23, 13.5)], 1, cut=True)
-    for x in (32, 44):
-        p.rect(x, 11, x + 9, 18)
-        p.line([(x, 14.5), (x + 9, 14.5)], 0.5, cut=True)
-    p.line([(10, 25), (66, 25)], 0.6, cut=True)
 
 
-def tsa(p):  # squat tactical surface attacker
-    p.poly([(9, 22), (19, 12), (52, 11), (66, 19), (62, 28), (13, 28)])
-    p.ell(27, 6, 41, 16)
-    p.line([(30, 10.5), (39, 10.5)], 1, cut=True)
-    p.line([(54, 20), (74, 19.5)], 2.6)
-    p.line([(54, 25), (71, 25.5)], 2)
-    for x in (16, 42):
-        p.poly([(x, 27), (x + 8, 27), (x + 10, 37), (x + 11, 40), (x - 2, 40), (x - 1, 37)])
-        p.line([(x - 1, 37), (x + 10, 37)], 0.6, cut=True)
-    p.line([(14, 20), (60, 19)], 0.6, cut=True)
-    p.line([(26, 13), (24, 27)], 0.6, cut=True)
+def landing_craft(p):  # ASA support: amphibious transport
+    p.set(seam=True, tone=0.95)
+    p.poly([(5, 18), (60, 18), (71, 24), (66, 32), (9, 32)])
+    p.set(tone=0.75)
+    p.poly([(9, 18), (11, 9), (25, 9), (27, 18)])
+    p.rect(16.5, 3, 18.5, 9)
+    p.line([(12, 12.5), (24, 12.5)], 0.9, cut=True)
+    p.set(tone=0.6)
+    for xx in (31, 44):
+        p.rect(xx, 10, xx + 11, 18)
+        p.line([(xx + 5.5, 11), (xx + 5.5, 17)], 0.4, cut=True)
+    p.set(seam=False)
+    p.line([(9, 24.5), (66, 24.5)], 0.45, cut=True)
+    p.set(tone=0.55)
+    waves(p, 31)
 
 
-def tsa_carrier(p):  # TSA support: cargo pod on legs
-    p.poly([(10, 22), (18, 17), (58, 17), (66, 22), (62, 28), (14, 28)])
-    p.rect(14, 4, 56, 17, r=1.5)
-    for x in (24, 34, 44):
-        p.line([(x, 6), (x, 15)], 0.6, cut=True)
-    p.line([(16, 10.5), (54, 10.5)], 0.6, cut=True)
-    p.ell(56, 17, 66, 25)
-    p.line([(59, 21), (64, 21)], 0.9, cut=True)
-    for x in (16, 42):
-        p.poly([(x, 27), (x + 8, 27), (x + 10, 37), (x + 11, 40), (x - 2, 40), (x - 1, 37)])
+def xg70(p):  # strategic mobile fortress: wedge hull, deck tower, bow cannon, forearms
+    p.set(seam=True)
+    p.set(tone=0.55)
+    p.rect(8, 22, 34, 31, r=2)
+    p.rect(38, 20, 64, 29, r=2)
+    p.set(tone=0.95)
+    p.poly([(1, 19), (8, 12), (28, 9), (58, 10), (70, 13), (73, 17), (70, 20), (60, 23), (30, 26), (5, 25)])
+    p.set(tone=1.0)
+    p.poly([(16, 9.5), (22, 3.5), (42, 2.5), (50, 6), (52, 10)])
+    p.set(tone=0.75)
+    p.poly([(62, 14.5), (76, 15.5), (76, 18), (63, 19)])
+    p.set(seam=False)
+    for xx in (12, 18, 24, 42, 48, 54):
+        p.line([(xx, 27), (xx + 4, 27)], 0.6, cut=True)
+    p.line([(4, 18.5), (70, 16.5)], 0.45, cut=True)
+    for xx in (22, 36, 50):
+        p.line([(xx, 10), (xx - 2, 25)], 0.45, cut=True)
+    for xx in (26, 32, 38, 44):
+        p.rect(xx, 5.5, xx + 3, 7.5, cut=True)
+    p.ell(56, 12.5, 61, 17.5, cut=True)
 
 
-def xg70(p):  # strategic fortress: armoured hull, twin bow cannons, underslung arms
-    p.poly([(2, 24), (8, 15), (28, 11), (33, 4), (48, 4), (53, 11), (64, 13), (70, 19), (64, 28), (40, 32), (8, 31)])
-    p.poly([(60, 13), (76, 14.5), (76, 17), (64, 18.5)])
-    p.poly([(60, 22), (76, 23), (76, 25.5), (62, 27)])
-    p.poly([(12, 29), (22, 29), (26, 38), (21, 41), (18, 35)])
-    p.poly([(40, 30), (50, 29), (56, 37), (51, 41), (46, 34)])
-    p.line([(10, 21), (60, 20)], 0.6, cut=True)
-    p.line([(30, 11.5), (54, 11.5)], 0.6, cut=True)
-    p.line([(28, 12), (24, 30)], 0.6, cut=True)
-    p.ell(35, 14, 47, 26, cut=True)
-    p.ell(37.5, 16.5, 44.5, 23.5)
-    p.rect(36, 6.5, 45, 9, cut=True)
+# ---------------------------------------------------------------- BETA (v2)
+
+def jleg(p, hip, knee, foot, w, toe=1.5):
+    p.line([hip, knee, foot], w)
+    p.line([foot, (foot[0] + toe, foot[1])], w * 0.7)
 
 
-# ---------------------------------------------------------------- BETA
-
-def legs(p, xs, top, foot=40, w=1.4, spread=3):
-    mid = sum(xs) / len(xs)
-    for x in xs:
-        d = spread if x >= mid else -spread
-        knee = (x + d * 1.4, top + (foot - top) * 0.3 - 2)
-        p.line([(x, top), knee, (x + d * 0.6, foot)], w)
-        p.line([(x + d * 0.6, foot), (x + d * 1.3, foot)], w * 0.8)
-
-
-def beta_soldier(p):
-    legs(p, (24, 31, 36), 28, w=2.4, spread=2)
-    p.ell(14, 12, 44, 32)
-    p.ell(34, 2, 66, 26)
-    p.line(curve((48, 22), (62, 30), (58, 39)), 3.2)
-    p.line([(58, 39), (62, 40)], 1.5)
-    for i in range(7):
-        a = np.pi * (0.15 + 0.1 * i)
-        x, y = 50 + 14 * np.cos(a - 0.6), 14 + 10 * np.sin(a - 0.6)
-        p.line([(x, y), (x - 1.2, y - 3)], 0.7, cut=True)
-    p.line(curve((40, 18), (52, 24), (64, 14)), 0.7, cut=True)
+def teeth(p, a, b, n, length, up=True, w=None):
+    """light teeth along segment a-b, pointing up or down from it"""
+    w = w or ((b[0] - a[0]) / n) * 0.55
+    for i in range(n):
+        t = (i + 0.5) / n
+        x, y = a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t
+        d = -length if up else length
+        p.poly([(x - w / 2, y), (x + w / 2, y), (x + w * 0.3, y + d), (x - w * 0.3, y + d)])
 
 
-def beta_warrior(p):
-    legs(p, (16, 24, 32), 26, w=1.5)
-    p.ell(6, 4, 42, 30)
-    for cx, cy, r in ((14, 12, 2.2), (22, 9, 1.8), (30, 13, 2.4), (18, 20, 1.9), (34, 21, 1.7), (26, 25, 1.5)):
-        p.ell(cx - r, cy - r, cx + r, cy + r, cut=True)
-    p.line(curve((38, 14), (60, 4), (66, 22)), 4)
-    p.ell(60, 19, 72, 31)
-    p.line([(62, 27), (70, 27)], 0.8, cut=True)
-    p.line(curve((38, 22), (50, 30), (54, 39)), 2.2)
+def beta_soldier(p):  # hunched biped, huge toothed head-mass, long clawed arms
+    p.set(tone=0.45)
+    jleg(p, (24, 27), (20, 33), (23, 40.5), 3.2)
+    p.set(tone=0.7)
+    jleg(p, (31, 28), (36, 33), (33, 40.5), 3.4)
+    p.set(tone=0.8)
+    p.ell(14, 11, 40, 32)
+    p.set(tone=1.0)
+    p.ell(28, 2, 64, 27)
+    p.poly([(46, 15), (63, 12), (65, 19), (48, 23)], cut=True)
+    p.set(tone=1.0)
+    teeth(p, (47.5, 15.3), (62.5, 12.5), 6, 2.2, up=False)
+    teeth(p, (48.5, 22.6), (64, 18.8), 6, 2.0, up=True)
+    p.set(tone=0.75)
+    p.line([(40, 21), (49, 29), (55, 38)], 2.7)
+    for dx, dy in ((4, 2.5), (2, 3.5), (-1, 3.5)):
+        p.line([(55, 38), (55 + dx, 38 + dy)], 0.9)
+    p.line(curve((18, 20), (26, 27), (36, 28)), 0.45, cut=True)
+    p.line(curve((32, 9), (38, 6), (46, 5)), 0.45, cut=True)
 
 
-def beta_tank(p):
-    legs(p, (16, 22, 28, 34, 40, 46), 28, foot=39, w=1.5, spread=2.5)
-    p.ell(10, 14, 58, 34)
-    p.ell(46, 10, 72, 34)
-    p.ell(54, 15, 70, 30, cut=True)
-    for i in range(9):
-        a = 2 * np.pi * i / 9
-        cx, cy = 62 + 6.2 * np.cos(a), 22.5 + 6.2 * np.sin(a)
-        p.poly([(cx + 1.3 * np.sin(a), cy - 1.3 * np.cos(a)), (cx - 1.3 * np.sin(a), cy + 1.3 * np.cos(a)),
-                (62 + 3.4 * np.cos(a), 22.5 + 3.4 * np.sin(a))], cut=True, erase=True)
-    p.line(curve((16, 22), (30, 16), (46, 20)), 0.6, cut=True)
+def beta_warrior(p):  # biped with domed, pocked head sack and a forward proboscis arm
+    p.set(tone=0.45)
+    jleg(p, (22, 26), (18, 33), (21, 40.5), 2.2)
+    p.set(tone=0.7)
+    jleg(p, (30, 26), (35, 33), (32, 40.5), 2.4)
+    p.set(tone=0.8)
+    p.ell(16, 16, 40, 30)
+    p.set(tone=1.0)
+    p.ell(6, 1, 42, 24)
+    for y0 in (6, 11, 16):
+        p.line(curve((9, y0 + 3), (24, y0 - 3), (40, y0 + 2)), 0.45, cut=True)
+    for cx, cy in ((16, 8), (30, 13), (22, 18)):
+        p.ell(cx - 0.8, cy - 0.8, cx + 0.8, cy + 0.8, cut=True)
+    p.set(tone=0.85)
+    p.line(curve((38, 16), (54, 6), (62, 18)), 3.4)
+    p.line(curve((62, 18), (66, 26), (64, 31)), 2.6)
+    for dx, dy in ((3, 3), (0, 4), (-3, 3)):
+        p.line([(64, 31), (64 + dx, 31 + dy)], 0.9)
+    p.set(tone=0.7)
+    p.line(curve((38, 24), (46, 30), (48, 37)), 1.8)
+    p.line([(48, 37), (51, 39)], 0.9)
+    p.ell(36, 18, 39, 21, cut=True)
 
 
-def beta_grappler(p):
-    legs(p, (12, 20, 28), 30, w=2.2, spread=2)
-    p.ell(4, 12, 40, 36)
-    p.line(curve((32, 20), (44, 6), (52, 10)), 4.6)
-    p.poly([(48, 6), (64, 1), (74, 6), (66, 9), (56, 10)])
-    p.poly([(50, 12), (64, 13), (72, 18), (60, 18)])
-    p.line(curve((34, 28), (46, 30), (52, 26)), 3.6)
-    p.poly([(49, 23), (62, 21), (69, 26), (60, 28)])
-    p.poly([(50, 28), (60, 30), (65, 34), (55, 33)])
-    for y in (18, 24, 30):
-        p.line(curve((8, y), (20, y - 3), (34, y)), 0.6, cut=True)
+def beta_tank(p):  # small hexapod: round body, gaping toothed maw in front
+    p.set(tone=0.5)
+    for x in (14, 24, 34):
+        jleg(p, (x, 28), (x - 4, 32), (x - 2, 40.5), 1.6, toe=-1.2)
+    p.set(tone=0.75)
+    for x in (20, 30, 40):
+        jleg(p, (x, 29), (x + 4, 33), (x + 2.5, 40.5), 1.7)
+    p.set(tone=0.9)
+    p.ell(8, 10, 54, 34)
+    p.set(tone=1.0)
+    p.ell(42, 6, 72, 34)
+    p.ell(50, 12, 70, 30, cut=True)
+    p.set(tone=1.0)
+    for i in range(11):
+        a = 2 * np.pi * i / 11
+        cx, cy = 60 + 9.6 * np.cos(a), 21 + 8.6 * np.sin(a)
+        ix, iy = 60 + 5.2 * np.cos(a), 21 + 4.6 * np.sin(a)
+        nx, ny = -np.sin(a) * 1.3, np.cos(a) * 1.2
+        p.poly([(cx + nx, cy + ny), (cx - nx, cy - ny), (ix, iy)])
+    p.ell(44, 8, 47, 11, cut=True)
+    p.line(curve((12, 20), (28, 13), (44, 16)), 0.45, cut=True)
+    p.line(curve((12, 26), (28, 22), (44, 26)), 0.45, cut=True)
 
 
-def beta_destroyer(p):
-    legs(p, (12, 19, 26, 33, 40), 30, foot=40, w=1.6, spread=2.5)
-    p.ell(6, 12, 46, 34)
-    p.poly([(36, 4), (52, 2), (66, 10), (72, 22), (68, 34), (54, 38), (44, 30), (40, 18)])
-    for k in (0.75, 0.5):
-        cx, cy = 56, 20
-        pts = [(36, 4), (52, 2), (66, 10), (72, 22), (68, 34), (54, 38), (44, 30), (40, 18), (36, 4)]
-        p.line([(cx + (x - cx) * k, cy + (y - cy) * k) for x, y in pts], 0.6, cut=True, cap=False)
-    p.line([(12, 22), (40, 20)], 0.6, cut=True)
+def beta_grappler(p):  # big quadruped body, two huge pincer forearms
+    p.set(tone=0.45)
+    for x in (12, 26):
+        jleg(p, (x, 28), (x - 4, 33), (x - 2, 40.5), 2.6, toe=-1.5)
+    p.set(tone=0.85)
+    p.ell(4, 6, 44, 34)
+    for y in (12, 18, 24):
+        p.line(curve((8, y + 4), (24, y - 2), (42, y + 2)), 0.45, cut=True)
+    p.set(tone=0.7)
+    for x in (18, 32):
+        jleg(p, (x, 30), (x + 4, 34), (x + 2, 40.5), 2.8)
+    p.set(tone=0.75)
+    p.line(curve((36, 26), (46, 31), (52, 26)), 4.2)
+    p.poly([(49, 22), (63, 20), (71, 25), (62, 27), (55, 29)])
+    p.poly([(52, 27), (62, 28.5), (68, 33), (58, 32)])
+    p.set(tone=1.0)
+    p.line(curve((34, 14), (44, 4), (52, 9)), 4.8)
+    p.poly([(48, 4), (62, 0.5), (73, 5), (64, 8), (55, 9.5)])
+    p.poly([(51, 10), (62, 11), (71, 15.5), (59, 16)])
+    p.ell(40, 18, 43, 21, cut=True)
 
 
-def beta_fort(p):
-    for i, x in enumerate((3, 10, 17, 24, 52, 59, 66, 73)):
-        top = (30 if x < 38 else 46, 10)
-        p.line(curve(top, ((top[0] + x) / 2, 8 + abs(x - 38) / 6), (x, 41)), 1.3)
-    p.ell(22, 3, 52, 16)
-    p.ell(26, 5, 34, 11, cut=True)
-    p.line(curve((48, 10), (66, 6), (64, 24)), 2.6)
-    p.line(curve((64, 24), (62, 30), (56, 32)), 1.8)
-    p.poly([(56, 30), (52, 35), (58, 33.5)])
-    p.line(curve((26, 12), (38, 14), (50, 10)), 0.6, cut=True)
+def beta_destroyer(p):  # armoured frontal carapace on a hexapod body
+    p.set(tone=0.45)
+    for x in (10, 20, 30):
+        jleg(p, (x, 29), (x - 4, 33), (x - 2, 40.5), 1.9, toe=-1.2)
+    p.set(tone=0.75)
+    p.ell(4, 12, 46, 35)
+    p.line(curve((8, 22), (24, 17), (42, 21)), 0.45, cut=True)
+    p.set(tone=0.7)
+    for x in (16, 26, 36):
+        jleg(p, (x, 30), (x + 4, 34), (x + 2, 40.5), 2.0)
+    shell = [(34, 5), (50, 1), (64, 7), (72, 19), (70, 32), (58, 39), (46, 35), (40, 22)]
+    p.set(tone=1.0, seam=True)
+    p.poly(shell)
+    p.set(seam=False)
+    cx, cy = 57, 20
+    for k, tt in ((0.72, 0.85), (0.44, 0.7)):
+        p.set(tone=tt, seam=True)
+        p.poly([(cx + (x - cx) * k, cy + (y - cy) * k) for x, y in shell])
+    p.set(seam=False)
 
 
-def beta_heavy_laser(p):
-    legs(p, (14, 22, 30, 38, 46, 54), 30, foot=41, w=1.3, spread=3)
-    p.ell(8, 10, 62, 36)
-    p.ell(28, 0, 60, 26)
-    p.ring(32, 3.5, 56, 22.5, 1.2)
-    p.ell(39, 8, 49, 18, cut=True)
-    p.line(curve((12, 26), (34, 34), (58, 26)), 0.6, cut=True)
+def beta_fort(p):  # towering decapod with a long stinger tail
+    p.set(tone=0.5)
+    for x in (6, 16, 58, 68):
+        top = (31 if x < 38 else 45, 10)
+        p.line(curve(top, ((top[0] + x) / 2, 9 + abs(x - 38) / 7), (x, 41)), 1.1)
+    p.set(tone=0.75)
+    for x in (1, 11, 22, 54, 64, 74):
+        top = (30 if x < 38 else 46, 11)
+        p.line(curve(top, ((top[0] + x) / 2, 7 + abs(x - 38) / 7), (x, 41)), 1.4)
+    p.set(tone=1.0)
+    p.ell(20, 2, 54, 17)
+    p.line(curve((22, 11), (37, 15), (52, 11)), 0.45, cut=True)
+    p.ell(25, 5, 30, 9, cut=True)
+    p.set(tone=0.9)
+    p.line(curve((50, 8), (68, 3), (66, 22)), 2.6)
+    p.line(curve((66, 22), (64, 30), (56, 32)), 1.8)
+    p.poly([(57, 30), (51, 35.5), (58, 33.5)])
+    p.set(tone=0.7)
+    p.line([(37, 16), (37, 27)], 1.2)
+    p.ell(35, 26, 39, 30)
 
 
-def beta_hive(p):  # A-target: hive monument
+def beta_heavy_laser(p):  # bulky ovoid body crowned by a huge lens eye, short legs
+    p.set(tone=0.45)
+    for x in (12, 22, 32):
+        jleg(p, (x, 30), (x - 4, 34), (x - 2, 40.5), 1.7, toe=-1.2)
+    p.set(tone=0.75)
+    for x in (40, 50, 58):
+        jleg(p, (x, 30), (x + 4, 34), (x + 2, 40.5), 1.8)
+    p.set(tone=0.85)
+    p.ell(6, 12, 64, 36)
+    p.line(curve((10, 26), (34, 33), (60, 26)), 0.45, cut=True)
+    p.set(tone=1.0)
+    p.ell(26, 0, 62, 28)
+    p.ell(30.5, 3.5, 57.5, 24.5, cut=True)
+    p.set(tone=0.55)
+    p.ell(33, 5.5, 55, 22.5)
+    p.ell(38.5, 8.5, 49.5, 19.5, cut=True)
+    p.line(curve((35, 9), (40, 5.5), (47, 6)), 0.6, cut=True)
+
+
+def beta_hive(p):  # hive monument: ribbed spire rising from a mound
+    p.set(tone=0.7)
     p.ell(2, 31, 74, 52)
-    p.poly([(29, 34), (34, 12), (38, 0), (42, 12), (47, 34)])
-    for x, h in ((18, 22), (58, 20), (10, 28), (66, 27)):
-        p.poly([(x - 4, 36), (x - 0.5, h), (x + 0.5, h), (x + 4, 36)])
-    for y in (10, 17, 24, 30):
-        w = 4 + (y / 34) * 8
-        p.line([(38 - w / 2, y), (38 + w / 2, y + 1)], 0.6, cut=True)
-    p.line(curve((6, 37), (38, 33), (70, 37)), 0.6, cut=True)
+    p.line(curve((6, 37), (38, 32), (70, 37)), 0.45, cut=True)
+    p.set(tone=0.8)
+    for x, h in ((10, 28), (66, 27), (18, 21), (58, 19)):
+        p.poly([(x - 3.5, 36), (x - 0.4, h), (x + 0.4, h), (x + 3.5, 36)])
+    p.set(tone=1.0)
+    p.poly([(29, 35), (33.5, 13), (37.5, 0), (38.5, 0), (42.5, 13), (47, 35)])
+    for y in (8, 14, 20, 26, 31):
+        w = 2 + (y / 35) * 16
+        p.line(curve((38 - w / 2, y), (38, y + 1.6), (38 + w / 2, y)), 0.5, cut=True)
 
 
 EMBLEMS = {
     "mbt": mbt, "ifv": ifv, "sp_howitzer": sp_howitzer, "towed_gun": towed_gun, "mlrs": mlrs,
     "rocket_truck": rocket_truck, "attack_heli": attack_heli, "scout_heli": scout_heli, "uav": uav,
-    "dagger_wings": dagger_wings, "tsf_bust": tsf_bust, "tsf_crossed_blades": tsf_crossed_blades,
+    "dagger_wings": dagger_wings, "tsf_support": tsf_support, "tsf_blade": tsf_blade, "tsf_rifle": tsf_rifle,
     "royal_guard": royal_guard, "asa": asa, "landing_craft": landing_craft, "tsa": tsa,
     "tsa_carrier": tsa_carrier, "xg70": xg70, "beta_soldier": beta_soldier, "beta_warrior": beta_warrior,
     "beta_tank": beta_tank, "beta_grappler": beta_grappler, "beta_destroyer": beta_destroyer,
@@ -461,15 +701,14 @@ def render(name, colour, W=DW, H=DH, pad=1.0):
     p = Pen(W, H, k, ox, oy, min_px=0.9 if small else 0.0)
     fn(p)
     body, cut = p.masks()
+    lam, tone = p.lighting()
     if small:  # panel lines vanish at map scale
-        cut = cut * 0.5
+        cut = cut * 0.45
     yy = np.linspace(0, 1, H)[:, None] * np.ones((1, W))
-    shade = 1.0 - 0.38 * yy
-    m = (body > 0.5).astype(np.float32)
-    top = np.clip(m - np.vstack([np.zeros((1, W)), m[:-1]]), 0, 1)
-    rgb = np.asarray(colour, np.float32)[None, None, :] * (0.62 + 0.45 * shade)[..., None]
+    f = 0.42 + 0.52 * tone + 0.55 * (lam - 0.5) - 0.12 * yy
+    rgb = np.asarray(colour, np.float32)[None, None, :] * f[..., None]
+    cut = np.clip(cut * 1.5, 0, 1)
     rgb = rgb * (1 - 0.8 * cut[..., None]) + INK * 0.8 * cut[..., None]
-    rgb = rgb + top[..., None] * 38
     grown = np.asarray(Image.fromarray((body > 0.35).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(3))).astype(np.float32) / 255
     edge = (grown > 0) & (body < 0.5)
     rgb[edge] = INK

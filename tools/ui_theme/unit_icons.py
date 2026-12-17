@@ -59,7 +59,7 @@ ICONS = {
 # hand-drawn emblem per icon (tools/ui_theme/emblems.py); icons not listed keep their
 # original cut-out silhouette (the standard TSF battalion).
 EMBLEM = {
-    "tsf_sub_unit_icon": "tsf_bust", "tsf_sf_unit_icon": "tsf_crossed_blades", "MVLV_tsf_UAV_icon": "uav",
+    "tsf_sub_unit_icon": "tsf_support", "tsf_sf_unit_icon": "tsf_blade", "MVLV_tsf_UAV_icon": "uav",
     "asa_unit_icon": "asa", "asa_sub_unit_icon": "landing_craft", "tsa_unit_icon": "tsa",
     "tsa_sub_unit_icon": "tsa_carrier", "xg_unit_icon": "xg70", "unit_mountain_icon": "royal_guard",
     "unit_marine_icon": "dagger_wings", "unit_MVLV_combined_arms_battalion_icon": "ifv",
