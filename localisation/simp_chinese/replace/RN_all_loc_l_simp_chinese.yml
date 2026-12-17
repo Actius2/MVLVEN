@@ -15,17 +15,17 @@
   retake_anarchy_lands_decision:0 "在 [From.GetName] 设立我们的行政机关"
   retake_anarchy_lands_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？"
   retake_anarchy_lands_coast_decision:0 "在 [From.GetName] 设立我们的行政机关"
-  retake_anarchy_lands_coast_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？
+  retake_anarchy_lands_coast_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？"
   retake_anarchy_lands_far_coast_decision:0 "在 [From.GetName] 设立我们的行政机关"
   retake_anarchy_lands_far_coast_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？"
   retake_anarchy_lands_far_decision:0 "在 [From.GetName] 设立我们的行政机关"
   retake_anarchy_lands_far_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？"
   retake_anarchy_lands_far_far_decision:0 "在 [From.GetName] 设立我们的行政机关"
-  retake_anarchy_lands_far_far_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？
+  retake_anarchy_lands_far_far_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？"
   retake_anarchy_lands_far_far_far_decision:0 "在 [From.GetName] 设立我们的行政机关"
   retake_anarchy_lands_far_far_far_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？"
   retake_anarchy_lands_very_far_decision:0 "在 [From.GetName] 设立我们的行政机关"
-  retake_anarchy_lands_very_far_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？
+  retake_anarchy_lands_very_far_decision_desc:0 "这些地区处于完全的混乱与无政府状态之中，前届政府结束了在 [From.GetName] 上的统治。也许我们应该控制这片领土，在这里建立我们自己的行政机关？当地人正处于悲哀之中，尽管组建新的行政机关需要时间，不过他们应该乐于见到秩序的恢复……吧？"
   retake_anarchy_lands_core_decision:0 "令国旗重新在 [From.GetName] 上空飘扬"
   retake_anarchy_lands_core_decision_desc:0 "[From.GetName] 处于完全的混乱与无政府状态之中，并且最后一个我国的行政人员也离开了 [From.GetName]。[From.GetName] 是我国领土不可分割的一部分，是时候让它回到祖国的怀抱了。"
   retake_anarchy_lands_farest_decision:0 "在 [From.GetName] 设立我们的行政机关"

@@ -38,3 +38,7 @@
   tokyo_fall_t:0 "Fall of Tokyo"
   tokyo_fall_d:0 "One is not looking for how or, but how to die in a beautiful way\n - Sumio Shima"
   tokyo_fall_a:0 "§gWoe to the Fallen"
+ # --- translated from the Japanese localisation ---
+ BETA_ATTACK:0 "BETA"
+ ABILITY_BETA_ATTACK:0 "BETA"
+ ABILITY_BETA_ATTACK_DESC:0 ""

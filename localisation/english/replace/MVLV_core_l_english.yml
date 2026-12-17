@@ -37,3 +37,7 @@
   modifier_army_sub_unit_category_MVLV_xg_defence_factor: "HI-MAERF Defense"
   modifier_army_sub_unit_category_MVLV_xg_speed_factor: "HI-MAERF Speed"
   modifier_army_sub_unit_category_MVLV_xg_max_org_factor: "HI-MAERF Organization"
+ # --- translated from the Japanese localisation ---
+ modifier_army_sub_unit_category_MVLV_tsf_family_attack_factor:0 "TSF-type Division Attack"
+ modifier_army_sub_unit_category_MVLV_tsf_family_defence_factor:0 "TSF-type Division Defense"
+ modifier_army_sub_unit_category_MVLV_tsf_family_speed_factor:0 "TSF-type Division Speed"

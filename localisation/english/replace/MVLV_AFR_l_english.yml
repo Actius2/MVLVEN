@@ -31,7 +31,7 @@
  AFR_SecondaryDefenceLine: "Alternative Defense Line"
  AFR_SecondaryDefenceLine_desc: "If the line is broken through, there is no time to hastily organize another defense line."
  AFR_FortificationGroupTactics: "Fortification Tactics"
- AFR_FortificationGroupTactics_desc: "The fact that East Germany and the Chinese United Front relied on fortifications to delay tactics was a tactic that was proven a long time ago, as demonstrated in the Suez defense."
+ AFR_FortificationGroupTactics_desc: "The fact that East Germany and the Chinese Unified Front relied on fortifications to delay tactics was a tactic that was proven a long time ago, as demonstrated in the Suez defense."
  AFR_RequestMilitaryAids: "Request for Military Aid"
  AFR_RequestMilitaryAids_desc: ""
  AFR_ParticipateInTSFDev: "Participation in Tactical Surface Fighter Development"
@@ -135,3 +135,8 @@
  AFR_tsf_eur_factory: "European TSF Factory"
  AFR_tsf_eur_factory_desc: "Production of old machines is easy with efficient manuals."
 ###events
+ # --- translated from the Japanese localisation ---
+ AFR_many_ethnic_issues:0 "Too Many Ethnic Problems"
+ AFR_many_ethnic_issues_desc:0 "Very few people know the reality of the BETA war. Across this vast continent, most ethnic groups are consumed by their attachment to vested interests and obstruction of outsiders."
+ AFR_repair_idea:0 "Suez Repair Technology"
+ AFR_repair_idea_desc:0 "European repair technology makes Africa's fortresses even stronger."
