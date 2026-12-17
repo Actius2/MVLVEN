@@ -208,8 +208,8 @@ USA = {
 	color_ui = rgb { 108 151 223 }
 }
 JAP = {
-	color = rgb { 170 86 78 }
-	color_ui = rgb { 250 139 128 }
+	color = rgb { 226 222 212 }
+	color_ui = rgb { 246 243 236 }
 }
 SOV = {
 	color = rgb { 112 38 38 }
@@ -240,8 +240,8 @@ EEA = {
 	color_ui = rgb { 242 160 101 }
 }
 EUR = {
-	color = rgb { 62 124 130 }
-	color_ui = rgb { 104 188 196 }
+	color = rgb { 52 64 92 }
+	color_ui = rgb { 112 130 172 }
 }
 OSE = {
 	color = rgb { 118 98 150 }
