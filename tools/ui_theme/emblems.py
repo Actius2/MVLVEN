@@ -688,17 +688,34 @@ def _bbox(fn):
     return xs.min() - 20, ys.min() - 20, xs.max() + 1 - 20, ys.max() + 1 - 20
 
 
-def render(name, colour, W=DW, H=DH, pad=1.0):
-    """Render emblem `name` fitted into a WxH tile, returns RGBA Image."""
+OVER = 3  # final pass is drawn at 3x the icon size, then anti-aliased down
+
+
+def render(name, colour, W=DW, H=DH, pad=1.0, over=OVER):
+    """Render emblem `name` fitted into a WxH tile, returns RGBA Image.
+
+    Everything (shape, lighting, panel lines, outline) is drawn at `over` times the target
+    size and then downsampled with a Lanczos filter, so edges come out anti-aliased."""
+    if over > 1:
+        big = _render(name, colour, W * over, H * over, pad * over, small=H < 20, unit=over)
+        a = np.asarray(big).astype(np.float32)
+        a[..., :3] *= a[..., 3:4] / 255  # premultiply so dark outline does not bleed
+        small = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA").resize((W, H), Image.LANCZOS)
+        s = np.asarray(small).astype(np.float32)
+        s[..., :3] /= np.maximum(s[..., 3:4], 1) / 255
+        return Image.fromarray(np.clip(s, 0, 255).astype(np.uint8), "RGBA")
+    return _render(name, colour, W, H, pad, small=H < 20, unit=1)
+
+
+def _render(name, colour, W, H, pad, small, unit):
     fn = EMBLEMS[name]
     x0, y0, x1, y1 = _bbox(fn)
     k = min((W - 2 * pad) / (x1 - x0), (H - 2 * pad) / (y1 - y0))
-    if W >= DW:
-        k = min(k, 1.0)
+    if W >= DW * unit:
+        k = min(k, 1.0 * unit)
     ox = (W - (x1 - x0) * k) / 2 - x0 * k
     oy = (H - (y1 - y0) * k) / 2 - y0 * k
-    small = H < 20
-    p = Pen(W, H, k, ox, oy, min_px=0.9 if small else 0.0)
+    p = Pen(W, H, k, ox, oy, min_px=(0.9 if small else 0.0) * unit)
     fn(p)
     body, cut = p.masks()
     lam, tone = p.lighting()
@@ -709,7 +726,7 @@ def render(name, colour, W=DW, H=DH, pad=1.0):
     rgb = np.asarray(colour, np.float32)[None, None, :] * f[..., None]
     cut = np.clip(cut * 1.5, 0, 1)
     rgb = rgb * (1 - 0.8 * cut[..., None]) + INK * 0.8 * cut[..., None]
-    grown = np.asarray(Image.fromarray((body > 0.35).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(3))).astype(np.float32) / 255
+    grown = np.asarray(Image.fromarray((body > 0.35).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(2 * unit + 1))).astype(np.float32) / 255
     edge = (grown > 0) & (body < 0.5)
     rgb[edge] = INK
     alpha = np.maximum(body, grown * 0.85) * 255
