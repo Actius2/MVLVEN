@@ -1,4 +1,4 @@
-version="1"
+version="1.0.0"
 replace_path="events"
 replace_path="common/abilities"
 replace_path="common/ai_equipment"
@@ -62,6 +62,6 @@ tags={
 	"National Focuses"
 	"Historical"
 }
-name="MuvluvJP_1.19_Test"
+name="MuvluvEN_1.20.2_TestActius"
 supported_version="1.20.0.0"
-remote_file_id="3372337928"
+path="C:/Users/Netze/Downloads/MVLVJP/MVLVEN"
