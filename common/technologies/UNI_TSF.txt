@@ -547,8 +547,8 @@ technologies = {
 		start_year = 1976
 
 		MVLV_tsf_battalion = {
-			soft_attack = 0.02
-			hard_attack = 0.02
+			soft_attack = 0.04
+			hard_attack = 0.04
 		}	
 		mountaineers = {
 			soft_attack = 0.02
@@ -573,8 +573,8 @@ technologies = {
 		start_year = 1999
 
 		MVLV_tsf_battalion = {
-			soft_attack = 0.02
-			hard_attack = 0.02
+			soft_attack = 0.04
+			hard_attack = 0.04
 		}	
 		mountaineers = {
 			soft_attack = 0.02
@@ -592,8 +592,8 @@ technologies = {
 		start_year = 2000
 
 		MVLV_tsf_battalion = {
-			soft_attack = 0.02
-			hard_attack = 0.02
+			soft_attack = 0.04
+			hard_attack = 0.04
 		}	
 		mountaineers = {
 			soft_attack = 0.02
@@ -610,8 +610,8 @@ technologies = {
 		start_year = 2001
 
 		MVLV_tsf_battalion = {
-			soft_attack = 0.02
-			hard_attack = 0.02
+			soft_attack = 0.04
+			hard_attack = 0.04
 		}	
 		mountaineers = {
 			soft_attack = 0.02
@@ -633,8 +633,8 @@ technologies = {
 		start_year = 1976
 
 		MVLV_tsf_battalion = {
-			defense = 0.02
-			ap_attack = 0.02
+			defense = 0.04
+			ap_attack = 0.04
 		}	
 		mountaineers = {
 			defense = 0.02
@@ -652,8 +652,8 @@ technologies = {
 		start_year = 1999
 
 		MVLV_tsf_battalion = {
-			defense = 0.02
-			ap_attack = 0.02
+			defense = 0.04
+			ap_attack = 0.04
 		}	
 		mountaineers = {
 			defense = 0.02
@@ -671,8 +671,8 @@ technologies = {
 		start_year = 2000
 
 		MVLV_tsf_battalion = {
-			defense = 0.02
-			ap_attack = 0.02
+			defense = 0.04
+			ap_attack = 0.04
 		}	
 		mountaineers = {
 			defense = 0.02
@@ -690,8 +690,8 @@ technologies = {
 		start_year = 2001
 
 		MVLV_tsf_battalion = {
-			defense = 0.02
-			ap_attack = 0.02
+			defense = 0.04
+			ap_attack = 0.04
 		}	
 		mountaineers = {
 			defense = 0.02
@@ -708,7 +708,7 @@ technologies = {
 		start_year = 1976
 
 		MVLV_tsf_battalion = {
-			armor_value = 0.02
+			armor_value = 0.04
 		}	
 		mountaineers = {
 			armor_value = 0.02
@@ -725,7 +725,7 @@ technologies = {
 		start_year = 1999
 
 		MVLV_tsf_battalion = {
-			armor_value = 0.02
+			armor_value = 0.04
 		}	
 		mountaineers = {
 			armor_value = 0.02
@@ -742,7 +742,7 @@ technologies = {
 		start_year = 2000
 
 		MVLV_tsf_battalion = {
-			armor_value = 0.02
+			armor_value = 0.04
 		}	
 		mountaineers = {
 			armor_value = 0.02
@@ -759,7 +759,7 @@ technologies = {
 		start_year = 2001
 
 		MVLV_tsf_battalion = {
-			armor_value = 0.02
+			armor_value = 0.04
 		}	
 		mountaineers = {
 			armor_value = 0.02
