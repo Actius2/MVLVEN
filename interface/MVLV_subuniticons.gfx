@@ -39,14 +39,14 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_unit_MVLV_tsf_specialForces_battalion_icon_medium"
 		#texturefile = "gfx/interface/counters/divisions_large/tsf_sub_unit_icon.dds"
-		textureFile = "gfx/interface/counters/divisions_large/unit_marine_icon.dds"
+		textureFile = "gfx/interface/counters/divisions_large/tsf_sf_unit_icon.dds"
 		noOfFrames = 2
 	}
 
 	SpriteType = {
 		name = "GFX_unit_MVLV_tsf_specialForces_battalion_icon_medium_white"
 		#texturefile = "gfx/interface/counters/divisions_small/onmap_tsf_unit_icon.dds"
-		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_marine_icon.dds"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_tsf_sf_unit_icon.dds"
 		noOfFrames = 2
 	}
 	SpriteType = {
@@ -224,7 +224,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_unit_MVLV_beta_a_target_icon_medium"
-		texturefile = "gfx/interface/counters/divisions_large/beta_srf_unit_icon.dds"
+		textureFile = "gfx/interface/counters/divisions_large/beta_a_target_unit_icon.dds"
 		noOfFrames = 2
 	}
 }

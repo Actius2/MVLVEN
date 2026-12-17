@@ -20,3 +20,10 @@ Run from the repo root (needs Pillow and numpy):
 Change a colour in `materials.py` and re-run to restyle everything at once. Sources are read from git
 revision `SOURCE_REV`, so rebuilds are repeatable. Icons, pictures, portraits, decision and focus art
 are not part of the theme.
+
+## Unit and division icons
+
+`unit_icons.py` rebuilds every counter icon in `gfx/interface/counters/` in one style: the original
+cut-out shape redrawn flat in a faction colour (UN steel for humans, muted red for BETA, amber for the
+XG-70) next to a gunmetal label plate with a text code or the original NATO symbol. Labels and colours
+are set in the `ICONS` table. Run `python tools/ui_theme/unit_icons.py` (add `--preview out.png` for a sheet).
