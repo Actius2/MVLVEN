@@ -7,11 +7,6 @@ focus_tree = {
 			tag = SOA
 			
 		}
-		modifier = {
-			add = 100
-			tag = CEA
-			
-		}
 	}
 	default = no
 	continuous_focus_position = {
