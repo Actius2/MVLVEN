@@ -264,8 +264,8 @@ BET = {
 	color_ui = rgb { 150 120 115 }
 }
 M01 = {
-	color = rgb { 48 16 16 }
-	color_ui = rgb { 165 105 98 }
+	color = rgb { 84 88 52 }
+	color_ui = rgb { 156 162 104 }
 }
 H00 = {
 	color = rgb { 26 17 17 }
