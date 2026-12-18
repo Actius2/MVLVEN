@@ -200,7 +200,11 @@ def build_icon(src, colour, label, small=False, sil_src=None, emblem=None):
         draw_text(rgb, box, label, small)
     out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if emblem:
-        out.alpha_composite(emblems.render(emblem, colour, half, H), (0, 0))
+        # Large counters: keep the symbol inside a 62x28 box. Some lists (army/division list)
+        # draw this frame larger than the row, so a full-height symbol spills into the
+        # rows above and below. Map icons (12px) use the full height.
+        pad = 1.0 if small else 7.0
+        out.alpha_composite(emblems.render(emblem, colour, half, H, pad=pad), (0, 0))
     else:
         out.alpha_composite(silhouette(left, colour), (0, 0))
     out.alpha_composite(Image.fromarray(np.dstack([rgb, a]).round().astype(np.uint8), "RGBA"), (half, 0))
