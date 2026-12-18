@@ -1,4 +1,4 @@
-#他mod渡し用汎用要素
+#Generic elements to hand off to other mods
 on_actions = {
 	on_startup = {
 		effect = {

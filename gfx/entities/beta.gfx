@@ -1,6 +1,6 @@
 objectTypes = {
 
-############## 坦克级 #############
+############## Tank class #############
 	pdxmesh = {
 		name = "Beta_Tank_pdx"
 		file = "gfx/models/units/beta/Beta_Tank.mesh"
@@ -10,7 +10,7 @@ objectTypes = {
 	}
 
 
-############## 坦克级 #############
+############## Tank class #############
 	pdxmesh = {
 		name = "Beta_Grappler_pdx"
 		file = "gfx/models/units/beta/Beta_Grappler.mesh"
@@ -21,7 +21,7 @@ objectTypes = {
 		animation = { id = "Attack2"	type = "Beta_Grappler_Attack2_animation"}
 	}
 
-############## 突击级 #############
+############## Destroyer class #############
 	pdxmesh = {
 		name = "Beta_Destroyer_pdx"
 		file = "gfx/models/units/beta/Beta_Destroyer.mesh"

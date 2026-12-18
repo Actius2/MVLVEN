@@ -212,7 +212,7 @@ ideas = {
 				
 			}
 		}
-		#予備要塞
+		#Reserve fortresses
 		AFR_idea_Reserve_Fortress = {
 			allowed = {
 				always = no
@@ -432,7 +432,7 @@ ideas = {
 			}
 			
 		}
-		#多すぎる民族問題
+		#Too many ethnic problems
 		AFR_many_ethnic_issues = {
 			allowed = {
 				always = no
@@ -446,7 +446,7 @@ ideas = {
 			}
 			
 		}
-		#激戦区の修復技術
+		#Repair techniques for hard-fought zones
 		AFR_repair_idea = {
 			allowed = {
 				always = no

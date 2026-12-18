@@ -1,21 +1,21 @@
 ﻿add_namespace = BETA
 #____________________________________________________________
-#用途
-#BETA向けイベント
+#Purpose
+#Events for the BETA
 #
-#id:BETA.1 effect:BETAの占領地をbetalandにする
-#id:BETA.2 effect:BETA攻勢イベント
-#id:BETA.3 effect:定期的に校正間隔を広げるフラグをクリアする
-#id:BETA.4 effect:ハイヴ陥落時、近隣ハイヴにBETA師団配置
-#id:BETA.5 effect:桜花作戦時、BET国の首都に師団を配置 移動速度にバフ
-#id:BETA.6 effect:桜花作戦時間切れ時、BETAにバフ
-#id:BETA.7 effect:桜花作戦成功でBETAデバフ
-#id:BETA.8 effect:00ユニットが開発されたらBETAにバフ
-#id:BETA.98 effect:ハイヴ奪取時ハイヴ占領アイデア付与
-#id:BETA.99 effect:ハイヴ占領アイデアを時限剥奪
+#id:BETA.1 effect: turn BETA-occupied land into betaland
+#id:BETA.2 effect: BETA offensive event
+#id:BETA.3 effect: periodically clear the flag that widens the interval
+#id:BETA.4 effect: when a hive falls, place BETA divisions at nearby hives
+#id:BETA.5 effect: during Operation Ouka, place divisions at the BET capital and buff movement speed
+#id:BETA.6 effect: buff the BETA when Operation Ouka times out
+#id:BETA.7 effect: debuff the BETA when Operation Ouka succeeds
+#id:BETA.8 effect: buff the BETA once the 00 Unit is developed
+#id:BETA.98 effect: grant the hive occupation idea when a hive is captured
+#id:BETA.99 effect: remove the hive occupation idea after a time limit
 #
 #____________________________________________________________
-# 開始時にBETAの占領地をbetalandにする
+# Turn BETA-occupied land into betaland at game start
 country_event = {
 	id = BETA.1
 	desc = BETA.1.d
@@ -63,8 +63,8 @@ country_event = {
 	}
 }
 
-#桜花作戦時に発生
-#首都に師団を配置し、軍の移動速度にバフ
+#Fires during Operation Ouka
+#Place divisions at the capital and buff army movement speed
  country_event = {
  	id = BETA.5
  	desc = BETA.5.d
@@ -81,7 +81,7 @@ country_event = {
 	}
  }
 
-#桜花作戦時間切れ時、BETAにバフ
+#Buff the BETA when Operation Ouka times out
 country_event = {
 	id = BETA.6
 	desc = BETA.6.d
@@ -101,7 +101,7 @@ country_event = {
 	}
 }
 
-#桜花作戦成功でBETAデバフ
+#Debuff the BETA when Operation Ouka succeeds
 country_event = {
 	id = BETA.7
 	desc = BETA.7.d
@@ -115,7 +115,7 @@ country_event = {
 	}
 }
 
-#00ユニットが開発されたらBETAにバフ
+#Buff the BETA once the 00 Unit is developed
 country_event = {
 	id = BETA.8
 	desc = BETA.8.d
@@ -160,7 +160,7 @@ country_event = {
 	}
 }
 
-##横浜基地襲撃BETA
+##BETA attacking Yokohama Base
 country_event = {
 	id = BETA.11
 	desc = BETA.11.d
@@ -174,7 +174,7 @@ country_event = {
 					NOT = { has_global_flag = H21_broken_flag }
 				}
 				if = {
-					#H21が所有していないならば
+					#If H21 doesn't own it
 					limit = {
 						NOT = {
 							H21 = { controls_state = 789 }
@@ -202,7 +202,7 @@ country_event = {
 					}
 					set_global_flag = H21_broken_flag
 				}
-				#予備判定
+				#Backup check
 				BET = {
 					country_event = {
 						id = BETA.11
@@ -217,8 +217,8 @@ country_event = {
 	}
 }
 
-######佐渡島イベント
-#佐渡島におけるBETA噴出
+######Sado Island events
+#BETA eruption on Sado Island
 country_event = {
 	id = BETA.12
 	desc = BETA.12.d
@@ -227,17 +227,17 @@ country_event = {
 	is_triggered_only = yes
 	immediate = {
 		hidden_effect = {
-			###通知
-			####場合によっては空振り通知になる可能性あり
-			##しばらく保留で問題になるようなら噴出処理内に
+			###Notification
+			####May sometimes end up as an empty notification
+			##On hold for a while; if it causes problems, move it into the eruption handling
 
-			####オペ佐渡時の動作
+			####Behavior during the Sado operation
 			if = {
 				limit = {
 					has_global_flag = mvlv_op_sado_flag
 				}
 
-				##緊急避難のイベント
+				##Emergency evacuation event
 				every_country = {
 					limit = {
 						is_in_faction_with = UNI
@@ -245,7 +245,7 @@ country_event = {
 					news_event = { id = mvlv_news.8 days = 1 }
 				}
 			}
-			##噴出処理
+			##Eruption handling
 			H21 = {
 				if = {
 					limit = {
@@ -267,7 +267,7 @@ country_event = {
 					}
 					set_country_flag = mvlv_gushing_beta_flag
 				}
-				###横浜襲撃(初回判定)＞予備判定はBETA11で
+				###Yokohama attack (first check) > backup check is in BETA11
 			}
 			if = {
 				limit = {
@@ -291,7 +291,7 @@ country_event = {
 
 
 
-#ハイヴ奪取時ハイヴ占領アイデア付与、取り返されたら時限剥奪
+#Grant the hive occupation idea when a hive is captured; remove it after a time limit if it's retaken
 country_event = {
 	id = BETA.98
 	desc = BETA.98.d
@@ -322,7 +322,7 @@ country_event = {
 					hours = 1
 				}
 			}
-			#佐渡陥落
+			#Fall of Sado
 			else_if = {
 				limit = {
 					tag = H21
@@ -409,7 +409,7 @@ country_event = {
 	}
 }
 
-#ハイヴ占領アイデアを時限剥奪
+#Remove the hive occupation idea after a time limit
 country_event = {
 	id = BETA.99
 	desc = BETA.99.d

@@ -1,6 +1,6 @@
 
-########主要国
-##汎用　レオパルド2A4
+########Major countries
+##Generic  Leopard 2A4
 
 entity = {
 	name = "medium_armor_entity"
@@ -50,7 +50,7 @@ entity = {
 	name = "modern_armor_entity"
 }
 
-##国連軍　レオパルド2A6
+##UN forces  Leopard 2A6
 entity = {
 	clone = "medium_armor_entity"
 	name = "UNI_medium_armor_entity"
@@ -61,7 +61,7 @@ entity = {
 	name = "UNI_modern_armor_entity"
 }
 
-##アメリカ軍　M1A1
+##US forces  M1A1
 entity = {
 	clone = "medium_armor_entity"
 	name = "USA_medium_armor_entity"
@@ -72,7 +72,7 @@ entity = {
 	name = "USA_modern_armor_entity"
 }
 
-##ソ連軍
+##Soviet forces
 entity = {
 	clone = "medium_armor_entity"
 	name = "SOV_medium_armor_entity"
@@ -83,16 +83,16 @@ entity = {
 	name = "SOV_modern_armor_entity"
 }
 
-##欧州連合軍
+##EU forces
 entity = {
 	clone = "medium_armor_entity"
 	name = "EUR_medium_armor_entity"
 	pdxmesh = "geo_leclerc_FRA_mesh"
 }
 
-##アフリカ連合軍
+##African Union forces
 
-##中米
+##Central America
 entity = {
 	clone = "medium_armor_entity"
 	name = "CEA_medium_armor_entity"
@@ -103,7 +103,7 @@ entity = {
 	name = "CEA_modern_armor_entity"
 }
 
-##南米
+##South America
 entity = {
 	clone = "CEA_medium_armor_entity"
 	name = "SOA_medium_armor_entity"
@@ -114,7 +114,7 @@ entity = {
 	name = "SOA_modern_armor_entity"
 }
 
-##東方連合軍
+##Eastern Alliance forces
 entity = {
 	clone = "medium_armor_entity"
 	name = "EEA_medium_armor_entity"
@@ -125,7 +125,7 @@ entity = {
 	name = "EEA_modern_armor_entity"
 }
 
-##オセアニア
+##Oceania
 entity = {
 	clone = "medium_armor_entity"
 	name = "OSE_medium_armor_entity"
@@ -136,7 +136,7 @@ entity = {
 	name = "OSE_modern_armor_entity"
 }
 
-##帝国軍
+##Imperial forces
 entity = {
 	clone = "medium_armor_entity"
 	name = "JAP_medium_armor_entity"
@@ -147,7 +147,7 @@ entity = {
 	name = "JAP_modern_armor_entity"
 }
 
-##大東亜連合軍
+##GEA forces
 entity = {
 	clone = "medium_armor_entity"
 	name = "GEU_medium_armor_entity"
@@ -158,7 +158,7 @@ entity = {
 	name = "GEU_modern_armor_entity"
 }
 
-##中華
+##China
 entity = {
 	clone = "medium_armor_entity"
 	name = "CHI_medium_armor_entity"

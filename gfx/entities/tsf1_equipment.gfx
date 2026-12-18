@@ -1,8 +1,8 @@
 objectTypes = {
 ###############################
-###########武器及附件###########
+###########Weapons and attachments###########
 ###############################
-#######F4挂架#######
+#######F-4 hardpoints#######
 	pdxmesh = {
 		name = "MountRack_USA"
 		file = "gfx/models/units/tsf/Tsf1/AddWeapon/USA_MountRack.mesh"
@@ -33,7 +33,7 @@ objectTypes = {
 		file = "gfx/models/units/tsf/Tsf1/AddWeapon/EUR_MountRack.mesh"
 	}
 
-#######MiG21挂架#######
+#######MiG-21 hardpoints#######
 	pdxmesh = {
 		name = "MountRack_SOV"
 		file = "gfx/models/units/tsf/Tsf1/AddWeapon/SOV_MountRack.mesh"
@@ -51,7 +51,7 @@ objectTypes = {
 
 	}
 
-#######武器#######
+#######Weapons#######
 	pdxmesh = {
 		name = "GunType82_MR"
 		file = "gfx/models/units/tsf/Tsf1/AddWeapon/GunType82_MR.mesh"
@@ -88,7 +88,7 @@ objectTypes = {
 		file = "gfx/models/units/tsf/Tsf1/AddWeapon/BladeType77_Hand.mesh"
 	}
 
-#######盾牌#######
+#######Shields#######
 	pdxmesh = {
 		name = "Shield_AFR"
 		file = "gfx/models/units/tsf/Tsf1/AddWeapon/AFR_Shield.mesh"

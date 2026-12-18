@@ -1,4 +1,4 @@
-﻿capital = 126#首都
+﻿capital = 126#Capital
 if = {
 	limit = {
 		has_dlc = "No Step Back"
@@ -52,7 +52,7 @@ if = {
 		
 	}
 	create_equipment_variant = {
-		name = "F-4E（欧州）"
+		name = "F-4E (EU)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -70,7 +70,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-5（欧州）"
+		name = "F-5 (EU)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -88,7 +88,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "MirageIII（欧州）"
+		name = "MirageIII (EU)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -108,7 +108,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "TornadeIDS（欧州）"
+		name = "TornadeIDS (EU)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -126,7 +126,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "TornadeADV（欧州）"
+		name = "TornadeADV (EU)"
 		type = MVLV_TSF_chassis_1_light_mod
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -148,7 +148,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "Mirage2000（欧州）"
+		name = "Mirage2000 (EU)"
 		type = MVLV_TSF_chassis_1_light_mod
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -169,7 +169,7 @@ if = {
 	}
 
 	create_equipment_variant = {
-		name = "JA-37（欧州）"
+		name = "JA-37 (EU)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -188,7 +188,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "JAS-39（欧州）"
+		name = "JAS-39 (EU)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -206,7 +206,7 @@ if = {
 		icon = "GFX_JAS-39"
 	}
 	create_equipment_variant = {
-		name = "Rafale（欧州）"
+		name = "Rafale (EU)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -270,13 +270,13 @@ if = {
 	load_oob = "MVLV_TSA"
 	load_oob = "MVLV_ASA"
 	load_oob = "MVLV_paratrooper"
-	# set_naval_oob = "EUR_1999_navy" #海军テンプレート読み込み
+	# set_naval_oob = "EUR_1999_navy" #Load naval template
 	add_to_war = {
 		targeted_alliance = UNI
 		enemy = BET
-	}	#戦争状態を設定
+	}	#Set war status
 	set_technology = {
-		#初期研究を定義
+		#Define starting research
 		infantry_weapons = 1
 		infantry_weapons1 = 1
 		Mvlv_tech_support_pack = 1
@@ -325,24 +325,24 @@ if = {
 		rocket_engines = 1
 		jet_engines = 1
 		MVLV_shell_tech = 1
-		###陸军ドクトリン###
+		###Land doctrine###
 
 		tech_special_forces = 1
 		
 		improved_equipment_conversion = 1
 		
-		###军需・民需建築許可###
+		###Military and civilian construction permits###
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 	
 	}
 
 	add_ideas = {
-		#初期国家精神を定義
+		#Define starting national spirits
 		limited_exports
 		service_by_requirement
 		war_economy
@@ -590,12 +590,12 @@ if = {
 	starting_train_buffer = 100
 }
 
-set_stability = 0.6#初期安定度を定義
-set_war_support = 0.5#初期戦争協力度を定義
-set_research_slots = 4#初期研究枠を定義
+set_stability = 0.6#Define starting stability
+set_war_support = 0.5#Define starting war support
+set_research_slots = 4#Define starting research slots
 army_experience = 100
 navy_experience = 100
-add_political_power = 0#初期政治力を定義
+add_political_power = 0#Define starting political power
 
 add_offsite_building = { type = arms_factory level = 50 }
 add_offsite_building = { type = industrial_complex level = 45 }
@@ -604,7 +604,7 @@ add_offsite_building = { type = ammunition_plant level = 5 }
 add_offsite_building = { type = ammunition_silo level = 2 }
 
 set_politics = {
-	#初期政体を定義
+	#Define starting government
 	ruling_party = democratic
 	last_election = "1935.11.14"
 	election_frequency = 48
@@ -612,13 +612,13 @@ set_politics = {
 }
 
 set_popularities = {
-	#初期支持率を定義
+	#Define starting popularity
 	democratic = 97
 	fascism = 2
 	communism = 1
 }
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
 	name = "Winston Churchill"
 	desc = "POLITICS_WINSTON_CHURCHILL_DESC"
@@ -631,7 +631,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "欧州理事会"
+	name = "European Council"
 	desc = "POLITICS_STANLEY_BALDWIN_DESC"
 	picture = "EU.dds"
 	expire = "2040.1.1"
@@ -677,8 +677,8 @@ recruit_character = EUR_Auvergne
 
 
 
-###初期将军及び元帥を定義###
-###初期提督を定義###
+###Define starting generals and field marshals###
+###Define starting admirals###
 create_navy_leader = {
 	name = "James Fownes Somerville"
 	#picture = "Portrait_Britain_Algernon_Willis.dds"

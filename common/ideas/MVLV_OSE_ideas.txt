@@ -152,7 +152,7 @@ ideas = {
 		}
 		
 		OSE_idea_Expanding_refugee = { 
-#難民戦線の拡大
+#Expansion of the refugee front
 			allowed = {
 				always = no
 			}
@@ -171,7 +171,7 @@ ideas = {
 		}
 		
 		OSE_idea_Refugee_Nation = { 
-#難民国家
+#Refugee nation
 			allowed = {
 				always = no
 			}

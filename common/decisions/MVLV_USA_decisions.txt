@@ -1,5 +1,5 @@
 USA_dawn_plan_categories = {
-	#曙光计划-开始2#
+	#Project Dawn - Start 2#
 	USA_dawn_plan_start2 = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -28,7 +28,7 @@ USA_dawn_plan_categories = {
 			}
 		}
 	}
-	#曙光计划-开始3#
+	#Project Dawn - Start 3#
 	USA_dawn_plan_start3 = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -54,7 +54,7 @@ USA_dawn_plan_categories = {
 			}
 		}
 	}
-	#曙光计划-发展1，生产武器#
+	#Project Dawn - Development 1, produce weapons#
 	USA_dawn_plan_advance1_weapon = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -91,7 +91,7 @@ USA_dawn_plan_categories = {
 			}
 		}
 	}
-	#曙光计划-发展1，扩大工厂#
+	#Project Dawn - Development 1, expand factories#
 	USA_dawn_plan_advance1_factory = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -131,7 +131,7 @@ USA_dawn_plan_categories = {
 			}
 		}
 	}
-	#曙光计划-发展2，生产武器#
+	#Project Dawn - Development 2, produce weapons#
 	USA_dawn_plan_advance2_weapon = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -158,7 +158,7 @@ USA_dawn_plan_categories = {
 			}
 		}
 	}
-	#曙光计划-发展2，扩大工厂#
+	#Project Dawn - Development 2, expand factories#
 	USA_dawn_plan_advance2_factory = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -185,7 +185,7 @@ USA_dawn_plan_categories = {
 			}
 		}
 	}
-	#曙光计划-结束#
+	#Project Dawn - End#
 	USA_dawn_plan_over = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -2033,7 +2033,7 @@ USA_dawn_plan_categories = {
 	}
 }
 
-#拉格朗日计划#
+#Project Lagrange#
 USA_Lagrange_Plan_categories = {
 	USA_lagrange_plan_1 = {
 		icon = generic_prepare_civil_war

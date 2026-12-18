@@ -122,27 +122,27 @@ focus_tree = {
 		}
 	}
 	focus = {
-		#聖テオドロス広報
+		#St. Theodoros public relations
 		id = SOV_st_theodoros_pr
-		#以下の場合取得可能
+		#Available if
 		available = {
 		}
-		#自動達成
+		#Auto-complete
 		bypass = {
 		}
-		#前提条件
+		#Prerequisites
 		prerequisite = { focus = SOV_defense_of_moscow_rs }
 		icon = GFX_goal_generic_propaganda
 		x = 0
 		y = 1
-		#相対位置id
+		#Relative position id
 		relative_position_id = SOV_defense_of_moscow_rs
 		cost = 5
-		#降伏した場合に利用可能
+		#Available if capitulated
 		available_if_capitulated = yes
-		#検索フィルター
+		#Search filters
 		#search_filters = {FOCUS_FILTER_RESEARCH}
-		#発生効果
+		#Completion effect
 		completion_reward = {
 			650 = {
 				add_extra_state_shared_building_slots = 5
@@ -160,27 +160,27 @@ focus_tree = {
 		}
 	}
 	focus = {
-		#アッツ島の開発
+		#Developing Attu Island
 		id = SOV_attu_island_development
-		#以下の場合取得可能
+		#Available if
 		available = {
 		}
-		#自動達成
+		#Auto-complete
 		bypass = {
 		}
-		#前提条件
+		#Prerequisites
 		prerequisite = { focus = SOV_st_theodoros_pr }
 		icon = GFX_goal_generic_construct_civilian
 		x = 0
 		y = 1
-		#相対位置id
+		#Relative position id
 		relative_position_id = SOV_st_theodoros_pr
 		cost = 5
-		#降伏した場合に利用可能
+		#Available if capitulated
 		available_if_capitulated = yes
-		#検索フィルター
+		#Search filters
 		#search_filters = {FOCUS_FILTER_RESEARCH}
-		#発生効果
+		#Completion effect
 		completion_reward = {
 			650 = {
 				add_extra_state_shared_building_slots = 10

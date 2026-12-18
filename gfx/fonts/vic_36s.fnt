@@ -1,4 +1,4 @@
-info face="源真ゴシックP Regular" size=36 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
+info face="GenShinGothic-P Regular" size=36 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
 common lineHeight=36 base=28 scaleW=4096 scaleH=2048 pages=1
 char id=32   x=4094  y=234   width=1     height=1     xoffset=0     yoffset=0     xadvance=6     page=0  chnl=15
 char id=33   x=2616  y=1652  width=4     height=21    xoffset=2     yoffset=8     xadvance=8     page=0  chnl=15

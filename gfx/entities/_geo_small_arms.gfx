@@ -1,13 +1,13 @@
 
 objectTypes = {
 
-###64式
+###Type 64
 	pdxmesh = {
 		name = "geo_type64_mesh"
 		file = "gfx/models/units/geo_type64.mesh"
 	}
 
-###89式
+###Type 89
 	pdxmesh = {
 		name = "geo_type89_mesh"
 		file = "gfx/models/units/geo_type89.mesh"
@@ -139,7 +139,7 @@ objectTypes = {
 		file = "gfx/models/units/geo_rk95.mesh"
 	}
 
-###マリューク
+###Malyuk
 
 	pdxmesh = {
 		name = "geo_Malyuk_mesh"
@@ -152,7 +152,7 @@ objectTypes = {
 		file = "gfx/models/units/geo_famas.mesh"
 	}
 
-##ガリル
+##Galil
 	pdxmesh = {
 		name = "geo_galil_mesh"
 		file = "gfx/models/units/geo_galil.mesh"

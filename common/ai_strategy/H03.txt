@@ -9,7 +9,7 @@
 @d9 = 0.35
 @d10 = 0.3
 
-#ウラリスク
+#Uralsk
 H03_defend_home = {
 	enable = {
 		original_tag = H03

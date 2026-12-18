@@ -1,6 +1,6 @@
 
-########主要国
-##汎用　レオパルド2A4
+########Major countries
+##Generic  Leopard 2A4
 
 entity = {
 	name = "MVLV_combined_arms_battalion_entity"
@@ -46,7 +46,7 @@ entity = {
 	name = "modern_armor_entity"
 }
 
-##国联军　レオパルド2A6
+##UN forces  Leopard 2A6
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "UNI_MVLV_combined_arms_battalion_entity"
@@ -57,7 +57,7 @@ entity = {
 	name = "UNI_modern_armor_entity"
 }
 
-##アメリカ军　M1A1
+##US forces  M1A1
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "USA_MVLV_combined_arms_battalion_entity"
@@ -68,7 +68,7 @@ entity = {
 	name = "USA_modern_armor_entity"
 }
 
-##ソ連军
+##Soviet forces
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "SOV_MVLV_combined_arms_battalion_entity"
@@ -79,10 +79,10 @@ entity = {
 	name = "SOV_modern_armor_entity"
 }
 
-##欧州連合军
-##アフリカ連合军
+##EU forces
+##African Union forces
 
-##中米
+##Central America
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "CEA_MVLV_combined_arms_battalion_entity"
@@ -93,7 +93,7 @@ entity = {
 	name = "CEA_modern_armor_entity"
 }
 
-##南米
+##South America
 entity = {
 	clone = "CEA_MVLV_combined_arms_battalion_entity"
 	name = "SOA_MVLV_combined_arms_battalion_entity"
@@ -104,7 +104,7 @@ entity = {
 	name = "SOA_modern_armor_entity"
 }
 
-##東方連合军
+##Eastern Alliance forces
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "EEA_MVLV_combined_arms_battalion_entity"
@@ -115,7 +115,7 @@ entity = {
 	name = "EEA_modern_armor_entity"
 }
 
-##オセアニア
+##Oceania
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "OSE_MVLV_combined_arms_battalion_entity"
@@ -126,7 +126,7 @@ entity = {
 	name = "OSE_modern_armor_entity"
 }
 
-##帝国军
+##Imperial forces
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "JAP_MVLV_combined_arms_battalion_entity"
@@ -137,7 +137,7 @@ entity = {
 	name = "JAP_modern_armor_entity"
 }
 
-##大東亜連合军
+##GEA forces
 entity = {
 	clone = "MVLV_combined_arms_battalion_entity"
 	name = "GEU_MVLV_combined_arms_battalion_entity"

@@ -33,7 +33,7 @@ ideas = {
 				political_power_factor = -0.05
 			}
 		}
-		#華僑資本
+		#Overseas Chinese capital
 		CHI_I1 = {
 			picture = CHI_idea_03
 			allowed = {
@@ -44,7 +44,7 @@ ideas = {
 				industrial_capacity_factory = 0.05
 			}
 		}
-		#ユダヤ資本
+		#Jewish capital
 		CHI_I2 = {
 			picture = CHI_idea_05
 			allowed = {
@@ -58,7 +58,7 @@ ideas = {
 				}
 			}
 		}
-		#工場の活性化
+		#Revitalizing factories
 		CHI_I3 = {
 			picture = CHI_idea_01_Ex3
 			allowed = {
@@ -76,7 +76,7 @@ ideas = {
 				}
 			}
 		}
-		#アメリカによる研究投資
+		#American research investment
 		CHI_P1 = {
 			picture = CHI_idea_12_R4
 			allowed = {
@@ -87,7 +87,7 @@ ideas = {
 				research_speed_factor = 0.1
 			}
 		}
-		#必要経費
+		#Necessary expenses
 		CHI_P2 = {
 			# picture = 
 			allowed = {
@@ -100,7 +100,7 @@ ideas = {
 				consumer_goods_expected_value = 0.2
 			}
 		}
-		#真なる中華
+		#True China
 		CHI_P3 = {
 			picture = CHI_idea_12_S5
 			allowed = {
@@ -115,7 +115,7 @@ ideas = {
 				army_speed_factor = 0.1
 			}
 		}
-		#管理計画経済
+		#Managed planned economy
 		CHI_P4 = {
 			picture = CHI_idea_12_L4
 			allowed = {

@@ -135,7 +135,7 @@ guiTypes = {
 		}		
 
 	}
-	#下のメニュー
+	#Bottom menu
 	# Action/Mission bar
 	containerWindowType = {
 		name = "action_bar_window"
@@ -428,7 +428,7 @@ guiTypes = {
 			clicksound = click_default
 		}
 	}
-	#左の海軍一覧
+	#Naval list on the left
 	containerWindowType = {
 		name = "naviesview_window"
 		position = {x=-340 y=82}
@@ -882,7 +882,7 @@ guiTypes = {
 			format = left
 		}
 	}
-	#左上
+	#Top left
 	containerWindowType = {
 		name = "fleet_view_header"
 		#name = "naviesview_entry"

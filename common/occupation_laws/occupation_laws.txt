@@ -490,7 +490,7 @@ reconciliation = {
 	}
 }
 
-BETA吃人 = {
+BETA_devouring = {
 	icon = 10
 
 	default_law = yes

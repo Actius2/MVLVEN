@@ -29,9 +29,9 @@ SOV_red_storm_category = {
 		}
 	}
 }
-#####П3計画の成果
+#####Results of Project P3
 MVLV_SOV_pravka_plan_category = {
-	#発現体の選定 120 manPower -10000
+	#Selecting the esper subjects 120 manPower -10000
 	SOV_psi_selection_decision = {
 		icon = generic_operation
 		available = {
@@ -59,7 +59,7 @@ MVLV_SOV_pravka_plan_category = {
 			factor = 0
 		}
 	}
-	#発現体の速成教育 120 landexp 50
+	#Accelerated education of the esper subjects 120 landexp 50
 	SOV_psi_education_decision = {
 		icon = generic_operation
 		available = {
@@ -87,7 +87,7 @@ MVLV_SOV_pravka_plan_category = {
 			factor = 0
 		}
 	}
-	#発現体の訓練 120 戦術機 -300
+	#Training the esper subjects 120 TSF -300
 	SOV_psi_training_decision = {
 		icon = generic_operation
 		available = {
@@ -120,7 +120,7 @@ MVLV_SOV_pravka_plan_category = {
 			factor = 0
 		}
 	}
-	#特殊実証機の投入 sov_equipment-12
+	#Deploying special demonstrator units sov_equipment-12
 	SOV_psi_deploy_decision = {
 		icon = generic_operation
 		available = {
@@ -161,7 +161,7 @@ MVLV_SOV_pravka_plan_category = {
 				}
 				791 = {
 					create_unit = {
-						division = "name = \"スィストラー中隊\" division_template = \"331\" start_experience_factor = 1.0"
+						division = "name = \"Sestra Company\" division_template = \"331\" start_experience_factor = 1.0"
 						owner = ROOT
 					}
 				}
@@ -169,7 +169,7 @@ MVLV_SOV_pravka_plan_category = {
 			else = {
 				capital_scope = {
 					create_unit = {
-						division = "name = \"スィストラー中隊\" division_template = \"331\" start_experience_factor = 1.0"
+						division = "name = \"Sestra Company\" division_template = \"331\" start_experience_factor = 1.0"
 						owner = ROOT
 					}
 				}

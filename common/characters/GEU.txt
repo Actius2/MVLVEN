@@ -1,7 +1,7 @@
 characters = {
 
 	GEU_Jonathan = {
-#ジョナサン・ジョースティン
+#Jonathan Joestin
 		name = GEU_Jonathan
 		
 		
@@ -37,7 +37,7 @@ characters = {
 	}
 	
 	GEU_Gwen = {
-#グエン・バン・ミン
+#Nguyen Van Minh
 		name = GEU_Gwen
 		
 		gender = female
@@ -87,7 +87,7 @@ characters = {
 	}
 	
 	GEU_Bian = {
-#レ・ビアン
+#Le Bien
 		name = GEU_Bian
 		
 		gender = female
@@ -126,7 +126,7 @@ characters = {
 	}
 	
 	GEU_Toon = {
-#グエン・トーン
+#Nguyen Thon
 		name = GEU_Toon
 		
 		gender = female
@@ -169,7 +169,7 @@ characters = {
 	}
 	
 	GEU_Neelam = {
-#ニイラム・ラワムナンド
+#Nirum Rawamunando
 		name = GEU_Neelam
 		
 		gender = female
@@ -198,7 +198,7 @@ characters = {
 	}
 	
 	GEU_KumiKouda = {
-#倖田來未
+#Koda Kumi
 		name = GEU_KumiKouda
 		
 		gender = female
@@ -236,7 +236,7 @@ characters = {
 	}
 	
 	GEU_Tarisa = {
-#タリサ・マナンダル
+#Talisa Manandal
 		name = GEU_Tarisa
 		
 		gender = female
@@ -273,7 +273,7 @@ characters = {
 	}
 	
 	GEU_Knightley = {
-#レイチェル・ナイトレイ
+#Rachel Knightley
 		name = GEU_Knightley
 		
 		gender = female
@@ -302,7 +302,7 @@ characters = {
 	}
 	
 	GEU_takamori = {
-#高森・ミサキ
+#Takamori Misaki
 		name = GEU_takamori
 		
 		gender = female
@@ -333,7 +333,7 @@ characters = {
 	}
 	
 	GEU_akaru = {
-#鬼灯・あかる
+#Hozuki Akaru
 		name = GEU_akaru
 		
 		gender = female

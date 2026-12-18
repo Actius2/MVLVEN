@@ -9,7 +9,7 @@
 @d9 = 0.35
 @d10 = 0.3
 
-#ミンスク
+#Minsk
 H05_defend_home = {
 	enable = {
 		original_tag = H05

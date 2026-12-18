@@ -15,7 +15,7 @@ state={
 
 		add_core_of = AFR
 
-		#BETA本国陥落用
+		#For the fall of the BETA homeland
 		add_claim_by = BET
 
 		buildings = {

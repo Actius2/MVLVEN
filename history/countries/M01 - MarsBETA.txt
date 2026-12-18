@@ -33,7 +33,7 @@ capital = 791
 add_offsite_building = { type = arms_factory level = 0 }
 add_offsite_building = { type = industrial_complex level = 0 }
 
-create_faction = "難民解放戦線"
+create_faction = "Refugee Liberation Front"
 M01 = {}
 
 set_stability =  1
@@ -66,7 +66,7 @@ set_popularities = {
 recruit_character = M01_kuris_char
 
 create_country_leader = {
-	name = "指導者"
+	name = "Leader"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "master.dds"
 	expire = "2040.1.1"
@@ -77,7 +77,7 @@ create_country_leader = {
 }
 	
 create_country_leader = {
-	name = "指導者"
+	name = "Leader"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "master.dds"
 	expire = "2040.1.1"
@@ -87,7 +87,7 @@ create_country_leader = {
 	}
 }
 create_country_leader = {
-	name = "指導者"
+	name = "Leader"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "master.dds"
 	expire = "2040.1.1"

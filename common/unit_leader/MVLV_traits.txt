@@ -54,7 +54,7 @@ leader_traits = {
 	##################################
 	# Common Traits
 	##################################
-	#指揮官特性
+	#Commander traits
 
 	tsf_officer = {
 		type = land

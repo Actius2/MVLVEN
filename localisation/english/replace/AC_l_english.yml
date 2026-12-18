@@ -20,57 +20,57 @@
 
   AC_project_assigned_factories_modifier:0 "Construction Projects in Other Countries"
 
-  AC_project_0_text:0 "[?AC_project_assigned_factories^0]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject0]§!  x[?AC_project_build_amount^0] ： [From.GetName]" 
+  AC_project_0_text:0 "[?AC_project_assigned_factories^0]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject0]§!  x[?AC_project_build_amount^0] :  [From.GetName]"
   AC_project_0_desc:0 "\nConstruction Time: [?AC_project_total_construction_duration_display^0] days\nConstruction Speed: x[?AC_project_construction_speed_display^0]\n\nRight-click to view target area."
 
   AC_project_0_decision:0 "[AC_GetProjectText0]"
   AC_project_0_decision_desc:0 "[AC_GetProjectDesc0]"
  
-  AC_project_0_target_decision:0 "[From.AC_GetProject0Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject0]§!  x[From.AC_GetProject0Amount] ： [From.AC_GetProjectState0]"
+  AC_project_0_target_decision:0 "[From.AC_GetProject0Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject0]§!  x[From.AC_GetProject0Amount] :  [From.AC_GetProjectState0]"
   AC_project_0_target_decision_desc:0 "\nCountry Name: [From.GetName]\nAssigned Factories: [From.AC_GetProject0Factories]\nConstruction Queue: [From.AC_GetProject0Amount]\n\nSelecting this will cancel the construction project.\n\nRight-click to view target area."
 
 
 
-  AC_project_1_text:0 "[?AC_project_assigned_factories^1]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject1]§!  x[?AC_project_build_amount^1] ： [From.GetName]"
+  AC_project_1_text:0 "[?AC_project_assigned_factories^1]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject1]§!  x[?AC_project_build_amount^1] :  [From.GetName]"
   AC_project_1_desc:0 "\nConstruction Time: [?AC_project_total_construction_duration_display^1] days\nConstruction Speed: x[?AC_project_construction_speed_display^1]\n\nRight-click to view target area."
  
   AC_project_1_decision:0 "[AC_GetProjectText1]"
   AC_project_1_decision_desc:0 "[AC_GetProjectDesc1]"
  
-  AC_project_1_target_decision:0 "[From.AC_GetProject1Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject1]§!  x[From.AC_GetProject1Amount] ： [From.AC_GetProjectState1]"
+  AC_project_1_target_decision:0 "[From.AC_GetProject1Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject1]§!  x[From.AC_GetProject1Amount] :  [From.AC_GetProjectState1]"
   AC_project_1_target_decision_desc:0 "\nCountry Name: [From.GetName]\nAssigned Factories: [From.AC_GetProject1Factories]\nConstruction Queue: [From.AC_GetProject1Amount]\n\nSelecting this will cancel the construction project.\n\nRight-click to view target area."
 
 
 
-  AC_project_2_text:0 "[?AC_project_assigned_factories^2]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject2]§!  x[?AC_project_build_amount^2] ： [From.GetName]"
+  AC_project_2_text:0 "[?AC_project_assigned_factories^2]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject2]§!  x[?AC_project_build_amount^2] :  [From.GetName]"
   AC_project_2_desc:0 "\nConstruction Time: [?AC_project_total_construction_duration_display^2] days\nConstruction Speed: x[?AC_project_construction_speed_display^2]\n\nRight-click to view target area."
 
   AC_project_2_decision:0 "[AC_GetProjectText2]"
   AC_project_2_decision_desc:0 "[AC_GetProjectDesc2]"
   
-  AC_project_2_target_decision:0 "[From.AC_GetProject2Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject2]§!  x[From.AC_GetProject2Amount] ： [From.AC_GetProjectState2]"
+  AC_project_2_target_decision:0 "[From.AC_GetProject2Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject2]§!  x[From.AC_GetProject2Amount] :  [From.AC_GetProjectState2]"
   AC_project_2_target_decision_desc:0 "\nCountry Name: [From.GetName]\nAssigned Factories: [From.AC_GetProject2Factories]\nConstruction Queue: [From.AC_GetProject2Amount]\n\nSelecting this will cancel the construction project.\n\nRight-click to view target area."
 
   
 
-  AC_project_3_text:0 "[?AC_project_assigned_factories^3]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject3]§!  x[?AC_project_build_amount^3] ： [From.GetName]"
+  AC_project_3_text:0 "[?AC_project_assigned_factories^3]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject3]§!  x[?AC_project_build_amount^3] :  [From.GetName]"
   AC_project_3_desc:0 "\nConstruction Time: [?AC_project_total_construction_duration_display^3] days\nConstruction Speed: x[?AC_project_construction_speed_display^3]\n\nRight-click to view target area."
 
   AC_project_3_decision:0 "[AC_GetProjectText3]"
   AC_project_3_decision_desc:0 "[AC_GetProjectDesc3]"
   
-  AC_project_3_target_decision:0 "[From.AC_GetProject3Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject3]§!  x[From.AC_GetProject3Amount] ： [From.AC_GetProjectState3]"
+  AC_project_3_target_decision:0 "[From.AC_GetProject3Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject3]§!  x[From.AC_GetProject3Amount] :  [From.AC_GetProjectState3]"
   AC_project_3_target_decision_desc:0 "\nCountry Name: [From.GetName]\nAssigned Factories: [From.AC_GetProject3Factories]\nConstruction Queue: [From.AC_GetProject3Amount]\n\nSelecting this will cancel the construction project.\n\nRight-click to view target area."
 
 
 
-  AC_project_4_text:0 "[?AC_project_assigned_factories^4]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject4]§!  x[?AC_project_build_amount^4] ： [From.GetName]"
+  AC_project_4_text:0 "[?AC_project_assigned_factories^4]xCivilian Factory  |  §Y[AC_GetConstructionTypeProject4]§!  x[?AC_project_build_amount^4] :  [From.GetName]"
   AC_project_4_desc:0 "\nConstruction Time: [?AC_project_total_construction_duration_display^4] days\nConstruction Speed: x[?AC_project_construction_speed_display^4]\n\nRight-click to view target area."
 
   AC_project_4_decision:0 "[AC_GetProjectText4]"
   AC_project_4_decision_desc:0 "[AC_GetProjectDesc4]"
   
-  AC_project_4_target_decision:0 "[From.AC_GetProject4Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject4]§!  x[From.AC_GetProject4Amount] ： [From.AC_GetProjectState4]"
+  AC_project_4_target_decision:0 "[From.AC_GetProject4Factories]xCivilian Factory  |  §Y[From.AC_GetConstructionTypeProject4]§!  x[From.AC_GetProject4Amount] :  [From.AC_GetProjectState4]"
   AC_project_4_target_decision_desc:0 "\nCountry Name: [From.GetName]\nAssigned Factories: [From.AC_GetProject4Factories]\nConstruction Queue: [From.AC_GetProject4Amount]\n\nSelecting this will cancel the construction project.\n\nRight-click to view target area."
 
 

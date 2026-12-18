@@ -4,7 +4,7 @@ MVLV_limiter_calc_script = {
 		}
 
 		#____________________________________________________________
-		###プレイヤー国が至近にいる場合
+		###When a player country is very close
 		if = {
 			limit = {
 				is_in_faction_with = BET
@@ -16,15 +16,15 @@ MVLV_limiter_calc_script = {
 				}
 			}
 			multiply_temp_variable = {
-				#PL隣接で*1.5
+				#x1.5 when adjacent to a player
 				upper_limit = var_hive_divisions_limit_PlayerNearby
 			}
 		}
 
 		#____________________________________________________________
-		###プレイヤーの数で分岐
+		###Branch on the number of players
 		if = {
-			#2人以上
+			#2 or more
 			#temp1 = playercount(1~) / var_hive_divisions_limit_divide(5)
 			#	+ var_hive_divisions_limit_add_variable(0.5)
 			#
@@ -39,21 +39,21 @@ MVLV_limiter_calc_script = {
 				temp1 = global.var_playercount
 			}
 			divide_temp_variable = {
-				#5で割る
+				#Divide by 5
 				temp1 = var_hive_divisions_limit_divide
 			}
 			add_to_temp_variable = {
-				#0.5を足す
+				#Add 0.5
 				temp1 = var_hive_divisions_limit_add_variable
 			}
 			multiply_temp_variable = {
-				#制限に掛け算
+				#Multiply the limit
 				upper_limit = temp1
 			}
 		}
 		
 		#____________________________________________________________
-		###BET国降伏値0.2～
+		###BET country surrender progress 0.2~
 		if = {
 			limit = {
 				is_in_faction_with = BET
@@ -72,7 +72,7 @@ MVLV_limiter_calc_script = {
 		}
 		
 		#____________________________________________________________
-		###BET国のみ有効
+		###Only valid for the BET country
 		if = {
 			limit = {
 				is_in_faction_with = BET
@@ -87,7 +87,7 @@ MVLV_limiter_calc_script = {
 		}
 		
 		#____________________________________________________________
-		###間引き中
+		###Thinning in progress
 		if = {
 			limit = {
 				is_in_faction_with = BET
@@ -101,7 +101,7 @@ MVLV_limiter_calc_script = {
 		}
 		
 		#____________________________________________________________
-		###フェイズ毎
+		###Per phase
 		if = {
 			limit = {
 				is_in_faction_with = BET

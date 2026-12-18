@@ -90,7 +90,7 @@ JAP_political_restructuring_category = {#JAP_decision_categorys
 		}
 		remove_effect = {
 			division_template = {
-				name = "地方駐屯戦術機部隊"
+				name = "Regional Garrison TSF Unit"
 				regiments = {
 					MVLV_tsf_battalion= { x = 0 y = 0 }
 					MVLV_tsf_battalion= { x = 0 y = 1 }
@@ -102,7 +102,7 @@ JAP_political_restructuring_category = {#JAP_decision_categorys
 			}
 			random_owned_controlled_state = {
 				create_unit = {
-					division = "name = \"地方駐屯戦術機部隊\" division_template = \"地方駐屯戦術機部隊\" start_experience_factor = 0.1" 
+					division = "name = \"Regional Garrison TSF Unit\" division_template = \"Regional Garrison TSF Unit\" start_experience_factor = 0.1" 
 					owner = ROOT
 				}
 			}
@@ -148,10 +148,10 @@ JAP_political_restructuring_category = {#JAP_decision_categorys
 		remove_effect = {
 			IF = {
 				limit = {
-					NOT = { has_template = "地方駐屯斯衛軍" }
+					NOT = { has_template = "Regional Garrison Imperial Royal Guard" }
 				}
 				division_template = {
-					name = "地方駐屯斯衛軍"
+					name = "Regional Garrison Imperial Royal Guard"
 					regiments = {
 						mountaineers= { x = 0 y = 0 }
 						mountaineers= { x = 0 y = 1 }
@@ -165,7 +165,7 @@ JAP_political_restructuring_category = {#JAP_decision_categorys
 			}
 			random_owned_controlled_state = {
 				create_unit = {
-					division = "name = \"地方駐屯斯衛軍\" division_template = \"地方駐屯斯衛軍\" start_experience_factor = 0.1" 
+					division = "name = \"Regional Garrison Imperial Royal Guard\" division_template = \"Regional Garrison Imperial Royal Guard\" start_experience_factor = 0.1" 
 					owner = ROOT
 				}
 			}

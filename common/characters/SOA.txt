@@ -1,7 +1,7 @@
 characters = {
 
 	SOA_Augustus = {
-#アウグスト・ピノ・ウガルテ
+#Augusto Pino Ugarte
 		name = SOA_Augustus
 		
 		gender = female
@@ -45,7 +45,7 @@ characters = {
 	}
 	
 	SOA_Carlos = {
-#カルロス・イバニェス
+#Carlos Ibáñez
 		name = SOA_Carlos
 		
 		gender = female
@@ -84,7 +84,7 @@ characters = {
 	}
 	
 	SOA_Emmanuel = {
-#エマニエル・コントレラス
+#Emmanuel Contreras
 		name = SOA_Emmanuel
 		
 		gender = female
@@ -124,7 +124,7 @@ characters = {
 	}
 	
 	SOA_Pablo = {
-#パブロ・エンシーナ
+#Pablo Encina
 		name = SOA_Pablo
 		
 		gender = female
@@ -160,7 +160,7 @@ characters = {
 	}
 	
 	SOA_Bel = {
-#ベル・オイギンス
+#Bel O'Higgins
 		name = SOA_Bel
 		
 		gender = female

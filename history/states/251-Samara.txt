@@ -11,7 +11,7 @@ state={
 			owner = H03
 			remove_core_of = H03
 
-			#ヴェリスク陥落用
+			#For the fall of Velsk
 			add_claim_by = H04
 		}
 		owner = SOV

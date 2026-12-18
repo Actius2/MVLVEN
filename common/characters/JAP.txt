@@ -1,7 +1,7 @@
 characters = {
 
 	JAP_denka = {
-#煌武院・悠陽
+#Koubuin Yuuhi
 		name = JAP_denka
 		
 		gender = female
@@ -35,7 +35,7 @@ characters = {
 	}
 	
 	JAP_Kakka = {
-#斑鳩・崇継
+#Ikaruga Takatsugu
 		name = JAP_Kakka
 		
 		portraits = {
@@ -72,7 +72,7 @@ characters = {
 	}
 	
 	JAP_Yuihime = {
-#篁・唯依
+#Takamura Yui
 		name = JAP_Yuihime
 		
 		gender = female
@@ -111,7 +111,7 @@ characters = {
 	}
 	
 	JAP_Yuihime_XFJ = {
-##篁・唯依（イベント）
+##Takamura Yui (event)
 		name = JAP_Yuihime_XFJ
 		
 		gender = female
@@ -160,7 +160,7 @@ characters = {
 	}
 	
 	JAP_Sagiri = {
-#沙霧・尚哉
+#Sagiri Naoya
 		name = JAP_Sagiri
 		
 		portraits = {
@@ -196,7 +196,7 @@ characters = {
 	}
 	
 	JAP_Mana = {
-#月詠・真那
+#Tsukuyomi Mana
 		name = JAP_Mana
 		
 		gender = female
@@ -234,7 +234,7 @@ characters = {
 	}
 	
 	JAP_Kamiyo = {
-#神代・巽
+#Kamiyo Tatsumi
 		name = JAP_Kamiyo
 		
 		gender = female
@@ -269,7 +269,7 @@ characters = {
 	}
 	
 	JAP_Tomoe = {
-#巴・雪乃
+#Tomoe Yukino
 		name = JAP_Tomoe
 		
 		gender = female
@@ -304,7 +304,7 @@ characters = {
 	}
 	
 	JAP_Minagi = {
-#戎・美凪
+#Ebisu Minagi
 		name = JAP_Minagi
 		
 		gender = female
@@ -339,7 +339,7 @@ characters = {
 	}
 	
 	JAP_Toshizo = {
-#真壁・清十郎
+#Makabe Seijuurou
 		name = JAP_Toshizo
 		
 		
@@ -375,7 +375,7 @@ characters = {
 	}
 	
 	JAP_Komaki = {
-#駒木・咲代子
+#Komaki Sayoko
 		name = JAP_Komaki
 		
 		gender = female
@@ -409,7 +409,7 @@ characters = {
 	}
 	
 	JAP_Tatunami = {
-#龍浪・響
+#Tatsunami Hibiki
 		name = JAP_Tatunami
 		
 		portraits = {
@@ -442,7 +442,7 @@ characters = {
 	}
 	
 	JAP_Yuzuka = {
-#千堂・柚香
+#Sendou Yuzuka
 		name = JAP_Yuzuka
 		
 		gender = female
@@ -478,7 +478,7 @@ characters = {
 	}
 	
 	JAP_Marika = {
-#伊隅・まりか
+#Isumi Marika
 		name = JAP_Marika
 		
 		gender = female
@@ -511,7 +511,7 @@ characters = {
 	}
 	
 	JAP_Akira = {
-#伊隅・あきら
+#Isumi Akira
 		name = JAP_Akira
 		
 		gender = female
@@ -543,7 +543,7 @@ characters = {
 	}
 	
 	JAP_Amamiya = {
-#雨宮・まりこ
+#Amamiya Mariko
 		name = JAP_Amamiya
 		
 		gender = female
@@ -578,7 +578,7 @@ characters = {
 	}
 	
 	JAP_Takatukasa = {
-#崇宰・恭子
+#Takatsukasa Kyouko
 		name = JAP_Takatukasa
 		
 		gender = female
@@ -621,7 +621,7 @@ characters = {
 	}
 	
 	JAP_Asagi = {
-#浅葱・みのり
+#Asagi Minori
 		name = JAP_Asagi
 		
 		gender = female
@@ -655,7 +655,7 @@ characters = {
 	}
 	
 	JAP_Iwaya = {
-#巌谷・榮二
+#Iwaya Eiji
 		name = JAP_Iwaya
 		
 		portraits = {
@@ -694,7 +694,7 @@ characters = {
 	}
 	
 	JAP_Maya = {
-#月詠・真耶
+#Tsukuyomi Maya
 		name = JAP_Maya
 		
 		gender = female
@@ -731,7 +731,7 @@ characters = {
 	}
 	
 	JAP_Oogami = {
-#大上・律子
+#Oogami Ritsuko
 		name = JAP_Oogami
 		
 		gender = female
@@ -767,7 +767,7 @@ characters = {
 	}
 	
 	JAP_Sizuku = {
-#美桜乃・雫
+#Mioono Shizuku
 		name = JAP_Sizuku
 		
 		gender = female
@@ -801,7 +801,7 @@ characters = {
 	}
 	
 	JAP_Kusumoto = {
-#楠本・さやか
+#Kusumoto Sayaka
 		name = JAP_Kusumoto
 		
 		gender = female
@@ -835,7 +835,7 @@ characters = {
 	}
 	
 	JAP_Matukaze = {
-#松風・諒一
+#Matsukaze Ryouichi
 		name = JAP_Matukaze
 		
 		portraits = {
@@ -867,7 +867,7 @@ characters = {
 	}
 	
 	JAP_Kamiya = {
-#神谷
+#Kamiya
 		name = JAP_Kamiya
 		
 		gender = female
@@ -910,7 +910,7 @@ characters = {
 	}
 	
 	JAP_NanaseAni = {
-#七瀬 大尉
+#Captain Nanase
 		name = JAP_NanaseAni
 		
 
@@ -948,7 +948,7 @@ characters = {
 	}
 	
 	JAP_NanaseImouto = {
-#七瀬・凛
+#Nanase Rin
 		name = JAP_NanaseImouto
 		
 		gender = female
@@ -983,7 +983,7 @@ characters = {
 	}
 	
 	JAP_Ootori = {
-#鳳 中佐
+#Lt. Colonel Ootori
 		name = JAP_Ootori
 		
 		gender = female
@@ -1026,7 +1026,7 @@ characters = {
 	}
 	
 	JAP_Izumi = {
-#和泉中尉
+#Lieutenant Izumi
 		name = JAP_Izumi
 		
 		gender = female
@@ -1065,7 +1065,7 @@ characters = {
 	}
 	
 	JAP_Takasuka = {
-#高須賀 訓練兵
+#Cadet Takasuka
 		name = JAP_Takasuka
 		
 		gender = female
@@ -1098,7 +1098,7 @@ characters = {
 	}
 	
 	JAP_Mitarai = {
-#御手洗 中尉
+#Lieutenant Mitarai
 		name = JAP_Mitarai
 		
 		gender = female
@@ -1132,7 +1132,7 @@ characters = {
 	}
 	
 	JAP_Toyokawa = {
-#豊川訓練兵
+#Cadet Toyokawa
 		name = JAP_Toyokawa
 		
 		gender = female
@@ -1165,7 +1165,7 @@ characters = {
 	}
 	
 	JAP_Siotani = {
-#塩谷訓練兵
+#Cadet Shioya
 		name = JAP_Siotani
 		
 		gender = female
@@ -1197,7 +1197,7 @@ characters = {
 	}
 	
 	JAP_Hanezawa = {
-#羽沢訓練兵
+#Cadet Hanezawa
 		name = JAP_Hanezawa
 		
 		gender = female
@@ -1229,7 +1229,7 @@ characters = {
 	}
 	
 	JAP_Nitta = {
-#新田少佐
+#Major Nitta
 		name = JAP_Nitta
 		
 		gender = female
@@ -1263,7 +1263,7 @@ characters = {
 	}
 	
 	JAP_Simizu = {
-#清水大尉
+#Captain Shimizu
 		name = JAP_Simizu
 		
 		gender = female
@@ -1297,7 +1297,7 @@ characters = {
 	}
 	
 	JAP_Kawase = {
-#川瀬大尉
+#Captain Kawase
 		name = JAP_Kawase
 		
 		gender = female

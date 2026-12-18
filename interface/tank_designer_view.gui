@@ -922,7 +922,7 @@ guiTypes = {
 		}
 
 		# chassi name
-		#中间那个底盘名
+		#Chassis name in the middle
 		instantTextboxType = {
 			name = "blueprint_type_name"
 			position = { x = 20 y = 246 }

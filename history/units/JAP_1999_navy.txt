@@ -1,222 +1,222 @@
 ﻿
 units = {
 
-	####### 帝国聯合艦隊 #######
-	##### 第一艦隊 #####
+	####### Imperial Combined Fleet #######
+	##### 1st Fleet #####
 	fleet = {
-		name = "第一艦隊"
+		name = "1st Fleet"
 		naval_base = 9859  # Hiroshima
 		task_force = {				
-			name = "第一戦隊"
+			name = "1st Squadron"
 			location = 9859  #Ominato
-			ship = { name = "IJN 紀伊" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
-			ship = { name = "IJN 尾張" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
-			ship = { name = "IJN 出雲" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Kii" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Owari" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Izumo" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
 		}
 		task_force = {
-			name = "第四戦隊" 
+			name = "4th Squadron" 
 			location = 9859  #Ominato
-			ship = { name = "IJN 金剛" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
-			ship = { name = "IJN 比叡" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
-			ship = { name = "IJN 榛名" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
-			ship = { name = "IJN 霧島" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
+			ship = { name = "IJN Kongo" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
+			ship = { name = "IJN Hiei" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
+			ship = { name = "IJN Haruna" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
+			ship = { name = "IJN Kirishima" definition = battleship equipment = { ship_hull_heavy_2 = { amount = 1 owner = JAP version_name = "Kongo Class" } } }
 		}
 		task_force = {
-			name = "第七戦隊" 
+			name = "7th Squadron" 
 			location = 9859  #Ominato
-			ship = { name = "IJN 最上" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
-			ship = { name = "IJN 三隈" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
-			ship = { name = "IJN 鈴谷" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
-			ship = { name = "IJN 熊野" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Mogami" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Mikuma" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Suzuya" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Kumano" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
 		}
 		task_force = {
-			name = "第八戦隊" 
+			name = "8th Squadron" 
 			location = 9859  #Ominato
-			ship = { name = "IJN 古鷹" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
-			ship = { name = "IJN 加古" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
-			ship = { name = "IJN 青葉" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
-			ship = { name = "IJN 衣笠" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Furutaka" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Kako" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Aoba" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
+			ship = { name = "IJN Kinugasa" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = JAP version_name = "Mogami Class"} } }
 		}
 		task_force = {
-			name = "第九戦隊" 
+			name = "9th Squadron" 
 			location = 9859  #Ominato
-			ship = { name = "IJN 球磨" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
-			ship = { name = "IJN 多摩" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
+			ship = { name = "IJN Kuma" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
+			ship = { name = "IJN Tama" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
 		}
 		task_force = {
-			name = "第一水雷戦隊"
+			name = "1st Destroyer Squadron"
 			location = 9859  #Ominato
 			#Flagship
-			ship = { name = "IJN 阿武隈" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Katori Class" } } }
-			#第一駆逐隊
-			ship = { name = "IJN 神風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 朝風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 春風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 松風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第六駆逐隊
-			ship = { name = "IJN 暁" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 響" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 雷" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 電" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第十一駆逐隊
-			ship = { name = "IJN 秋月" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 照月" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 涼月" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 初月" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Abukuma" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Katori Class" } } }
+			#1st Destroyer Division
+			ship = { name = "IJN Kamikaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Asakaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Harukaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Matsukaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#6th Destroyer Division
+			ship = { name = "IJN Akatsuki" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Hibiki" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Ikazuchi" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Inazuma" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#11th Destroyer Division
+			ship = { name = "IJN Akizuki" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Teruzuki" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Suzutsuki" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Hatsuzuki" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
 		}
 		task_force = {
-			name = "第四水雷戦隊"
+			name = "4th Destroyer Squadron"
 			location = 9859  #Ominato
 			#Flagship
-			ship = { name = "IJN 由良" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
-			#第四駆逐隊
-			ship = { name = "IJN 野分" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 嵐" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 萩風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 舞風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第九駆逐隊
-			ship = { name = "IJN 朝雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 山雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 夏雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 峯雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第十五駆逐隊
-			ship = { name = "IJN 黒潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 親潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 早潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 夏潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Yura" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
+			#4th Destroyer Division
+			ship = { name = "IJN Nowaki" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Arashi" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Hagikaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Maikaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#9th Destroyer Division
+			ship = { name = "IJN Asagumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Yamagumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Natsugumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Minegumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#15th Destroyer Division
+			ship = { name = "IJN Kuroshio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Oyashio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Hayashio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Natsushio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
 		}
 	}
 	
-	##### 第二艦隊 #####
+	##### 2nd Fleet #####
 	fleet = {
-		name = "第二艦隊"
+		name = "2nd Fleet"
 		naval_base = 12068 #taiwan
 		task_force = {
-			name = "第二戦隊"
+			name = "2nd Squadron"
 			location = 12068 #taiwan
-			ship = { name = "IJN 信濃" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
-			ship = { name = "IJN 美濃" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
-			ship = { name = "IJN 加賀" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Shinano" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Mino" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Kaga" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
 		}
 		task_force = {
-			name = "第五戦隊" 
+			name = "5th Squadron" 
 			location = 12068 #taiwan
-			ship = { name = "IJN 高雄" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
-			ship = { name = "IJN 愛宕" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
-			ship = { name = "IJN 鳥海" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
-			ship = { name = "IJN 摩耶" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Takao" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Atago" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Chokai" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Maya" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
 		}
 		task_force = {
-			name = "第二水雷戦隊"
+			name = "2nd Destroyer Squadron"
 			location = 12068 #taiwan
 			#Flagship
-			ship = { name = "IJN 神通" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
-			#第二駆逐隊
-			ship = { name = "IJN 村雨" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 夕立" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 春雨" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 五月雨" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第七駆逐隊
-			ship = { name = "IJN 朧" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 曙" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 漣" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第十二駆逐隊
-			ship = { name = "IJN 朝霧" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 夕霧" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 天霧" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 狭霧" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Jintsu" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
+			#2nd Destroyer Division
+			ship = { name = "IJN Murasame" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Yudachi" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Harusame" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Samidare" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#7th Destroyer Division
+			ship = { name = "IJN Oboro" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Akebono" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Sazanami" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Ushio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#12th Destroyer Division
+			ship = { name = "IJN Asagiri" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Yugiri" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Amagiri" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Sagiri" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
 		}
 		task_force = {
-			name = "第五水雷戦隊"
+			name = "5th Destroyer Squadron"
 			location = 12068 #taiwan
 			#Flagship
-			ship = { name = "IJN 夕張" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Katori Class" } } }
-			#第十七駆逐隊
-			ship = { name = "IJN 浦風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 磯風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 浜風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 谷風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第十駆逐隊
-			ship = { name = "IJN 秋雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 夕雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 巻雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 風雲" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第十六駆逐隊
-			ship = { name = "IJN 初風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 雪風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 天津風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 時津風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Yubari" definition = light_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Katori Class" } } }
+			#17th Destroyer Division
+			ship = { name = "IJN Urakaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Isokaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Hamakaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Tanikaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#10th Destroyer Division
+			ship = { name = "IJN Akigumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Yugumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Makigumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Kazagumo" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#16th Destroyer Division
+			ship = { name = "IJN Hatsukaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Yukikaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Amatsukaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Tokitsukaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
 		}
 	}
 	
-	##### 第三艦隊 #####
+	##### 3rd Fleet #####
 	fleet = {
-		name = "第三艦隊"
+		name = "3rd Fleet"
 		naval_base = 2489 #Track
 		task_force = {
-			name = "第三戦隊"
+			name = "3rd Squadron"
 			location = 2489  #Track
-			ship = { name = "IJN 大和" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
-			ship = { name = "IJN 武蔵" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Yamato" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
+			ship = { name = "IJN Musashi" definition = battleship equipment = { ship_hull_super_heavy_1 = { amount = 1 owner = JAP version_name = "Yamato Class" } } }
 		}
 		task_force = {
-			name = "第六戦隊" 
+			name = "6th Squadron" 
 			location = 2489  #Track
-			ship = { name = "IJN 妙高" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
-			ship = { name = "IJN 那智" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
-			ship = { name = "IJN 足柄" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
-			ship = { name = "IJN 羽黒" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Myoko" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Nachi" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Ashigara" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
+			ship = { name = "IJN Haguro" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = {amount = 1 owner = JAP version_name = "Mogami Class" } } }
 		}
 		task_force = {
-			name = "第三水雷戦隊"
+			name = "3rd Destroyer Squadron"
 			location = 2489  #Track
 			#Flagship
-			ship = { name = "IJN 川内" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
-			#第三駆逐隊
-			ship = { name = "IJN 汐風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 帆風" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第八駆逐隊
-			ship = { name = "IJN 朝潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 大潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 満潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 荒潮" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			#第十三駆逐隊
-			ship = { name = "IJN 若竹" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
-			ship = { name = "IJN 呉竹" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
-			ship = { name = "IJN 早苗" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Sendai" definition = light_cruiser equipment = { ship_hull_cruiser_1 = {amount = 1 owner = JAP version_name = "Sendai Class" } } }
+			#3rd Destroyer Division
+			ship = { name = "IJN Shiokaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Hokaze" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#8th Destroyer Division
+			ship = { name = "IJN Asashio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Oshio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Michishio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Arashio" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			#13th Destroyer Division
+			ship = { name = "IJN Wakatake" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }		
+			ship = { name = "IJN Kuretake" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
+			ship = { name = "IJN Sanae" definition = destroyer equipment = { ship_hull_light_2 = {amount = 1 owner = JAP version_name = "Kagero Class"} } }
 		}
 		task_force = {
-			name = "第一潜水戦隊" 
+			name = "1st Submarine Squadron" 
 			location = 1399  #Chisima
-			#第一潜水隊
-			ship = { name = "IJN 蒼龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 雲龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 白龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			#第三潜水隊
-			ship = { name = "IJN 剣龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 瑞龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 黒龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			#第五潜水隊
-			ship = { name = "IJN 神龍" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
-			ship = { name = "IJN 電龍" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
-			ship = { name = "IJN 青龍" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
+			#1st Submarine Division
+			ship = { name = "IJN Soryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Unryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Hakuryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			#3rd Submarine Division
+			ship = { name = "IJN Kenryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Zuiryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Kokuryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			#5th Submarine Division
+			ship = { name = "IJN Shinryu" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
+			ship = { name = "IJN Denryu" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
+			ship = { name = "IJN Seiryu" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
 		}
 		task_force = {
-			name = "第二潜水戦隊"
+			name = "2nd Submarine Squadron"
 			location = 11932  #Okinawa
-			#第二潜水隊
-			ship = { name = "IJN 昇龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 黄龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 猛龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			#第四潜水隊
-			ship = { name = "IJN 金龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 潜龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			ship = { name = "IJN 飛龍" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
-			#第六潜水隊
-			ship = { name = "IJN 福龍" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
-			ship = { name = "IJN 土龍" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
-			ship = { name = "IJN 弩龍" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
+			#2nd Submarine Division
+			ship = { name = "IJN Shoryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Koryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Moryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			#4th Submarine Division
+			ship = { name = "IJN Kinryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Senryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			ship = { name = "IJN Hiryu" definition = submarine equipment = { ship_hull_submarine_1 = { amount = 1 owner = JAP version_name = "Ro-26 Class" } } }
+			#6th Submarine Division
+			ship = { name = "IJN Fukuryu" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
+			ship = { name = "IJN Doryu" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
+			ship = { name = "IJN Doryu II" definition = submarine equipment = { ship_hull_cruiser_submarine = { amount = 1 owner = JAP version_name = "A1/B1 Class" } } }
 		}
 	}
 }

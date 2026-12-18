@@ -12,7 +12,7 @@ state={
 
 		add_core_of = AFR
 
-		#アンバール陥落用
+		#For the fall of Anbar
 		add_claim_by = H09
 
 		buildings = {

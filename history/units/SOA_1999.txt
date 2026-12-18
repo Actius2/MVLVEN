@@ -1,5 +1,5 @@
 ﻿units = {
-	#戦術機
+	#TSF
 	division = {
 		location = 10980
 		division_template = "TSF Division"
@@ -8,12 +8,12 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "SOA"
 				creator = USA
-				version_name = "F-5（アメリカ）"
+				version_name = "F-5 (USA)"
 			}
 		}
 	}
 
-	#歩兵
+	#Infantry
 	division = {
 		location = 10980
 		division_template = "Infantry Division"
@@ -30,7 +30,7 @@
 		start_experience_factor = 0.1
 	}
 
-	#戦車
+	#Tank
 	division = {
 		location = 10980
 		division_template = "Tank Division"
@@ -112,7 +112,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_light
 			creator = "SOA" 
-			version_name = "F-5（南米）"
+			version_name = "F-5 (South America)"
 		}
 		requested_factories = 1
 		progress = 0.1

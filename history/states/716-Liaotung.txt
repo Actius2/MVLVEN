@@ -9,7 +9,7 @@ state={
 		owner = H19
 		remove_core_of = H19
 
-		#鉄原陥落用
+		#For the fall of Cheorwon
 		add_claim_by = H20
 
 		add_core_of = CHI

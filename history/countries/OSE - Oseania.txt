@@ -1,4 +1,4 @@
-﻿capital = 285 #首都
+﻿capital = 285 #Capital
 if = {
 	limit = {
 		has_dlc = "No Step Back"
@@ -21,7 +21,7 @@ if = {
 		MVLV_research_supplies = 1
 	}
 	create_equipment_variant = {
-		name = "F-4E（オーストラリア）"
+		name = "F-4E (Australia)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -39,7 +39,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-5（オーストラリア）"
+		name = "F-5 (Australia)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -57,7 +57,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-18（オーストラリア）"
+		name = "F-18 (Australia)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -108,9 +108,9 @@ if = {
 		targeted_alliance = UNI
 		enemy = BET
 	}
-	#戦争状態を設定
+	#Set war status
 	set_technology = {
-		#初期研究を定義
+		#Define starting research
 		infantry_weapons = 1
 		infantry_weapons1 = 1
 		Mvlv_tech_support_pack = 1
@@ -154,21 +154,21 @@ if = {
 		
 		interwar_antiair = 1
 		MVLV_shell_tech = 1
-		###陸军ドクトリン###
+		###Land doctrine###
 		# ###TSF###
 
-		###军需・民需建築許可###
+		###Military and civilian construction permits###
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 
 	}
 
 	add_ideas = {
-		#初期国家精神を定義
+		#Define starting national spirits
 		mvlv_nuclear_winter
 		mvlv_prominence_problem
 		OSE_refugees
@@ -230,16 +230,16 @@ if = {
 			tank_landing_craft = 1
 		}
 	}
-	set_convoys = 500	#初期运输船数を定義
+	set_convoys = 500	#Define starting convoys
 	starting_train_buffer = 50
 }
 
-set_stability = 0.8#初期安定度を定義
-set_war_support = 0.5#初期戦争協力度を定義
-set_research_slots = 3#初期研究枠を定義
-army_experience = 80 #初期陸軍経験値を定義
+set_stability = 0.8#Define starting stability
+set_war_support = 0.5#Define starting war support
+set_research_slots = 3#Define starting research slots
+army_experience = 80 #Define starting army experience
 navy_experience = 100
-add_political_power = 0#初期政治力を定義
+add_political_power = 0#Define starting political power
 
 add_offsite_building = { type = arms_factory level = 20 }
 add_offsite_building = { type = industrial_complex level = 30 }
@@ -247,7 +247,7 @@ add_offsite_building = { type = dockyard level = 5 }
 add_offsite_building = { type = ammunition_plant level = 2 }
 add_offsite_building = { type = ammunition_silo level = 3 }
 set_politics = {
-	#初期政体を定義
+	#Define starting government
 	ruling_party = democratic
 	last_election = "1934.9.15"
 	election_frequency = 36
@@ -255,12 +255,12 @@ set_politics = {
 }
 
 set_popularities = {
-	#初期支持率を定義
+	#Define starting popularity
 	democratic = 98
 	communism = 2
 }
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
 	name = OSE_JohnHoward
 	desc = ""
@@ -327,18 +327,18 @@ create_country_leader = {
 	}
 }
 
-recruit_character = OSE_Hawrei			#ディアナ・ハーレイ
-recruit_character = OSE_Mervina			#メルヴィナ・アードバニー
-recruit_character = OSE_Matty			#マリィ・ホール
-recruit_character = OSE_Mateparae		#ジェリー・マテパラエ
-recruit_character = OSE_Odilette		#オフィーリア・オディレット
-recruit_character = OSE_Isabella		#イザベラ・グリーン
-recruit_character = OSE_sirakawa		#白川・美乃莉
-recruit_character = OSE_Megan			#ミーガン・ノースコット
-recruit_character = OSE_Valentine		#ヴァレンタイン
-recruit_character = OSE_Giselle			#ジゼル・アジャーニ
-recruit_character = OSE_natary			#ナタリー
-###初期提督を定義###
+recruit_character = OSE_Hawrei			#Diana Harley
+recruit_character = OSE_Mervina			#Melvina Ardbunny
+recruit_character = OSE_Matty			#Marie Hall
+recruit_character = OSE_Mateparae		#Jerry Mateparae
+recruit_character = OSE_Odilette		#Ophelia Odilette
+recruit_character = OSE_Isabella		#Isabella Green
+recruit_character = OSE_sirakawa		#Shirakawa Minori
+recruit_character = OSE_Megan			#Megan Northcott
+recruit_character = OSE_Valentine		#Valentine
+recruit_character = OSE_Giselle			#Giselle Adjani
+recruit_character = OSE_natary			#Natalie
+###Define starting admirals###
 create_navy_leader = {
 	name = "Harold Farncomb"
 	gfx = "GFX_AST_harold_farncomb"

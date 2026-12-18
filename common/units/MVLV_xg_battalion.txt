@@ -26,7 +26,7 @@ sub_units = {
 		training_time = 400
 		weight = 0
 		supply_consumption = 0
-		#偵察、無線機能
+		#Reconnaissance, radio functions
 		recon = 0.5
 		initiative = 2
 		can_be_parachuted = no

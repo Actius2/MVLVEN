@@ -1,4 +1,4 @@
-﻿capital = 275#首都
+﻿capital = 275#Capital
 if = {
 	limit = {
 		has_dlc = "No Step Back"
@@ -42,7 +42,7 @@ if = {
 		MVLV_research_supplies = 1
 	}
 	create_equipment_variant = {
-		name = "F-4E（アフリカ）"
+		name = "F-4E (Africa)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -60,7 +60,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "Kfir（アフリカ）"
+		name = "Kfir (Africa)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -79,7 +79,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "Mirage2000（アフリカ）"
+		name = "Mirage2000 (Africa)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -99,7 +99,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-14（アフリカ）"
+		name = "F-14 (Africa)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -120,7 +120,7 @@ if = {
 		icon = "GFX_F-14"
 	}
 	create_equipment_variant = {
-		name = "F-15（アフリカ）"
+		name = "F-15 (Africa)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -139,7 +139,7 @@ if = {
 		icon = "GFX_F-15"
 	}
 	create_equipment_variant = {
-		name = "F-16（アフリカ）"
+		name = "F-16 (Africa)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -156,7 +156,7 @@ if = {
 		icon = "GFX_F-16"
 	}
 	create_equipment_variant = {
-		name = "Lavi（アフリカ）"
+		name = "Lavi (Africa)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -215,9 +215,9 @@ if = {
 	add_to_war = {
 		targeted_alliance = UNI
 		enemy = BET
-	}	#戦争状態を設定
+	}	#Set war status
 	set_technology = {
-		#初期研究を定義
+		#Define starting research
 		infantry_weapons = 1
 		infantry_weapons1 = 1
 		Mvlv_tech_support_pack = 1
@@ -264,26 +264,26 @@ if = {
 		
 		interwar_antiair = 1
 		experimental_rockets = 1
-		###陸军ドクトリン###
+		###Land doctrine###
 
 
 		MVLV_shell_tech = 1
 		
 		improved_equipment_conversion = 1
 		
-		###军需・民需建築許可###
+		###Military and civilian construction permits###
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 
 
 	}
 
 	add_ideas = {
-		#初期国家精神を定義
+		#Define starting national spirits
 		limited_exports
 		limited_conscription
 		partial_economic_mobilisation
@@ -347,23 +347,23 @@ if = {
 			tank_landing_craft = 1
 		}
 	}
-	set_convoys = 1025 #初期輸送船数を定義
+	set_convoys = 1025 #Define starting convoys
 	starting_train_buffer = 100
 }
-set_stability = 0.8 #初期安定度を定義
-set_war_support = 0.6 #初期戦争協力度を定義
-set_research_slots = 4 #初期研究枠を定義
-army_experience = 150 #初期陸軍経験値を定義
-add_political_power = 0 #初期政治力を定義
-#MAP外海軍工廠
+set_stability = 0.8 #Define starting stability
+set_war_support = 0.6 #Define starting war support
+set_research_slots = 4 #Define starting research slots
+army_experience = 150 #Define starting army experience
+add_political_power = 0 #Define starting political power
+#Off-map naval dockyards
 add_offsite_building = { type = dockyard level = 10 }
-#MAP外弾薬庫
+#Off-map ammo depot
 add_offsite_building = { type = ammunition_plant level = 5 }
-#MAP外弾薬工場
+#Off-map ammo factory
 add_offsite_building = { type = ammunition_silo level = 2 }
 
 set_politics = {
-	#初期政体を定義
+	#Define starting government
 	ruling_party = democratic
 	last_election = "1933.5.17"
 	election_frequency = 60
@@ -371,14 +371,14 @@ set_politics = {
 }
 
 set_popularities = {
-	#初期支持率を定義
+	#Define starting popularity
 	democratic = 75
 	fascism = 20
 	communism = 5
 }
 
-###各政体における指導者を定義###
-###各政体における指導者を定義###
+###Define leaders for each government type###
+###Define leaders for each government type###
 create_country_leader = {
 
 	name = AFR_AFR_Riji
@@ -424,14 +424,14 @@ create_country_leader = {
 	}
 }
 
-recruit_character = AFR_Ibrahim		#イブラヒム・ドーゥル
-recruit_character = AFR_ArabQe		#アラブの戦姫
-recruit_character = AFR_Aravi		#サアド・アラーヴィ
-recruit_character = AFR_Horisis		#ホルシス
-recruit_character = AFR_Rita		#リタ・カナレス
-recruit_character = AFR_Varelio		#ヴァレリオ・ジアコーザ
-recruit_character = AFR_Monika		#モニカ・ジアコーザ
-recruit_character = AFR_Peres		#レヴィ・ペレス
+recruit_character = AFR_Ibrahim		#Ibrahim Dogulu
+recruit_character = AFR_ArabQe		#The Arabian War Princess
+recruit_character = AFR_Aravi		#Saad Alawi
+recruit_character = AFR_Horisis		#Horsis
+recruit_character = AFR_Rita		#Rita Canales
+recruit_character = AFR_Varelio		#Valerio Giacosa
+recruit_character = AFR_Monika		#Monica Giacosa
+recruit_character = AFR_Peres		#Levi Peres
 
 recruit_character = SRD_Julius
 recruit_character = SRD_Roza
@@ -441,7 +441,7 @@ recruit_character = SRD_Zaina
 recruit_character = SRD_Nisha
 
 
-###初期提督を定義###
+###Define starting admirals###
 create_navy_leader = {
 	name = "Guy Hallifax"
 	gfx = "GFX_SAF_guy_halifax"

@@ -9,7 +9,7 @@
 @d9 = 0.35
 @d10 = 0.3
 
-#エヴェンスクハイヴ
+#Evensk Hive
 H26_offense_doctrine = {
 	enable = {
 		original_tag = H26

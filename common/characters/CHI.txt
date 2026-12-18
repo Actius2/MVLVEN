@@ -1,7 +1,7 @@
 characters = {
 
 	CHI_Cuiyifei = {
-#ツィ・イーフェイ（緑ミク）
+#Cui Yifei (green Miku)
 
 		name = CHI_Cuiyifei
 		
@@ -50,7 +50,7 @@ characters = {
 	}
 	
 	CHI_Sun = {
-#スン・リージェン （Sun Li Jen：元ノルウェー人	東方のロンメル）
+#Sun Lijen (Sun Li Jen: formerly Norwegian, the Rommel of the East)
 		name = CHI_Sun
 		
 		gender = female
@@ -103,7 +103,7 @@ characters = {
 	}
 	
 	CHI_Lilinmei = {
-#リー・リンメイ
+#Li Linmei
 		name = CHI_Lilinmei
 		
 		gender = female
@@ -134,7 +134,7 @@ characters = {
 	}
 	
 	CHI_Wangxiaofen = {
-#ワン・シャオフェン
+#Wang Xiaofen
 		name = CHI_Wangxiaofen
 		
 		gender = female
@@ -164,7 +164,7 @@ characters = {
 	}
 	
 	CHI_Louyahua = {
-#ルー・ヤフア
+#Lu Yahua
 		name = CHI_Louyahua
 		
 		gender = female
@@ -192,7 +192,7 @@ characters = {
 		}
 	}
 	CHI_Andersen = {
-#アントン・アンネシェン（ノルウェー人なのに中国人になってた人）
+#Anton Annesen (Norwegian, but ended up Chinese)
 		name = CHI_Andersen
 		
 		portraits = {
@@ -224,7 +224,7 @@ characters = {
 	}
 	
 	CHI_Jo = {
-#ジョ・ショウチク
+#Zhuo Shouzhu
 		name = CHI_Jo
 		
 		gender = female

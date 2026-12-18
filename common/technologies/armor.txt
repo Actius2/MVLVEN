@@ -1,5 +1,5 @@
 technologies = {
-	### 戦車　ヘリコプター　ツリー　へ　ようこそ ###
+	### Welcome to the tank and helicopter tree ###
 	gwtank = {
 		#Leichttraktor
 		enable_equipments = {
@@ -53,9 +53,9 @@ technologies = {
 		}
 	}
 	#________________________________________________________________________
-	#ヘリコプターツリー
+	#Helicopter tree
 	basic_light_tank = {
-		#ヘリコプター 1型
+		#Helicopter Type 1
 		enable_equipments = {
 			light_tank_equipment_1
 		}
@@ -98,7 +98,7 @@ technologies = {
 		}
 	}
 	improved_light_tank = {
-		#ヘリコプター 2型
+		#Helicopter Type 2
 		enable_equipments = {
 			light_tank_equipment_2
 		}
@@ -121,9 +121,9 @@ technologies = {
 		}
 	}
 	#________________________________________________________________________
-	#戦車ツリー
+	#Tank tree
 	basic_medium_tank = {
-		#第１世代戦車
+		#1st-generation tank
 		enable_equipments = {
 			medium_tank_equipment_1
 		}
@@ -152,7 +152,7 @@ technologies = {
 		}
 	}
 	improved_medium_tank = {
-		#第2世代戦車
+		#2nd-generation tank
 		enable_equipments = {
 			medium_tank_equipment_2
 		}
@@ -178,7 +178,7 @@ technologies = {
 		}
 	}
 	advanced_medium_tank = {
-		#第３世代戦車　
+		#3rd-generation tank
 		enable_equipments = {
 			medium_tank_equipment_3
 		}
@@ -204,7 +204,7 @@ technologies = {
 		}
 	}
 	main_battle_tank = {
-		#第3.5世代戦車
+		#3.5-generation tank
 		enable_equipments = {
 			modern_tank_equipment_1
 		}
@@ -231,7 +231,7 @@ technologies = {
 		}
 	}
 	main_battle_tank2 = {
-		#第4世代戦車
+		#4th-generation tank
 		enable_equipments = {
 			modern_tank_equipment_2
 		}
@@ -252,9 +252,9 @@ technologies = {
 			cat_medium_armor
 		}
 	}
-	#________________________________________________________________________対空戦車ツリー
+	#________________________________________________________________________Anti-air tank tree
 	AA_tankI = {
-		#対空戦車I型
+		#Anti-air tank Type I
 		enable_equipments = {
 			modern_tank_aa_equipment_1
 		}
@@ -283,7 +283,7 @@ technologies = {
 		}
 	}
 	AA_tankII = {
-		#対空戦車II型
+		#Anti-air tank Type II
 		enable_equipments = {
 			modern_tank_aa_equipment_2
 		}

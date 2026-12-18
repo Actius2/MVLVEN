@@ -1,33 +1,33 @@
 ﻿add_namespace = mvlv_generic
 #____________________________________________________________
-#用途
-#汎用イベント
+#Purpose
+#Generic events
 #
-#id:mvlv_generic.1 effect:難易度変更
-#id:mvlv_generic.2 effect:ステート、プロビ名変更
-#id:mvlv_generic.3 effect:ステート、プロビ関連の初期設定
-#id:mvlv_generic.4 effect:ハイヴステートへのリソース追加
-#id:mvlv_generic.5 effect:12.5事件スタートアップ
-#id:mvlv_generic.6 effect:戦略研究会
-#id:mvlv_generic.7 effect:クーデター決起
-#id:mvlv_generic.8 effect:クーデター介入選択
-#id:mvlv_generic.9 effect:クーデター成功率低
-#id:mvlv_generic.10 effect:クーデター成功率高
+#id:mvlv_generic.1 effect: difficulty change
+#id:mvlv_generic.2 effect: rename states and provinces
+#id:mvlv_generic.3 effect: initial state and province setup
+#id:mvlv_generic.4 effect: add resources to hive states
+#id:mvlv_generic.5 effect: 12.5 Incident startup
+#id:mvlv_generic.6 effect: Strategic Research Society
+#id:mvlv_generic.7 effect: coup uprising
+#id:mvlv_generic.8 effect: choose whether to intervene in the coup
+#id:mvlv_generic.9 effect: low coup success chance
+#id:mvlv_generic.10 effect: high coup success chance
 #id:mvlv_generic.11 effect:
-#id:mvlv_generic.12 effect:クーデター失敗
-#id:mvlv_generic.13 effect:クーデター成功
-#id:mvlv_generic.14 effect:殿下死亡
-#id:mvlv_generic.15 effect:難易度変更
-#id:mvlv_generic.16 effect:戦死モード変更
-#id:mvlv_generic.33 effect:オーナー移譲
-#id:mvlv_generic.34 effect:G弾系イベント
+#id:mvlv_generic.12 effect: coup fails
+#id:mvlv_generic.13 effect: coup succeeds
+#id:mvlv_generic.14 effect: Her Highness dies
+#id:mvlv_generic.15 effect: difficulty change
+#id:mvlv_generic.16 effect: death mode change
+#id:mvlv_generic.33 effect: ownership transfer
+#id:mvlv_generic.34 effect: G-bomb events
 
-#id:mvlv_generic.40 effect:全体難易度変更
-#id:mvlv_generic.99 effect:プレイヤー数カウント
-#id:mvlv_generic.997～999 effect:更新履歴（ディシジョン）
+#id:mvlv_generic.40 effect: overall difficulty change
+#id:mvlv_generic.99 effect: count the players
+#id:mvlv_generic.997~999 effect: update history (decisions)
 #
 #____________________________________________________________
-# 難易度選択イベント
+# Difficulty selection event
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.0
@@ -102,7 +102,7 @@ country_event = {
 					add_manpower = 100000
 					MVLV_all_difficulty_clr_script_effect = yes
 					add_ideas = mvlv_difficulty_easy
-					#政治力ボーナス
+					#Political power bonus
 					add_political_power = 50
 					army_experience = 20
 					capital_scope = {
@@ -307,7 +307,7 @@ country_event = {
 	}
 }
 
-# 開始時にステート名や人的リソース等を変更
+# Change state names, manpower and so on at game start
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.2
@@ -322,7 +322,7 @@ country_event = {
 	}
 }
 
-# ステート、プロビ関連の初期設定
+# Initial state and province setup
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.3
@@ -333,7 +333,7 @@ country_event = {
 	hidden = yes
 	immediate = {
 
-		############プロヴィンス名############
+		############Province names############
 		set_province_name = {
 			id = 30
 			name = provi_Rovaniemi_Hive
@@ -426,7 +426,7 @@ country_event = {
 			id = 13218
 			name = provi_Yokohama_Hive
 		}
-		#喀什ハイヴ
+		#Kashgar Hive
 		set_province_name = {
 			id = 13254
 			name = provi_Original_Hive
@@ -521,7 +521,7 @@ country_event = {
 }
 
 #____________________________________________________________
-#リソース追加イベント
+#Resource addition event
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.4
@@ -596,7 +596,7 @@ country_event = {
 	}
 }
 
-#12.5事件　スタートアップイベント
+#12.5 Incident startup event
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.5
@@ -654,7 +654,7 @@ country_event = {
 	# }
 }
 
-#戦略研究会
+#Strategic Research Society
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.6
@@ -687,7 +687,7 @@ country_event = {
 	# }
 }
 
-#クーデター決起イベント
+#Coup uprising event
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.7
@@ -731,7 +731,7 @@ country_event = {
 	}
 }
 
-#クーデター介入選択イベント
+#Coup intervention choice event
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.8
@@ -759,7 +759,7 @@ country_event = {
 	}
 }
 
-#クーデター成功率低
+#Low coup success chance
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.9
@@ -778,7 +778,7 @@ country_event = {
 	}
 }
 
-#クーデター成功率高
+#High coup success chance
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.10
@@ -797,7 +797,7 @@ country_event = {
 	}
 }
 
-#クーデター失敗
+#Coup fails
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.12
@@ -825,7 +825,7 @@ country_event = {
 	}
 }
 
-#クーデター成功
+#Coup succeeds
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.13
@@ -859,7 +859,7 @@ country_event = {
 	}
 }
 
-#殿下死亡
+#Her Highness dies
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.14
@@ -903,8 +903,8 @@ country_event = {
 	}
 }
 
-#難易度変更
-#マルチ途中参加者向け
+#Difficulty change
+#For players joining a multiplayer game midway
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.15
@@ -951,9 +951,9 @@ country_event = {
 	}
 }
 
-#戦死モード変更
-#1:削除（デフォルト）
-#0:削除しない
+#Death mode change
+#1: remove (default)
+#0: don't remove
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.16
@@ -975,10 +975,10 @@ country_event = {
 	}
 }
 
-#マブラヴmodへようこそ
-#a:戦術のヒント
-#b:目標のヒント
-#c:閉じる＞＞難易度選択をしていないなら難易度選択へ
+#Welcome to the Muv-Luv mod
+#a: tactics tips
+#b: objective tips
+#c: close >> go to difficulty selection if it hasn't been chosen
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.17
@@ -1022,7 +1022,7 @@ country_event = {
 			country_event = mvlv_generic.1
 		}
 		
-		#削除モードの変更
+		#Change removal mode
 		IF = {
 			limit = {
 				is_ai = no
@@ -1032,8 +1032,8 @@ country_event = {
 	}
 }
 
-#戦術のヒント
-#a:閉じる＞＞ようこそへ
+#Tactics tips
+#a: close >> back to welcome
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.18
@@ -1048,10 +1048,10 @@ country_event = {
 	}
 }
 
-#目標のヒント
-#a:甲21号作戦のヒント
-#b:桜花作戦のヒント
-#c:閉じる＞＞ようこそへ
+#Objective tips
+#a: Operation Kou-21 tips
+#b: Operation Ouka tips
+#c: close >> back to welcome
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.19
@@ -1083,8 +1083,8 @@ country_event = {
 	}
 }
 
-#甲21号作戦のヒント
-#a:閉じる＞＞ようこそへ
+#Operation Kou-21 tips
+#a: close >> back to welcome
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.20
@@ -1099,9 +1099,9 @@ country_event = {
 	}
 }
 
-#桜花作戦のヒント
-#a:追加のヒント
-#b:閉じる＞＞ようこそへ
+#Operation Ouka tips
+#a: more tips
+#b: close >> back to welcome
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.21
@@ -1126,8 +1126,8 @@ country_event = {
 	}
 }
 
-#桜花作戦のヒント2
-#a:閉じる
+#Operation Ouka tips 2
+#a: close
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.22
@@ -1141,9 +1141,9 @@ country_event = {
 		country_event = mvlv_generic.21
 	}
 }
-#難易度のヒント
-#a~e:各難易度のヒントへ
-#f:閉じる＞＞ようこそへ
+#Difficulty tips
+#a~e: tips for each difficulty
+#f: close >> back to welcome
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.23
@@ -1173,8 +1173,8 @@ country_event = {
 		country_event = mvlv_generic.27
 	}
 }
-#難易度<簡単>のヒント
-#a:閉じる
+#Tips for <Easy> difficulty
+#a: close
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.24
@@ -1188,8 +1188,8 @@ country_event = {
 		country_event = mvlv_generic.23
 	}
 }
-#難易度<普通>のヒント
-#a:閉じる
+#Tips for <Normal> difficulty
+#a: close
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.25
@@ -1203,8 +1203,8 @@ country_event = {
 		country_event = mvlv_generic.23
 	}
 }
-#難易度<困難>のヒント
-#a:閉じる
+#Tips for <Hard> difficulty
+#a: close
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.26
@@ -1218,8 +1218,8 @@ country_event = {
 		country_event = mvlv_generic.23
 	}
 }
-#難易度<地獄>のヒント
-#a:閉じる
+#Tips for <Hell> difficulty
+#a: close
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.27
@@ -1238,8 +1238,8 @@ country_event = {
 		country_event = mvlv_generic.23
 	}
 }
-#難易度<地獄>のヒントストーリー
-#a:閉じる
+#Story tips for <Hell> difficulty
+#a: close
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.28
@@ -1322,7 +1322,7 @@ country_event = {
 	}
 }
 ######################
-##オーナー権の移譲
+##Ownership transfer
 country_event = {
 	id = mvlv_generic.33
 	desc = mvlv_generic.33.d
@@ -1351,7 +1351,7 @@ country_event = {
 		}
 	}
 }
-###G弾
+###G-bomb
 country_event = {
 	id = mvlv_generic.34
 	desc = mvlv_generic.34.d
@@ -1366,7 +1366,7 @@ country_event = {
 		ai_chance = {
 			base = 100
 		}
-		#非難
+		#Condemnation
 		add_political_power = 100
 		FROM = {
 			country_event = mvlv_generic.35
@@ -1486,8 +1486,8 @@ country_event = {
 }
 
 #------------------------------
-#全体難易度変更
-#マルチ途中参加者向け
+#Overall difficulty change
+#For players joining a multiplayer game midway
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.40
@@ -1630,7 +1630,7 @@ country_event = {
 
 #-----------------------------------
 
-#通知ONOFF
+#Notifications on/off
 country_event = {
 	id = mvlv_generic.96
 	desc = mvlv_generic.96.d
@@ -1652,9 +1652,9 @@ country_event = {
 	}
 }
 
-#要再確認
-#戦況計算
-#10日ごとに自分自身を実行し、戦況を切り替える
+#Needs rechecking
+#War situation calculation
+#Runs itself every 10 days and switches the war situation
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.98
@@ -1680,7 +1680,7 @@ country_event = {
 		set_variable = {
 			THIS.var_exists_human = 0
 		}
-		#残存ハイヴから
+		#From the remaining hives
 		every_country = {
 			if = {
 				limit = {
@@ -1776,7 +1776,7 @@ country_event = {
 	}
 }
 
-#プレイヤー数カウントイベント
+#Player count event
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.99
@@ -1859,7 +1859,7 @@ country_event = {
 	}
 }
 
-#更新履歴
+#Update history
 #____________________________________________________________
 country_event = {
 	id = mvlv_generic.997

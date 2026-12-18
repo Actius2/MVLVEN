@@ -9,7 +9,7 @@ ideas = {
 			}
 		}
 		#default national spirits
-		#全連邦共産党
+		#All-Union Communist Party
 		SOV_comunist_party = {
 			allowed = {
 				always = no
@@ -21,7 +21,7 @@ ideas = {
 				factory_energy_consumption = -0.2
 			}
 		}
-		#前線部隊の軍閥化
+		#Front-line units turning into warlords
 		SOV_warlord = {
 			allowed = {
 				always = no
@@ -32,7 +32,7 @@ ideas = {
 				planning_speed = -0.1
 			}
 		}
-		# ロシア人優遇
+		# Preferential treatment of Russians
 		SOV_russian = {
 			allowed = {
 				always = no
@@ -45,7 +45,7 @@ ideas = {
 				research_speed_factor = 0.05
 			}
 		}
-		#死守　最後の大地
+		#Hold to the last: the final land
 		SOV_defend_the_last = {
 			allowed = {
 				always = no

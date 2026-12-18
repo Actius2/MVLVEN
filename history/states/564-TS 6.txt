@@ -15,7 +15,7 @@ state={
 			owner = H18
 			remove_core_of = H18
 
-			#BETA本国陥落用
+			#For the fall of the BETA homeland
 			add_claim_by = BET
 		}
 		owner = SOV

@@ -1,4 +1,4 @@
-﻿#大東亜前線
+﻿#GEA front
 
 units = {
 	division = {
@@ -10,7 +10,7 @@ units = {
 			MVLV_TSF_chassis_2_light = { 
 				owner = "GEU" 
 				creator = GEU
-				version_name = "F-16（大東亜）"
+				version_name = "F-16 (GEA)"
 			} 
 		}
 	}
@@ -23,7 +23,7 @@ units = {
 			MVLV_TSF_chassis_2_light = { 
 				owner = "GEU" 
 				creator = GEU
-				version_name = "F-16（大東亜）"
+				version_name = "F-16 (GEA)"
 			} 
 		}
 	}
@@ -36,7 +36,7 @@ units = {
 			MVLV_TSF_chassis_2_light = { 
 				owner = "GEU" 
 				creator = GEU
-				version_name = "F-16（大東亜）"
+				version_name = "F-16 (GEA)"
 			} 
 		}
 	}
@@ -49,7 +49,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "GEU" 
 				creator = GEU
-				version_name = "F-18EF（大東亜）"
+				version_name = "F-18EF (GEA)"
 			} 
 		}
 	}
@@ -62,7 +62,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "GEU" 
 				creator = GEU
-				version_name = "F-18（大東亜）"
+				version_name = "F-18 (GEA)"
 			} 
 		}
 	}
@@ -105,7 +105,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 
-#スリランカ
+#Sri Lanka
 #10201
 #__________________________________________________
 	division = {
@@ -403,7 +403,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_heavy
 			creator = "GEU" 
-			version_name = "F-4E（大東亜）"
+			version_name = "F-4E (GEA)"
 		}
 		requested_factories = 5
 		progress = 0.1
@@ -413,7 +413,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_light
 			creator = "GEU" 
-			version_name = "F-16（大東亜）"
+			version_name = "F-16 (GEA)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -423,7 +423,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "GEU" 
-			version_name = "F-18（大東亜）"
+			version_name = "F-18 (GEA)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -433,7 +433,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "GEU" 
-			version_name = "F-18EF（大東亜）"
+			version_name = "F-18EF (GEA)"
 		}
 		requested_factories = 5
 		progress = 0.1

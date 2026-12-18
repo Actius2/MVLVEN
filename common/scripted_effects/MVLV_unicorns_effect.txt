@@ -1,6 +1,6 @@
 
 ########################
-#ユニコーン部隊用
+#For the Unicorn unit
 MVLV_unicorns_basic_point_script_effect = {
 	set_temp_variable = { sol_temp_val = num_equipment@beta_soldier }
 	set_temp_variable = { war_temp_val = num_equipment@beta_warrior }

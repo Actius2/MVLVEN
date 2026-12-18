@@ -1,4 +1,4 @@
-capital = 524 #首都
+capital = 524 #Capital
 
 if = {
 	limit = {
@@ -33,7 +33,7 @@ if = {
 	}
 	
 	create_equipment_variant = {
-		name = "J-8（中国）"
+		name = "J-8 (China)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -53,7 +53,7 @@ if = {
 	}
 	
 	create_equipment_variant = {
-		name = "F-CK-1（中国）"
+		name = "F-CK-1 (China)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -73,7 +73,7 @@ if = {
 	}
 	
 	create_equipment_variant = {
-		name = "J-10（中国）"
+		name = "J-10 (China)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -93,7 +93,7 @@ if = {
 	}
 	
 	create_equipment_variant = {
-		name = "J-11（中国）"
+		name = "J-11 (China)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -154,9 +154,9 @@ if = {
 		targeted_alliance = UNI
 		enemy = BET
 	}
-	#戦争状態を設定
+	#Set war status
 	set_technology = {
-		#初期研究を定義
+		#Define starting research
 		infantry_weapons = 1
 		infantry_weapons1 = 1
 		Mvlv_tech_support_pack = 1
@@ -202,23 +202,23 @@ if = {
 		rocket_engines = 1
 		tech_special_forces = 1
 		MVLV_shell_tech = 1
-		###陸军ドクトリン###
+		###Land doctrine###
 
 
 		improved_equipment_conversion = 1
 
-		###军需・民需建築許可###
+		###Military and civilian construction permits###
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 
 	}
 
 	add_ideas = {
-		#初期国家精神を定義
+		#Define starting national spirits
 		
 		CHI_overseas_chinese_network
 		CHI_one_country_two_systems
@@ -283,15 +283,15 @@ if = {
 			tank_landing_craft = 1
 		}
 	}
-	set_convoys = 1200	#初期輸送船数を定義
+	set_convoys = 1200	#Define starting convoys
 	starting_train_buffer = 100
 }
 
-set_stability = 0.25#初期安定度を定義
-set_war_support = 0.5#初期戦争協力度を定義
-set_research_slots = 3#初期研究枠を定義
-army_experience = 80#初期陸軍経験値を定義
-add_political_power = 0#初期政治力を定義
+set_stability = 0.25#Define starting stability
+set_war_support = 0.5#Define starting war support
+set_research_slots = 3#Define starting research slots
+army_experience = 80#Define starting army experience
+add_political_power = 0#Define starting political power
 
 add_offsite_building = { type = arms_factory level = 20 }
 add_offsite_building = { type = industrial_complex level = 20 }
@@ -299,7 +299,7 @@ add_offsite_building = { type = dockyard level = 5 }
 add_offsite_building = { type = ammunition_plant level = 3 }
 add_offsite_building = { type = ammunition_silo level = 2 }
 set_politics = {
-	#初期政体を定義
+	#Define starting government
 	ruling_party = neutrality
 	last_election = "1936.1.1"
 	election_frequency = 48
@@ -307,15 +307,15 @@ set_politics = {
 }
 
 set_popularities = {
-	#初期支持率を定義
+	#Define starting popularity
 	neutrality = 40
 	democratic = 30
 	communism = 30
 }
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
-	name = "統一政府"
+	name = "Unified Government"
 	desc = "POLITICS_CHIANG_KAI-SHEK_DESC"
 	picture = "CHL.dds"
 	expire = "2040.1.1"
@@ -326,7 +326,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "全国人民代表大会"
+	name = "National People's Congress"
 	desc = "POLITICS_ZHANG_GUOTAO_DESC"
 	picture = "PCR.dds"
 	expire = "2040.1.1"
@@ -337,7 +337,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "統一政府"
+	name = "Unified Government"
 	desc = "POLITICS_CHIANG_KAI-SHEK_DESC"
 	picture = "CHL.dds"
 	expire = "2040.1.1"
@@ -348,7 +348,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "統一政府"
+	name = "Unified Government"
 	desc = "POLITICS_CHIANG_KAI-SHEK_DESC"
 	picture = "CHL.dds"
 	expire = "2040.1.1"
@@ -358,18 +358,18 @@ create_country_leader = {
 	}
 }
 
-recruit_character = CHI_Cuiyifei		#ツィ・イーフェイ（緑ミク）
-recruit_character = CHI_Lilinmei		#リー・リンメイ
-recruit_character = CHI_Wangxiaofen		#ワン・シャオフェン
-recruit_character = CHI_Louyahua		#ルー・ヤフア
-recruit_character = CHI_Sun				#スン・リージェン
-recruit_character = CHI_Andersen		#アントン・アンネシェン
-recruit_character = CHI_Jo				#ジョ・ショウチク
+recruit_character = CHI_Cuiyifei		#Cui Yifei (green Miku)
+recruit_character = CHI_Lilinmei		#Li Linmei
+recruit_character = CHI_Wangxiaofen		#Wang Xiaofen
+recruit_character = CHI_Louyahua		#Lu Yahua
+recruit_character = CHI_Sun				#Sun Lijen
+recruit_character = CHI_Andersen		#Anton Annesen
+recruit_character = CHI_Jo				#Zhuo Shouzhu
 
-###初期将軍及び元帥を定義###
+###Define starting generals and field marshals###
 #create_field_marshal = {
-#	name = "崔亦菲"
-#	gfx = GFX_崔亦菲头像
+#	name = "Cui Yifei"
+#	gfx = GFX_Cui_Yifei_portrait
 #	traits = {
 #		brilliant_strategist
 #		trickster
@@ -387,8 +387,8 @@ recruit_character = CHI_Jo				#ジョ・ショウチク
 #	logistics_skill = 4
 #}
 #create_corps_commander = {
-#	name = "李琳美"
-#	gfx = GFX_李琳美头像
+#	name = "Li Linmei"
+#	gfx = GFX_Li_Linmei_portrait
 #	traits = {
 #		trait_reckless
 #		brilliant_strategist
@@ -403,8 +403,8 @@ recruit_character = CHI_Jo				#ジョ・ショウチク
 #}
 #
 #create_corps_commander = {
-#	name = "王晓芬"
-#	gfx = GFX_王晓芬头像
+#	name = "Wang Xiaofen"
+#	gfx = GFX_Wang_Xiaofen_portrait
 #	traits = {
 #		trait_reckless
 #		career_officer
@@ -419,8 +419,8 @@ recruit_character = CHI_Jo				#ジョ・ショウチク
 #}
 #
 #create_corps_commander = {
-#	name = "楼雅华"
-#	gfx = GFX_楼雅华头像
+#	name = "Lou Yahua"
+#	gfx = GFX_Lou_Yahua_portrait
 #	traits = {
 #		trait_cautious
 #		tsf_officer
@@ -433,8 +433,8 @@ recruit_character = CHI_Jo				#ジョ・ショウチク
 #	logistics_skill = 2
 #}
 #create_corps_commander = {
-#	name = "孙立军"
-#	gfx = GFX_孙立军头像
+#	name = "Sun Lijun"
+#	gfx = GFX_Sun_Lijun_portrait
 #	traits = {
 #		brilliant_strategist
 #		tsf_officer
@@ -446,4 +446,4 @@ recruit_character = CHI_Jo				#ジョ・ショウチク
 #	planning_skill = 2
 #	logistics_skill = 2
 #}
-###初期提督を定義###
+###Define starting admirals###

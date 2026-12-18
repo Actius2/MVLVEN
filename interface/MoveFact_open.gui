@@ -1,7 +1,7 @@
 guiTypes = {
-#启动按钮
+#Start button
 
-	#转移工业
+	#Transfer industry
 	containerWindowType = {
 		name = "contMoveFactOpen"
 		position = { x = 101 y = 139 }
@@ -17,7 +17,7 @@ guiTypes = {
 
 		}
 	}
-	#选择目的地区
+	#Choose destination region
 	containerWindowType = {
 		name = "contTargetStates"
 		position = { x = 460 y = 4}	
@@ -57,7 +57,7 @@ guiTypes = {
 
 			fixedsize = yes
 		}	
-		#显示当前地区军工民工数量
+		#Show the number of military and civilian factories in the current region
 		instantTextboxType = {
 			name = "title2"
 			position = { x = 270 y = 14 }
@@ -94,7 +94,7 @@ guiTypes = {
 			}
 		}
 	}
-	#目的地区列表项
+	#Destination region list item
 	containerWindowType = {
 		name = "contTargetStateItem"
 		position = { x = 0 y = 0}
@@ -110,7 +110,7 @@ guiTypes = {
 			pdx_tooltip_delayed=showTargetStateDelayed
 		}
 	
-		#定位
+		#Locate
 		buttonType = {
 			name = "btnGoToViewState"
 			position = { x = 280 y = 10}
@@ -119,7 +119,7 @@ guiTypes = {
 			buttonFont = "hoi_18mbs"
 			scale=0.7
 		}
-		#目标地区剩余槽位
+		#Remaining slots in the target region
 		iconType = {
 			name = "leader_stat_defense_bg1"
 			spriteType = "GFX_no_building"
@@ -152,7 +152,7 @@ guiTypes = {
 		
 
 		
-		#民工
+		#Civilian
 		buttonType = {
 			name = "btnMoveInduFact"
 			quadTextureSprite = "GFX_conversion_mapicon_industry"
@@ -170,7 +170,7 @@ guiTypes = {
 			text = "[?THIS.comeInduFactCount]"
 			alwaystransparent=yes
 		}
-		#一共
+		#Total
 		instantTextboxType = {
 			name = "leader_stat_attack2"
 			position = { x = 130 y = 14 }
@@ -182,7 +182,7 @@ guiTypes = {
 			alwaystransparent=yes
 		}
 		
-		#军工
+		#Military
 		buttonType = {
 			name = "btnMoveMiliFact"
 			quadTextureSprite = "GFX_conversion_mapicon_arms"
@@ -216,7 +216,7 @@ guiTypes = {
 
 
 
-	#数量异常
+	#Invalid number
 	containerWindowType = {
 		name = "contMoveFactException"
 		size = { width = 480 height=322 }

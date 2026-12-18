@@ -1,7 +1,7 @@
 ###############################
-###########武器及附件###########
+###########Weapons and attachments###########
 ###############################
-#######F4挂架#######
+#######F-4 hardpoints#######
 entity = {
 	name = "MountRack_UNI_entity"
 	pdxmesh = "MountRack_UNI"
@@ -30,7 +30,7 @@ entity = {
 	pdxmesh = "MountRack_EUR"
 }
 
-#######MiG21挂架#######
+#######MiG-21 hardpoints#######
 entity = {
 	name = "MountRack_SOV_entity"
 	pdxmesh = "MountRack_SOV"
@@ -46,7 +46,7 @@ entity = {
 	pdxmesh = "MountRack_EEA"
 }
 
-#######武器#######
+#######Weapons#######
 entity = {
 	name = "GunType82_MR_entity"
 	pdxmesh = "GunType82_MR"
@@ -83,7 +83,7 @@ entity = {
 	pdxmesh = "BladeType77_Hand"
 }
 
-#######盾牌#######
+#######Shields#######
 entity = {
 	name = "Shield_AFR_entity"
 	pdxmesh = "Shield_AFR"

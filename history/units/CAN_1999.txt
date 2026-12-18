@@ -25,7 +25,7 @@
 }
 
 units = {
-	#戦術機
+	#TSF
 	division = {
 		location = 3778
 		division_template = "TSF Division"
@@ -34,7 +34,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "CAN"
 				creator = CAN
-				version_name = "F-4E（カナダ）"
+				version_name = "F-4E (Canada)"
 			}
 		}
 	}
@@ -46,7 +46,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "CAN"
 				creator = CAN
-				version_name = "F-18（カナダ）"
+				version_name = "F-18 (Canada)"
 			}
 			MVLV_TSF_specialForces_chassis_2_heavy = {
 				owner = "CAN"
@@ -63,7 +63,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "CAN"
 				creator = CAN
-				version_name = "F-18（カナダ）"
+				version_name = "F-18 (Canada)"
 			}
 			MVLV_TSF_specialForces_chassis_2_heavy = {
 				owner = "CAN"
@@ -80,7 +80,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "CAN"
 				creator = CAN
-				version_name = "F-18（カナダ）"
+				version_name = "F-18 (Canada)"
 			}
 			MVLV_TSF_specialForces_chassis_2_heavy = {
 				owner = "CAN"
@@ -90,7 +90,7 @@ units = {
 		}
 	}
 
-	#歩兵
+	#Infantry
 	division = {
 		location = 3778
 		division_template = "Infantry Division"
@@ -107,7 +107,7 @@ units = {
 		start_experience_factor = 0.1
 	}
 
-	#戦車
+	#Tank
 	division = {
 		location = 3778
 		division_template = "Tank Division"
@@ -199,7 +199,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_heavy
 			creator = "CAN" 
-			version_name = "F-4E（カナダ）"
+			version_name = "F-4E (Canada)"
 		}
 		requested_factories = 2
 		progress = 0.1
@@ -210,7 +210,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "CAN" 
-			version_name = "F-18（カナダ）"
+			version_name = "F-18 (Canada)"
 		}
 		requested_factories = 5
 		progress = 0.1

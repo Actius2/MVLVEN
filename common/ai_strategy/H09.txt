@@ -9,7 +9,7 @@
 @d9 = 0.35
 @d10 = 0.3
 
-#アンバール
+#Anbar
 H09_offense_doctrine = {
 	enable = {
 		original_tag = H09

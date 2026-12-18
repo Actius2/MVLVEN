@@ -1,6 +1,6 @@
 ﻿##### OOB #####
 units = {
-	# 第一線兵団
+	# Front-line corps
 	division = {
 		location = 4153
 		division_template = "Tank Division"
@@ -70,7 +70,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-16（国連）"
+				version_name = "F-16 (UN)"
 			}
 		}
 	}
@@ -83,7 +83,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-16（国連）"
+				version_name = "F-16 (UN)"
 			}
 		}
 	}
@@ -96,7 +96,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-16（国連）"
+				version_name = "F-16 (UN)"
 			}
 		}
 	}
@@ -109,7 +109,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -122,7 +122,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -135,7 +135,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -148,7 +148,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -161,7 +161,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -174,7 +174,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -187,7 +187,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -201,7 +201,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-16（国連）"
+				version_name = "F-16 (UN)"
 			}
 		}
 	}
@@ -214,7 +214,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -232,7 +232,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -245,7 +245,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-16（国連）"
+				version_name = "F-16 (UN)"
 			}
 		}
 	}
@@ -263,7 +263,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -276,7 +276,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -299,7 +299,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -312,7 +312,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -330,7 +330,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -343,7 +343,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -356,7 +356,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-16（国連）"
+				version_name = "F-16 (UN)"
 			}
 		}
 	}
@@ -374,7 +374,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -387,7 +387,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -400,7 +400,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -413,7 +413,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -426,7 +426,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -439,7 +439,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-16（国連）"
+				version_name = "F-16 (UN)"
 			}
 		}
 	}
@@ -452,7 +452,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -465,7 +465,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -478,7 +478,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -491,7 +491,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -504,7 +504,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -517,7 +517,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -530,7 +530,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -543,7 +543,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -561,7 +561,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -574,7 +574,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -592,7 +592,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -605,7 +605,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -623,7 +623,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -636,7 +636,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -654,7 +654,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -667,7 +667,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -685,7 +685,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -698,12 +698,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
 	division = {
-		name = "A-01連隊"
+		name = "A-01 Regiment"
 		location = 1182
 		division_template = "TSF Division"
 		start_experience_factor = 1
@@ -712,7 +712,7 @@ units = {
 			MVLV_TSF_chassis_2_maneuver = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "T-94（国連）"
+				version_name = "T-94 (UN)"
 			}
 		}
 	}
@@ -735,7 +735,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4J（国連）"
+				version_name = "F-4J (UN)"
 			}
 		}
 	}
@@ -748,7 +748,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4J（国連）"
+				version_name = "F-4J (UN)"
 			}
 		}
 	}
@@ -781,7 +781,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -794,7 +794,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -807,7 +807,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -820,11 +820,11 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
-	#スリランカ
+	#Sri Lanka
 	#____________________________________________________________
 	division = {
 		location = 10201
@@ -835,7 +835,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -848,7 +848,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			}
 		}
 	}
@@ -857,7 +857,7 @@ units = {
 		division_template = "Tank Division"
 		start_experience_factor = 0.4
 	}
-	#北極海
+	#Arctic Ocean
 	#____________________________________________________________
 	division = {
 		location = 11047
@@ -868,7 +868,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy  = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -881,7 +881,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy  = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -899,7 +899,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy  = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -912,7 +912,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy  = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -925,7 +925,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -938,7 +938,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -947,7 +947,7 @@ units = {
 		division_template = "Tank Division"
 		start_experience_factor = 0.4
 	}
-	#樺太
+	#Sakhalin
 	#____________________________________________________________
 	division = {
 		location = 1742
@@ -958,7 +958,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy  = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -971,7 +971,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy  = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "Mig-23（国連）"
+				version_name = "Mig-23 (UN)"
 			}
 		}
 	}
@@ -982,7 +982,7 @@ units = {
 	}
 	#____________________________________________________________
 	division = {
-		name = "第1Diver Division"
+		name = "1st Diver Division"
 		location = 4287
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -991,12 +991,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15E（国連）"
+				version_name = "F-15E (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第2Diver Division"
+		name = "2nd Diver Division"
 		location = 4287
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1005,12 +1005,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15E（国連）"
+				version_name = "F-15E (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第3Diver Division"
+		name = "3rd Diver Division"
 		location = 4287
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1019,12 +1019,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15E（国連）"
+				version_name = "F-15E (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第4Diver Division"
+		name = "4th Diver Division"
 		location = 12689
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1033,12 +1033,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第5Diver Division"
+		name = "5th Diver Division"
 		location = 12689
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1047,12 +1047,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第6Diver Division"
+		name = "6th Diver Division"
 		location = 12689
 		division_template = "Diver Division"
 		start_experience_factor = 1
@@ -1061,12 +1061,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第7Diver Division"
+		name = "7th Diver Division"
 		location = 5222
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1075,12 +1075,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第8Diver Division"
+		name = "8th Diver Division"
 		location = 5222
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1089,12 +1089,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第9Diver Division"
+		name = "9th Diver Division"
 		location = 5222
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1103,12 +1103,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第10Diver Division"
+		name = "10th Diver Division"
 		location = 7112
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1117,12 +1117,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第11Diver Division"
+		name = "11th Diver Division"
 		location = 7112
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1131,12 +1131,12 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
 	division = {
-		name = "第12Diver Division"
+		name = "12th Diver Division"
 		location = 7112
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -1145,7 +1145,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "UNI"
 				creator = UNI
-				version_name = "F-15（国連）"
+				version_name = "F-15 (UN)"
 			}
 		}
 	}
@@ -1158,68 +1158,68 @@ air_wings = {
 		# 	owner = "UNI"
 		# 	amount = 1920
 		# }
-		# name = "砲撃部隊"
+		# name = "Bombardment Unit"
 		transport_plane_equipment_1 = {
 			owner = "UNI"
 			amount = 3
 		}
-		name = "国連宇宙艦隊第一艦隊"
+		name = "UN Space Fleet 1st Fleet"
 		# CAS_equipment_2 = {
 		# 	owner = "UNI"
 		# 	amount = 1980
 		# }
-		# name = "砲撃部隊"
+		# name = "Bombardment Unit"
 	}
 	100 = {
 		# fighter_equipment_1 = {
 		# 	owner = "UNI"
 		# 	amount = 320
 		# }
-		# name = "砲撃部隊"
+		# name = "Bombardment Unit"
 		transport_plane_equipment_1 = {
 			owner = "UNI"
 			amount = 3
 		}
-		name = "国連宇宙艦隊第二艦隊"
+		name = "UN Space Fleet 2nd Fleet"
 		# CAS_equipment_2 = {
 		# 	owner = "UNI"
 		# 	amount = 380
 		# }
-		# name = "砲撃部隊"
+		# name = "Bombardment Unit"
 	}
 	629 = {
 		# fighter_equipment_1 = {
 		# 	owner = "UNI"
 		# 	amount = 320
 		# }
-		# name = "砲撃部隊"
+		# name = "Bombardment Unit"
 		transport_plane_equipment_1 = {
 			owner = "UNI"
 			amount = 3
 		}
-		name = "国連宇宙艦隊第三艦隊"
+		name = "UN Space Fleet 3rd Fleet"
 		# CAS_equipment_2 = {
 		# 	owner = "UNI"
 		# 	amount = 380
 		# }
-		# name = "砲撃部隊"
+		# name = "Bombardment Unit"
 	}
 	543 = {
 	# 	fighter_equipment_1 = {
 	# 		owner = "UNI"
 	# 		amount = 320
 	# 	}
-	# 	name = "砲撃部隊"
+	# 	name = "Bombardment Unit"
 		transport_plane_equipment_1 = {
 			owner = "UNI"
 			amount = 3
 		}
-		name = "国連宇宙艦隊第四艦隊"
+		name = "UN Space Fleet 4th Fleet"
 	# 	CAS_equipment_2 = {
 	# 		owner = "UNI"
 	# 		amount = 380
 	# 	}
-	# 	name = "砲撃部隊"
+	# 	name = "Bombardment Unit"
 	}
 }
 
@@ -1295,7 +1295,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_heavy
 			creator = "UNI" 
-			version_name = "F-4E（国連）"
+			version_name = "F-4E (UN)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -1305,7 +1305,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "UNI" 
-			version_name = "F-15E（国連）"
+			version_name = "F-15E (UN)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -1315,7 +1315,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "UNI" 
-			version_name = "F-18EF（国連）"
+			version_name = "F-18EF (UN)"
 		}
 		requested_factories = 5
 		progress = 0.1
@@ -1325,7 +1325,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_light
 			creator = "UNI" 
-			version_name = "F-16（国連）"
+			version_name = "F-16 (UN)"
 		}
 		requested_factories = 20
 		progress = 0.1
@@ -1335,7 +1335,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_maneuver
 			creator = "UNI" 
-			version_name = "T-94（国連）"
+			version_name = "T-94 (UN)"
 		}
 		requested_factories = 10
 		progress = 0.1

@@ -1,6 +1,6 @@
 spriteTypes = {
 
-#モブ衛士１
+#Generic Eishi 1
 	spriteType = {
 		name = "GFX_MOB_1_pic"
 		textureFile = "gfx/leaders/MOB/MOB_1_pic.dds"
@@ -10,7 +10,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/MOB/MOB_1_pic_small.dds"
 	}
 
-#モブ衛士２
+#Generic Eishi 2
 	spriteType = {
 		name = "GFX_MOB_2_pic"
 		textureFile = "gfx/leaders/MOB/MOB_2_pic.dds"
@@ -21,9 +21,9 @@ spriteTypes = {
 	}
 	
 
-#日本帝国（国家元首）
+#Empire of Japan (head of state)
 
-	#煌武院・悠陽
+	#Koubuin Yuuhi
 	spriteType = {
 		name = "GFX_JAP_Portrait_denka"
 		textureFile = "gfx/leaders/JAP/JAP_Portrait_denka.dds"
@@ -32,9 +32,9 @@ spriteTypes = {
 	
 
 	
-#日本帝国
+#Empire of Japan
 
-	#煌武院・悠陽
+	#Koubuin Yuuhi
 	spriteType = {
 		name = "GFX_JAP_denka_pic"
 		textureFile = "gfx/leaders/JAP/JAP_denka_pic.dds"
@@ -44,7 +44,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_denka_pic_small.dds"
 	}
 	
-	#斑鳩・崇継
+	#Ikaruga Takatsugu
 	spriteType = {
 		name = "GFX_JAP_Kakka_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Kakka_pic.dds"
@@ -54,7 +54,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Kakka_pic_small.dds"
 	}
 	
-	#篁・唯依
+	#Takamura Yui
 	spriteType = {
 		name = "GFX_JAP_Yuihime_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Yuihime_pic.dds"
@@ -64,7 +64,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Yuihime_pic_small.dds"
 	}
 	
-	#篁・唯依（イベント）
+	#Takamura Yui (event)
 	spriteType = {
 		name = "GFX_JAP_Yuihime_XFJ_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Yuihime_XFJ_pic.dds"
@@ -74,7 +74,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Yuihime_XFJ_pic_small.dds"
 	}
 	
-	#沙霧・尚哉
+	#Sagiri Naoya
 	spriteType = {
 		name = "GFX_JAP_Sagiri_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Sagiri_pic.dds"
@@ -84,7 +84,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Sagiri_pic_small.dds"
 	}
 	
-	#月詠・真那
+	#Tsukuyomi Mana
 	spriteType = {
 		name = "GFX_JAP_Mana_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Mana_pic.dds"
@@ -94,7 +94,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Mana_pic_small.dds"
 	}
 	
-	#神代・巽
+	#Kamiyo Tatsumi
 	spriteType = {
 		name = "GFX_JAP_Kamiyo_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Kamiyo_pic.dds"
@@ -104,7 +104,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Kamiyo_pic_small.dds"
 	}
 	
-	#巴・雪乃
+	#Tomoe Yukino
 	spriteType = {
 		name = "GFX_JAP_Tomoe_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Tomoe_pic.dds"
@@ -114,7 +114,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Tomoe_pic_small.dds"
 	}
 	
-	#戎・美凪
+	#Ebisu Minagi
 	spriteType = {
 		name = "GFX_JAP_Minagi_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Minagi_pic.dds"
@@ -124,7 +124,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Minagi_pic_small.dds"
 	}
 	
-	#真壁・清十郎
+	#Makabe Seijuurou
 	spriteType = {
 		name = "GFX_JAP_Toshizo_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Toshizo_pic.dds"
@@ -134,7 +134,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Toshizo_pic_small.dds"
 	}
 	
-	#駒木・咲代子
+	#Komaki Sayoko
 	spriteType = {
 		name = "GFX_JAP_Komaki_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Komaki_pic.dds"
@@ -144,7 +144,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Komaki_pic_small.dds"
 	}
 	
-	#龍浪・響
+	#Tatsunami Hibiki
 	spriteType = {
 		name = "GFX_JAP_Tatunami_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Tatunami_pic.dds"
@@ -154,7 +154,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Tatunami_pic_small.dds"
 	}
 	
-	#千堂・柚香
+	#Sendou Yuzuka
 	spriteType = {
 		name = "GFX_JAP_Yuzuka_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Yuzuka_pic.dds"
@@ -164,7 +164,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Yuzuka_pic_small.dds"
 	}
 	
-	#伊隅・まりか
+	#Isumi Marika
 	spriteType = {
 		name = "GFX_JAP_Marika_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Marika_pic.dds"
@@ -174,7 +174,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Marika_pic_small.dds"
 	}
 	
-	#伊隅・あきら
+	#Isumi Akira
 	spriteType = {
 		name = "GFX_JAP_Akira_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Akira_pic.dds"
@@ -184,7 +184,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Akira_pic_small.dds"
 	}
 	
-	#雨宮・まりこ
+	#Amamiya Mariko
 	spriteType = {
 		name = "GFX_JAP_Amamiya_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Amamiya_pic.dds"
@@ -194,7 +194,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Amamiya_pic_small.dds"
 	}
 	
-	#崇宰・恭子
+	#Takatsukasa Kyouko
 	spriteType = {
 		name = "GFX_JAP_Takatukasa_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Takatukasa_pic.dds"
@@ -204,7 +204,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Takatukasa_pic_small.dds"
 	}
 	
-	#浅葱・みのり
+	#Asagi Minori
 	spriteType = {
 		name = "GFX_JAP_Asagi_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Asagi_pic.dds"
@@ -214,7 +214,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Asagi_pic_small.dds"
 	}
 	
-	#巌谷・榮二
+	#Iwaya Eiji
 	spriteType = {
 		name = "GFX_JAP_Iwaya_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Iwaya_pic.dds"
@@ -224,7 +224,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Iwaya_pic_small.dds"
 	}
 	
-	#月詠・真耶
+	#Tsukuyomi Maya
 	spriteType = {
 		name = "GFX_JAP_Maya_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Maya_pic.dds"
@@ -234,7 +234,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Maya_pic_small.dds"
 	}
 	
-	#大上・律子
+	#Oogami Ritsuko
 	spriteType = {
 		name = "GFX_JAP_Oogami_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Oogami_pic.dds"
@@ -244,7 +244,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Oogami_pic_small.dds"
 	}
 	
-	#美桜乃・雫
+	#Mioono Shizuku
 	spriteType = {
 		name = "GFX_JAP_Sizuku_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Sizuku_pic.dds"
@@ -254,7 +254,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Sizuku_pic_small.dds"
 	}
 	
-	#楠本・さやか
+	#Kusumoto Sayaka
 	spriteType = {
 		name = "GFX_JAP_Kusumoto_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Kusumoto_pic.dds"
@@ -264,7 +264,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Kusumoto_pic_small.dds"
 	}
 	
-	#松風・諒一
+	#Matsukaze Ryouichi
 	spriteType = {
 		name = "GFX_JAP_Matukaze_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Matukaze_pic.dds"
@@ -274,7 +274,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Matukaze_pic_small.dds"
 	}
 	
-	#神谷
+	#Kamiya
 	spriteType = {
 		name = "GFX_JAP_Kamiya_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Kamiya_pic.dds"
@@ -284,7 +284,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Kamiya_pic_small.dds"
 	}
 	
-	#七瀬 大尉
+	#Captain Nanase
 	spriteType = {
 		name = "GFX_JAP_NanaseAni_pic"
 		textureFile = "gfx/leaders/JAP/JAP_NanaseAni_pic.dds"
@@ -294,7 +294,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_NanaseAni_pic_small.dds"
 	}
 	
-	#七瀬・凛
+	#Nanase Rin
 	spriteType = {
 		name = "GFX_JAP_NanaseImouto_pic"
 		textureFile = "gfx/leaders/JAP/JAP_NanaseImouto_pic.dds"
@@ -304,7 +304,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_NanaseImouto_pic_small.dds"
 	}
 	
-	#鳳 中佐
+	#Lt. Colonel Ootori
 	spriteType = {
 		name = "GFX_JAP_Ootori_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Ootori_pic.dds"
@@ -314,7 +314,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Ootori_pic_small.dds"
 	}
 	
-	#和泉 中尉
+	#Lieutenant Izumi
 	spriteType = {
 		name = "GFX_JAP_Izumi_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Izumi_pic.dds"
@@ -324,7 +324,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Izumi_pic_small.dds"
 	}
 	
-	#高須賀 訓練兵
+	#Cadet Takasuka
 	spriteType = {
 		name = "GFX_JAP_Takasuka_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Takasuka_pic.dds"
@@ -334,7 +334,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Takasuka_pic_small.dds"
 	}
 	
-	#御手洗 中尉
+	#Lieutenant Mitarai
 	spriteType = {
 		name = "GFX_JAP_Mitarai_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Mitarai_pic.dds"
@@ -344,7 +344,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Mitarai_pic_small.dds"
 	}
 	
-	#豊川訓練兵
+	#Cadet Toyokawa
 	spriteType = {
 		name = "GFX_JAP_Toyokawa_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Toyokawa_pic.dds"
@@ -354,7 +354,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Toyokawa_pic_small.dds"
 	}
 	
-	#塩谷訓練兵
+	#Cadet Shioya
 	spriteType = {
 		name = "GFX_JAP_Siotani_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Siotani_pic.dds"
@@ -364,7 +364,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Siotani_pic_small.dds"
 	}
 	
-	#羽沢訓練兵
+	#Cadet Hanezawa
 	spriteType = {
 		name = "GFX_JAP_Hanezawa_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Hanezawa_pic.dds"
@@ -374,7 +374,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Hanezawa_pic_small.dds"
 	}
 	
-	#新田少佐
+	#Major Nitta
 	spriteType = {
 		name = "GFX_JAP_Nitta_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Nitta_pic.dds"
@@ -384,7 +384,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Nitta_pic_small.dds"
 	}
 	
-	#清水大尉
+	#Captain Shimizu
 	spriteType = {
 		name = "GFX_JAP_Simizu_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Simizu_pic.dds"
@@ -394,7 +394,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/JAP/JAP_Simizu_pic_small.dds"
 	}
 	
-	#川瀬大尉
+	#Captain Kawase
 	spriteType = {
 		name = "GFX_JAP_Kawase_pic"
 		textureFile = "gfx/leaders/JAP/JAP_Kawase_pic.dds"
@@ -405,15 +405,15 @@ spriteTypes = {
 	}
 	
 	
-#アフリカ連合
+#African Union
 
-	#アフリカ連合理事会
+	#African Union Council
 	spriteType = {
 		name = "GFX_AFL_Riji_pic"
 		textureFile = "gfx/leaders/AFR/AFL_Riji_pic.dds"
 	}
 	
-	#イブラヒム ドーゥル
+	#Ibrahim Dogulu
 	spriteType = {
 		name = "GFX_AFR_Ibrahim_pic"
 		textureFile = "gfx/leaders/AFR/AFR_Ibrahim_pic.dds"
@@ -423,7 +423,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/AFR/AFR_Ibrahim_pic_small.dds"
 	}
 	
-	#リタ カナレス
+	#Rita Canales
 	spriteType = {
 		name = "GFX_AFR_Rita_pic"
 		textureFile = "gfx/leaders/AFR/AFR_Rita_pic.dds"
@@ -433,7 +433,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/AFR/AFR_Rita_pic_small.dds"
 	}
 	
-	#アラブの戦姫
+	#The Arabian War Princess
 	spriteType = {
 		name = "GFX_AFR_ArabQe_pic"
 		textureFile = "gfx/leaders/AFR/AFR_ArabQe_pic.dds"
@@ -443,7 +443,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/AFR/AFR_ArabQe_pic_small.dds"
 	}
 	
-	#サアド・アラーヴィ
+	#Saad Alawi
 	spriteType = {
 		name = "GFX_AFR_Aravi_pic"
 		textureFile = "gfx/leaders/AFR/AFR_Aravi_pic.dds"
@@ -453,7 +453,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/AFR/AFR_Aravi_pic_small.dds"
 	}
 	
-	#ホルシス
+	#Horsis
 	spriteType = {
 		name = "GFX_AFR_Horisis_pic"
 		textureFile = "gfx/leaders/AFR/AFR_Horisis_pic.dds"
@@ -463,7 +463,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/AFR/AFR_Horisis_pic_small.dds"
 	}
 	
-	#ヴァレリオ・ジアコーザ	
+	#Valerio Giacosa
 	spriteType = {
 		name = "GFX_AFR_Varelio_pic"
 		textureFile = "gfx/leaders/AFR/AFR_Varelio_pic.dds"
@@ -473,7 +473,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/AFR/AFR_Varelio_pic_small.dds"
 	}
 	
-	#モニカ・ジアコーザ	
+	#Monica Giacosa
 	spriteType = {
 		name = "GFX_AFR_Monika_pic"
 		textureFile = "gfx/leaders/AFR/AFR_Monika_pic.dds"
@@ -483,7 +483,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/AFR/AFR_Monika_pic_small.dds"
 	}
 	
-	#レヴィ・ペレス
+	#Levi Peres
 	spriteType = {
 		name = "GFX_AFR_Peres_pic"
 		textureFile = "gfx/leaders/AFR/AFR_Peres_pic.dds"
@@ -496,15 +496,15 @@ spriteTypes = {
 
 	
 	
-#オセアニア
+#Oceania
 
-	#ジェーン・ハワード（国家元首）
+	#Jane Howard (head of state)
 	spriteType = {
 		name = "GFX_OSE_JohnHoward_pic"
 		textureFile = "gfx/leaders/OSE/OSE_JohnHoward_pic.dds"
 	}
 	
-	#デイヴィッド・ハーレイ（ディアナ・ハーレイ）
+	#David Harley (Diana Harley)
 	spriteType = {
 		name = "GFX_OSE_Hawrei_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Hawrei_pic.dds"
@@ -514,7 +514,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Hawrei_pic_small.dds"
 	}
 	
-	#メルヴィナ アードバニー
+	#Melvina Ardbunny
 	spriteType = {
 		name = "GFX_OSE_Mervina_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Mervina_pic.dds"
@@ -524,7 +524,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Mervina_pic_small.dds"
 	}
 	
-	#マット・ホール（マリィ・ホール）
+	#Matt Hall (Marie Hall)
 	spriteType = {
 		name = "GFX_OSE_Matty_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Matty_pic.dds"
@@ -534,7 +534,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Matty_pic_small.dds"
 	}
 	
-	#ジェリー・マテパラエ	
+	#Jerry Mateparae
 	spriteType = {
 		name = "GFX_OSE_Mateparae_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Mateparae_pic.dds"
@@ -544,7 +544,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Mateparae_pic_small.dds"
 	}
 	
-	#オフィーリア・オディレット
+	#Ophelia Odilette
 	spriteType = {
 		name = "GFX_OSE_Odilette_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Odilette_pic.dds"
@@ -554,7 +554,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Odilette_pic_small.dds"
 	}
 	
-	#イザベラ・グリーン
+	#Isabella Green
 	spriteType = {
 		name = "GFX_OSE_Isabella_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Isabella_pic.dds"
@@ -564,7 +564,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Isabella_pic_small.dds"
 	}
 	
-	#白川・美乃莉
+	#Shirakawa Minori
 	spriteType = {
 		name = "GFX_OSE_sirakawa_pic"
 		textureFile = "gfx/leaders/OSE/OSE_sirakawa_pic.dds"
@@ -574,7 +574,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_sirakawa_pic_small.dds"
 	}
 	
-	#ミーガン・ノースコット
+	#Megan Northcott
 	spriteType = {
 		name = "GFX_OSE_Megan_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Megan_pic.dds"
@@ -584,7 +584,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Megan_pic_small.dds"
 	}
 	
-	#ヴァレンタイン
+	#Valentine
 	spriteType = {
 		name = "GFX_OSE_Valentine_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Valentine_pic.dds"
@@ -594,7 +594,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Valentine_pic_small.dds"
 	}
 	
-	#ジゼル・アジャーニ
+	#Giselle Adjani
 	spriteType = {
 		name = "GFX_OSE_Giselle_pic"
 		textureFile = "gfx/leaders/OSE/OSE_Giselle_pic.dds"
@@ -604,7 +604,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_Giselle_pic_small.dds"
 	}
 	
-	#ナタリー
+	#Natalie
 	spriteType = {
 		name = "GFX_OSE_natary_pic"
 		textureFile = "gfx/leaders/OSE/OSE_natary_pic.dds"
@@ -614,9 +614,9 @@ spriteTypes = {
 		textureFile = "gfx/leaders/OSE/OSE_natary_pic_small.dds"
 	}
 	
-#中国
+#China
 	
-	#スン・リージェン
+	#Sun Lijen
 	spriteType = {
 		name = "GFX_CHI_Sun_pic"
 		textureFile = "gfx/leaders/CHI/CHI_Sun_pic.dds"
@@ -626,7 +626,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CHI/CHI_Sun_pic_small.dds"
 	}
 	
-	#ツィ・イーフェイ（緑ミク）
+	#Cui Yifei (green Miku)
 	spriteType = {
 		name = "GFX_CHI_Cuiyifei_pic"
 		textureFile = "gfx/leaders/CHI/CHI_Cuiyifei_pic.dds"
@@ -636,7 +636,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CHI/CHI_Cuiyifei_pic_small.dds"
 	}
 	
-	#リー・リンメイ
+	#Li Linmei
 	spriteType = {
 		name = "GFX_CHI_Lilinmei_pic"
 		textureFile = "gfx/leaders/CHI/CHI_Lilinmei_pic.dds"
@@ -646,7 +646,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CHI/CHI_Lilinmei_pic_small.dds"
 	}
 	
-	#ワン・シャオフェン
+	#Wang Xiaofen
 	spriteType = {
 		name = "GFX_CHI_Wangxiaofen_pic"
 		textureFile = "gfx/leaders/CHI/CHI_Wangxiaofen_pic.dds"
@@ -656,7 +656,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CHI/CHI_Wangxiaofen_pic_small.dds"
 	}
 	
-	#ルー・ヤフア
+	#Lu Yahua
 	spriteType = {
 		name = "GFX_CHI_Louyahua_pic"
 		textureFile = "gfx/leaders/CHI/CHI_Louyahua_pic.dds"
@@ -666,7 +666,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CHI/CHI_Louyahua_pic_small.dds"
 	}
 	
-	#アントン・アンネシェン（ノルウェー人なのに中国人になってた人）
+	#Anton Annesen (Norwegian, but ended up Chinese)
 	spriteType = {
 		name = "GFX_CHI_Andersen_pic"
 		textureFile = "gfx/leaders/CHI/CHI_Andersen_pic.dds"
@@ -676,7 +676,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CHI/CHI_Andersen_pic_small.dds"
 	}
 	
-	#ジョ・ショウチク
+	#Zhuo Shouzhu
 	spriteType = {
 		name = "GFX_CHI_Jo_pic"
 		textureFile = "gfx/leaders/CHI/CHI_Jo_pic.dds"
@@ -686,9 +686,9 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CHI/CHI_Jo_pic_small.dds"
 	}
 	
-#東欧
+#Eastern Europe
 	
-	#グレーテル・イェッケルン
+	#Gretel Jeckeln
 	spriteType = {
 		name = "GFX_EEA_Gretel_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Gretel_pic.dds"
@@ -698,7 +698,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Gretel_pic_small.dds"
 	}
 	
-	#アネット・ホーゼンフェルト
+	#Annette Hosenfeld
 	spriteType = {
 		name = "GFX_EEA_Annette_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Annette_pic.dds"
@@ -708,7 +708,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Annette_pic_small.dds"
 	}
 	
-	#ズーズィ・ツァプ
+	#Susi Zapp
 	spriteType = {
 		name = "GFX_EEA_Zuzi_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Zuzi_pic.dds"
@@ -718,7 +718,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Zuzi_pic_small.dds"
 	}
 	
-	#キルケ・シュタインホフ（イベント加入）
+	#Kirke Steinhoff (joins by event)
 	spriteType = {
 		name = "GFX_EEA_Circe_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Circe_pic.dds"
@@ -728,7 +728,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Circe_pic_small.dds"
 	}
 	
-	#ヨアヒム・バルク（イベント加入）
+	#Joachim Balk (joins by event)
 	spriteType = {
 		name = "GFX_EEA_Joachim_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Joachim_pic.dds"
@@ -738,7 +738,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Joachim_pic_small.dds"
 	}
 	
-	#アナマリア・アントネスク（衛士1）
+	#Anamaria Antonescu (Eishi 1)
 	spriteType = {
 		name = "GFX_EEA_Anamaria_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Anamaria_pic.dds"
@@ -748,7 +748,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Anamaria_pic_small.dds"
 	}
 	
-	#グレアム・オースティン（衛士2）
+	#Graham Austin (Eishi 2)
 	spriteType = {
 		name = "GFX_EEA_Graeme_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Graeme_pic.dds"
@@ -758,7 +758,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Graeme_pic_small.dds"
 	}
 	
-	#フランコ・ヴェルサーチ（衛士3）
+	#Franco Versace (Eishi 3)
 	spriteType = {
 		name = "GFX_EEA_Franko_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Franko_pic.dds"
@@ -768,7 +768,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Franko_pic_small.dds"
 	}
 	
-	#ローレライ・シュヴァルツ
+	#Lorelei Schwarz
 	spriteType = {
 		name = "GFX_EEA_Lorelei_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Lorelei_pic.dds"
@@ -778,7 +778,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EEA/EEA_Lorelei_pic_small.dds"
 	}
 	
-	#ドローテ・ザウアー・メルケル
+	#Dorothee Sauer Merkel
 	spriteType = {
 		name = "GFX_EEA_Merukeru_pic"
 		textureFile = "gfx/leaders/EEA/EEA_Merukeru_pic.dds"
@@ -789,9 +789,9 @@ spriteTypes = {
 	}
 	
 	
-	#南米連合
+	#South American Union
 
-	#アウグスト・ピノ・ウガルテ
+	#Augusto Pino Ugarte
 	spriteType = {
 		name = "GFX_SOA_Augustus_pic"
 		textureFile = "gfx/leaders/SOA/SOA_Augustus_pic.dds"
@@ -801,7 +801,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOA/SOA_Augustus_pic_small.dds"
 	}	
 	
-	#カルロス・イバニェス
+	#Carlos Ibáñez
 	spriteType = {
 		name = "GFX_SOA_Carlos_pic"
 		textureFile = "gfx/leaders/SOA/SOA_Carlos_pic.dds"
@@ -811,7 +811,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOA/SOA_Carlos_pic_small.dds"
 	}	
 	
-	#エマニエル・コントレラス
+	#Emmanuel Contreras
 	spriteType = {
 		name = "GFX_SOA_Emmanuel_pic"
 		textureFile = "gfx/leaders/SOA/SOA_Emmanuel_pic.dds"
@@ -821,7 +821,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOA/SOA_Emmanuel_pic_small.dds"
 	}	
 	
-	#パブロ・エンシーナ
+	#Pablo Encina
 	spriteType = {
 		name = "GFX_SOA_Pablo_pic"
 		textureFile = "gfx/leaders/SOA/SOA_Pablo_pic.dds"
@@ -831,7 +831,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOA/SOA_Pablo_pic_small.dds"
 	}
 	
-	#ベル・オイギンス
+	#Bel O'Higgins
 	spriteType = {
 		name = "GFX_SOA_Bel_pic"
 		textureFile = "gfx/leaders/SOA/SOA_Bel_pic.dds"
@@ -842,9 +842,9 @@ spriteTypes = {
 	}
 
 
-	#中米連合
+	#Central American Union
 
-	#タチアナ・デ・ホルテル
+	#Tatiana de Holter
 	spriteType = {
 		name = "GFX_CEA_Gorter_pic"
 		textureFile = "gfx/leaders/CEA/CEA_Gorter_pic.dds"
@@ -853,13 +853,13 @@ spriteTypes = {
 		name = "GFX_CEA_Gorter_pic_small"
 		textureFile = "gfx/leaders/CEA/CEA_Gorter_pic_small.dds"
 	}	
-	#タチアナ・デ・ホルテル（政治首班）
+	#Tatiana de Holter (head of government)
 	spriteType = {
 		name = "GFX_CEA_Gorter_pic_pol"
 		textureFile = "gfx/leaders/CEA/CEA_Gorter_pic_pol.dds"
 	}
 	
-	#イオニアス・アテナ
+	#Ionias Athena
 	spriteType = {
 		name = "GFX_CEA_atena_pic"
 		textureFile = "gfx/leaders/CEA/CEA_atena_pic.dds"
@@ -869,7 +869,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CEA/CEA_atena_pic_small.dds"
 	}
 	
-	#ビクトリアーノ・ラクスライン
+	#Victoriano Laxline
 	spriteType = {
 		name = "GFX_CEA_Lux_pic"
 		textureFile = "gfx/leaders/CEA/CEA_Lux_pic.dds"
@@ -879,7 +879,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CEA/CEA_Lux_pic_small.dds"
 	}
 	
-	#エマヌエル・ガウマン
+	#Emanuel Gauman
 	spriteType = {
 		name = "GFX_CEA_Emmanuel_pic"
 		textureFile = "gfx/leaders/CEA/CEA_Emmanuel_pic.dds"
@@ -889,7 +889,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CEA/CEA_Emmanuel_pic_small.dds"
 	}
 	
-	#マリアノ・デ・アルミホ
+	#Mariano de Armijo
 	spriteType = {
 		name = "GFX_CEA_Mariano_pic"
 		textureFile = "gfx/leaders/CEA/CEA_Mariano_pic.dds"
@@ -903,9 +903,9 @@ spriteTypes = {
 	
 	
 	
-#欧州連合
+#European Union
 
-	#アーサー・ダウディング
+	#Arthur Dowding
 	spriteType = {
 		name = "GFX_EUR_Daw_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Daw_pic.dds"
@@ -915,7 +915,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Daw_pic_small.dds"
 	}
 	
-	#エリー・アレクサンダー
+	#Ellie Alexander
 	spriteType = {
 		name = "GFX_EUR_Alexander_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Alexander_pic.dds"
@@ -925,7 +925,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Alexander_pic_small.dds"
 	}
 	
-	#ヴィルフリート・アイヒベルガー
+	#Wilfried Eichberger
 	spriteType = {
 		name = "GFX_EUR_Villefried_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Villefried_pic.dds"
@@ -935,7 +935,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Villefried_pic_small.dds"
 	}
 	
-	#ジークリンデ・フォン・ファーレンホルスト
+	#Sieglinde von Fahrenholtz
 	spriteType = {
 		name = "GFX_EUR_Sieglinde_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Sieglinde_pic.dds"
@@ -945,7 +945,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Sieglinde_pic_small.dds"
 	}
 	
-	#ゲルハルト・ララーシュタイン
+	#Gerhard Lahrerstein
 	spriteType = {
 		name = "GFX_EUR_Gerhard_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Gerhard_pic.dds"
@@ -955,7 +955,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Gerhard_pic_small.dds"
 	}
 	
-	#ブリギッテ・ヴェスターナッハ
+	#Brigitte Westernach
 	spriteType = {
 		name = "GFX_EUR_Brigitte_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Brigitte_pic.dds"
@@ -965,7 +965,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Brigitte_pic_small.dds"
 	}
 	
-	#ベルナデット・リヴィエール
+	#Bernadette Rivière
 	spriteType = {
 		name = "GFX_EUR_Bernadette_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Bernadette_pic.dds"
@@ -975,7 +975,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Bernadette_pic_small.dds"
 	}
 	
-	#イルフリーデ・フォイルナー
+	#Irfried Eisner
 	spriteType = {
 		name = "GFX_EUR_Ilfriede_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Ilfriede_pic.dds"
@@ -985,7 +985,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Ilfriede_pic_small.dds"
 	}
 	
-	#ルナテレジア・ヴィッツレーベン
+	#Lunateresia Witzleben
 	spriteType = {
 		name = "GFX_EUR_Lunateresia_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Lunateresia_pic.dds"
@@ -995,7 +995,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Lunateresia_pic_small.dds"
 	}
 	
-	#ヘルガローゼ・フォン・ファルケンマイヤー
+	#Helgarose von Falkenmayer
 	spriteType = {
 		name = "GFX_EUR_Helgarose_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Helgarose_pic.dds"
@@ -1005,7 +1005,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Helgarose_pic_small.dds"
 	}
 	
-	#ステラ・ブレーメル
+	#Stella Bremer
 	spriteType = {
 		name = "GFX_EUR_Stella_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Stella_pic.dds"
@@ -1015,7 +1015,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Stella_pic_small.dds"
 	}
 
-	#ヴォルフガング・ブラウアー
+	#Wolfgang Brauer
 	spriteType = {
 		name = "GFX_EUR_Wolfgang_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Wolfgang_pic.dds"
@@ -1025,7 +1025,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Wolfgang_pic_small.dds"
 	}
 	
-	#ヒュー・ウィンストン
+	#Hugh Winston
 	spriteType = {
 		name = "GFX_EUR_Winston_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Winston_pic.dds"
@@ -1035,7 +1035,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Winston_pic_small.dds"
 	}
 	
-	#ヴィヴィアン・D・オービニュ
+	#Vivienne D'Aubigné
 	spriteType = {
 		name = "GFX_EUR_Auvergne_pic"
 		textureFile = "gfx/leaders/EUR/EUR_Auvergne_pic.dds"
@@ -1045,15 +1045,15 @@ spriteTypes = {
 		textureFile = "gfx/leaders/EUR/EUR_Auvergne_pic_small.dds"
 	}
 	
-#カナダ
+#Canada
 
-	#ジャンヌ・クレティエン（国家元首）
+	#Jeanne Chrétien (head of state)
 	spriteType = {
 		name = "GFX_CAN_JeanChretien_pic"
 		textureFile = "gfx/leaders/CAN/CAN_JeanChretien_pic.dds"
 	}
 
-	#レア・ゲグラン
+	#Léa Gegran
 	spriteType = {
 		name = "GFX_CAN_Gegran_pic"
 		textureFile = "gfx/leaders/CAN/CAN_Gegran_pic.dds"
@@ -1063,7 +1063,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_Gegran_pic_small.dds"
 	}
 	
-	#ロメオ・ダレール（ロメーヌ・ダレール）
+	#Roméo Dallaire (Romaine Dallaire)
 	spriteType = {
 		name = "GFX_CAN_Romeo_pic"
 		textureFile = "gfx/leaders/CAN/CAN_Romeo_pic.dds"
@@ -1073,7 +1073,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_Romeo_pic_small.dds"
 	}
 	
-	#ジョージ・バーリング（ジナ・バーリング）
+	#George Burling (Gina Burling)
 	spriteType = {
 		name = "GFX_CAN_Burring_pic"
 		textureFile = "gfx/leaders/CAN/CAN_Burring_pic.dds"
@@ -1083,7 +1083,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_Burring_pic_small.dds"
 	}
 	
-	#デリック・アイアンサイド
+	#Derrick Ironside
 	spriteType = {
 		name = "GFX_CAN_Derick_pic"
 		textureFile = "gfx/leaders/CAN/CAN_Derick_pic.dds"
@@ -1093,7 +1093,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_Derick_pic_small.dds"
 	}
 	
-	#エレン・エイス
+	#Ellen Eiss
 	spriteType = {
 		name = "GFX_CAN_Ellen_pic"
 		textureFile = "gfx/leaders/CAN/CAN_Ellen_pic.dds"
@@ -1103,7 +1103,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_Ellen_pic_small.dds"
 	}
 	
-	#ジョセット
+	#Josette
 	spriteType = {
 		name = "GFX_CAN_Josette_pic"
 		textureFile = "gfx/leaders/CAN/CAN_Josette_pic.dds"
@@ -1113,7 +1113,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_Josette_pic_small.dds"
 	}
 	
-	#小峰・楓（こみね・かえで）
+	#Komine Kaede
 	spriteType = {
 		name = "GFX_CAN_komine_pic"
 		textureFile = "gfx/leaders/CAN/CAN_komine_pic.dds"
@@ -1123,7 +1123,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_komine_pic_small.dds"
 	}
 	
-	#ペギー・シドニー・ウォルターズ
+	#Peggy Sydney Walters
 	spriteType = {
 		name = "GFX_CAN_Peggy_pic"
 		textureFile = "gfx/leaders/CAN/CAN_Peggy_pic.dds"
@@ -1133,9 +1133,9 @@ spriteTypes = {
 		textureFile = "gfx/leaders/CAN/CAN_Peggy_pic_small.dds"
 	}
 	
-#大東亜連合
+#Greater East Asian Alliance
 	
-	#倖田來未
+	#Koda Kumi
 	spriteType = {
 		name = "GFX_GEU_KumiKouda_pic"
 		textureFile = "gfx/leaders/GEU/GEU_KumiKouda_pic.dds"
@@ -1145,7 +1145,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_KumiKouda_pic_small.dds"
 	}
 	
-	#ニイラム・ラワムナンド
+	#Nirum Rawamunando
 	spriteType = {
 		name = "GFX_GEU_Neelam_pic"
 		textureFile = "gfx/leaders/GEU/GEU_Neelam_pic.dds"
@@ -1155,7 +1155,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_Neelam_pic_small.dds"
 	}
 	
-	#ジョナサン・ジョースティン
+	#Jonathan Joestin
 	spriteType = {
 		name = "GFX_GEU_Jonathan_pic"
 		textureFile = "gfx/leaders/GEU/GEU_Jonathan_pic.dds"
@@ -1165,7 +1165,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_Jonathan_pic_small.dds"
 	}
 	
-	#タリサ・マナンダル
+	#Talisa Manandal
 	spriteType = {
 		name = "GFX_GEU_Tarisa_pic"
 		textureFile = "gfx/leaders/GEU/GEU_Tarisa_pic.dds"
@@ -1175,7 +1175,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_Tarisa_pic_small.dds"
 	}
 	
-	#レイチェル・ナイトレイ
+	#Rachel Knightley
 	spriteType = {
 		name = "GFX_GEU_Knightley_pic"
 		textureFile = "gfx/leaders/GEU/GEU_Knightley_pic.dds"
@@ -1185,7 +1185,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_Knightley_pic_small.dds"
 	}
 	
-	#グエン・バン・ミン
+	#Nguyen Van Minh
 	spriteType = {
 		name = "GFX_GEU_Gwen_pic"
 		textureFile = "gfx/leaders/GEU/GEU_Gwen_pic.dds"
@@ -1195,7 +1195,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_Gwen_pic_small.dds"
 	}
 	
-	#レ・ビアン
+	#Le Bien
 	spriteType = {
 		name = "GFX_GEU_Bian_pic"
 		textureFile = "gfx/leaders/GEU/GEU_Bian_pic.dds"
@@ -1205,7 +1205,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_Bian_pic_small.dds"
 	}
 	
-	#グエン・トーン
+	#Nguyen Thon
 	spriteType = {
 		name = "GFX_GEU_Toon_pic"
 		textureFile = "gfx/leaders/GEU/GEU_Toon_pic.dds"
@@ -1215,7 +1215,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_Toon_pic_small.dds"
 	}
 	
-	#高森・ミサキ
+	#Takamori Misaki
 	spriteType = {
 		name = "GFX_GEU_takamori_pic"
 		textureFile = "gfx/leaders/GEU/GEU_takamori_pic.dds"
@@ -1225,7 +1225,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_takamori_pic_small.dds"
 	}
 	
-	#鬼灯・あかる
+	#Hozuki Akaru
 	spriteType = {
 		name = "GFX_GEU_akaru_pic"
 		textureFile = "gfx/leaders/GEU/GEU_akaru_pic.dds"
@@ -1235,9 +1235,9 @@ spriteTypes = {
 		textureFile = "gfx/leaders/GEU/GEU_akaru_pic_small.dds"
 	}
 	
-#ソビエト連邦
+#Soviet Union
 	
-	#フィカーツィア・ラトロワ
+	#Fikatsia Latrova
 	spriteType = {
 		name = "GFX_SOV_Latroi_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Latroi_pic.dds"
@@ -1247,7 +1247,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Latroi_pic_small.dds"
 	}
 	
-	#クリスカ・ビャーチェノワ
+	#Cryska Barchenowa
 	spriteType = {
 		name = "GFX_SOV_Crisca_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Crisca_pic.dds"
@@ -1257,7 +1257,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Crisca_pic_small.dds"
 	}
 	
-	#マーティカ・ビャーチェノワ
+	#Martika Barchenowa
 	spriteType = {
 		name = "GFX_SOV_Martica_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Martica_pic.dds"
@@ -1267,7 +1267,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Martica_pic_small.dds"
 	}
 	
-	#イーニア・シェスチナ
+	#Inia Sestina
 	spriteType = {
 		name = "GFX_SOV_Inia_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Inia_pic.dds"
@@ -1277,7 +1277,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Inia_pic_small.dds"
 	}
 	
-	#ナスターシャ・イヴァノヴァ
+	#Nastasha Ivanova
 	spriteType = {
 		name = "GFX_SOV_Nastassya_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Nastassya_pic.dds"
@@ -1287,7 +1287,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Nastassya_pic_small.dds"
 	}
 	
-	#トーニャ・ウペンスコナ"
+	#Tonya Uspenskova"
 	spriteType = {
 		name = "GFX_SOV_Tonya_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Tonya_pic.dds"
@@ -1297,7 +1297,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Tonya_pic_small.dds"
 	}
 	
-	#グネーシン
+	#Gnesin
 	spriteType = {
 		name = "GFX_SOV_Gnessin_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Gnessin_pic.dds"
@@ -1307,7 +1307,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Gnessin_pic_small.dds"
 	}
 	
-	#ロゴフスキー
+	#Rogovsky
 	spriteType = {
 		name = "GFX_SOV_Rogowski_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Rogowski_pic.dds"
@@ -1317,7 +1317,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Rogowski_pic_small.dds"
 	}
 	
-	#ベリャーエフ
+	#Belyaev
 	spriteType = {
 		name = "GFX_SOV_Belyaev_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Belyaev_pic.dds"
@@ -1327,7 +1327,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Belyaev_pic_small.dds"
 	}
 	
-	#イェージ・サンダーク
+	#Jerzy Sandek
 	spriteType = {
 		name = "GFX_SOV_Sandark_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Sandark_pic.dds"
@@ -1337,7 +1337,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Sandark_pic_small.dds"
 	}
 	
-	#リトヴィネンコ
+	#Litvinenko
 	spriteType = {
 		name = "GFX_SOV_Litvinenko_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Litvinenko_pic.dds"
@@ -1347,7 +1347,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Litvinenko_pic_small.dds"
 	}
 	
-	#エレーナ・モロゾワ
+	#Elena Morozova
 	spriteType = {
 		name = "GFX_SOV_Yelena_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Yelena_pic.dds"
@@ -1357,7 +1357,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Yelena_pic_small.dds"
 	}
 	
-	#ヴァシリーサ・ティモフェエヴナ・ヤゾフ（ドミトリー・ティモフェヴィッチ・ヤゾフ）
+	#Vasilisa Timofeevna Yazov (Dmitry Timofeyevich Yazov)
 	spriteType = {
 		name = "GFX_SOV_Vasilisa_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Vasilisa_pic.dds"
@@ -1367,7 +1367,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Vasilisa_pic_small.dds"
 	}
 	
-	#ヴィクトーリヤ・ニコラエヴナ・ロボフ（ウラジーミル・ニコライェヴィチ・ロボフ）
+	#Viktoriya Nikolaevna Lobov (Vladimir Nikolayevich Lobov)
 	spriteType = {
 		name = "GFX_SOV_Viktoriya_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Viktoriya_pic.dds"
@@ -1377,7 +1377,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/SOV/SOV_Viktoriya_pic_small.dds"
 	}
 	
-	#アルセニー・ボグダーノフ
+	#Arseny Bogdanov
 	spriteType = {
 		name = "GFX_SOV_Bogdanov_pic"
 		textureFile = "gfx/leaders/SOV/SOV_Bogdanov_pic.dds"
@@ -1389,15 +1389,15 @@ spriteTypes = {
 	
 	
 	
-#国連
+#UN
 	
-	#安全保障理事会
+	#Security Council
 	spriteType = {
 		name = "GFX_UNI_Riji_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Riji_pic.dds"
 	}
 	
-	#伊隅・みちる
+	#Isumi Michiru
 	spriteType = {
 		name = "GFX_UNI_Michiru_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Michiru_pic.dds"
@@ -1407,7 +1407,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Michiru_pic_small.dds"
 	}
 	
-	#速瀬・水月
+	#Hayase Mitsuki
 	spriteType = {
 		name = "GFX_UNI_Mitsuki_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Mitsuki_pic.dds"
@@ -1417,7 +1417,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Mitsuki_pic_small.dds"
 	}
 	
-	#パウル・ラダビノッド
+	#Paul Radhabinod
 	spriteType = {
 		name = "GFX_UNI_Radabinod_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Radabinod_pic.dds"
@@ -1427,7 +1427,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Radabinod_pic_small.dds"
 	}
 	
-	#宗像・美冴
+	#Munakata Misae
 	spriteType = {
 		name = "GFX_UNI_Munakata_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Munakata_pic.dds"
@@ -1437,7 +1437,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Munakata_pic_small.dds"
 	}
 	
-	#風間・祷子
+	#Kazama Touko
 	spriteType = {
 		name = "GFX_UNI_Kazama_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Kazama_pic.dds"
@@ -1447,7 +1447,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Kazama_pic_small.dds"
 	}
 
-	#香月・夕呼
+	#Kouzuki Yuuko
 	spriteType = {
 		name = "GFX_UNI_Yuuko_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Yuuko_pic.dds"
@@ -1457,7 +1457,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Yuuko_pic_small.dds"
 	}
 	
-	#碓氷 大尉
+	#Captain Usui
 	spriteType = {
 		name = "GFX_UNI_Usui_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Usui_pic.dds"
@@ -1467,7 +1467,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Usui_pic_small.dds"
 	}
 
-	#涼宮・遙
+	#Suzumiya Haruka
 	spriteType = {
 		name = "GFX_UNI_Suzumiya_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Suzumiya_pic.dds"
@@ -1477,7 +1477,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Suzumiya_pic_small.dds"
 	}
 	
-	#涼宮・茜
+	#Suzumiya Akane
 	spriteType = {
 		name = "GFX_UNI_Akane_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Akane_pic.dds"
@@ -1487,7 +1487,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Akane_pic_small.dds"
 	}
 	
-	#柏木・晴子
+	#Kashiwagi Haruko
 	spriteType = {
 		name = "GFX_UNI_Kasiwagi_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Kasiwagi_pic.dds"
@@ -1507,7 +1507,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Yasiro_pic_small.dds"
 	}
 	
-	#レベッカ・リント
+	#Rebecca Lint
 	spriteType = {
 		name = "GFX_UNI_Rebecca_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Rebecca_pic.dds"
@@ -1517,7 +1517,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Rebecca_pic_small.dds"
 	}
 	
-	#クラウス・ハルトウィック
+	#Klaus Hartwig
 	spriteType = {
 		name = "GFX_UNI_Hartwig_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Hartwig_pic.dds"
@@ -1527,7 +1527,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Hartwig_pic_small.dds"
 	}
 	
-	#オルソン
+	#Olson
 	spriteType = {
 		name = "GFX_UNI_Olson_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Olson_pic.dds"
@@ -1537,7 +1537,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Olson_pic_small.dds"
 	}
 	
-	#神宮寺・まりも
+	#Jinguuji Marimo
 	spriteType = {
 		name = "GFX_UNI_Marimo_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Marimo_pic.dds"
@@ -1547,7 +1547,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Marimo_pic_small.dds"
 	}
 	
-	#香月・モトコ
+	#Kouzuki Motoko
 	spriteType = {
 		name = "GFX_UNI_Motoko_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Motoko_pic.dds"
@@ -1557,7 +1557,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Motoko_pic_small.dds"
 	}
 	
-	#アンリ・ギーシェン
+	#Henri Guichen
 	spriteType = {
 		name = "GFX_UNI_Henri_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Henri_pic.dds"
@@ -1567,7 +1567,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Henri_pic_small.dds"
 	}
 	
-	#イリーナ・ピアティフ
+	#Irina Pyatif
 	spriteType = {
 		name = "GFX_UNI_Irina_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Irina_pic.dds"
@@ -1577,7 +1577,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Irina_pic_small.dds"
 	}
 	
-	#白銀・武
+	#Shirogane Takeru
 	spriteType = {
 		name = "GFX_UNI_Silver_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Silver_pic.dds"
@@ -1587,7 +1587,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Silver_pic_small.dds"
 	}
 	
-	#御剣・冥夜
+	#Mitsurugi Meiya
 	spriteType = {
 		name = "GFX_UNI_Meiya_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Meiya_pic.dds"
@@ -1597,7 +1597,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Meiya_pic_small.dds"
 	}
 	
-	#榊・千鶴
+	#Sakaki Chizuru
 	spriteType = {
 		name = "GFX_UNI_Tizuru_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Tizuru_pic.dds"
@@ -1607,7 +1607,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Tizuru_pic_small.dds"
 	}
 	
-	#珠瀬・壬姫
+	#Tamase Miki
 	spriteType = {
 		name = "GFX_UNI_Miki_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Miki_pic.dds"
@@ -1617,7 +1617,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Miki_pic_small.dds"
 	}
 	
-	#彩峰・慧
+	#Ayamine Kei
 	spriteType = {
 		name = "GFX_UNI_Ayamine_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Ayamine_pic.dds"
@@ -1627,7 +1627,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Ayamine_pic_small.dds"
 	}
 	
-	#鎧・美琴
+	#Yoroi Mikoto
 	spriteType = {
 		name = "GFX_UNI_Mikoto_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Mikoto_pic.dds"
@@ -1637,7 +1637,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Mikoto_pic_small.dds"
 	}
 	
-	#00ユニット
+	#00 Unit
 	spriteType = {
 		name = "GFX_UNI_00_pic"
 		textureFile = "gfx/leaders/UNI/UNI_00_pic.dds"
@@ -1647,7 +1647,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_00_pic_small.dds"
 	}
 	
-	#ユウヤ・ブリッジス（イベント）
+	#Yuuya Bridges (event)
 	spriteType = {
 		name = "GFX_UNI_Yuya_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Yuya_pic.dds"
@@ -1657,7 +1657,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Yuya_pic_small.dds"
 	}
 	
-	#イーニア・シェスチナ
+	#Inia Sestina
 	spriteType = {
 		name = "GFX_UNI_Inia_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Inia_pic.dds"
@@ -1667,7 +1667,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Inia_pic_small.dds"
 	}
 	
-	#フィカーツィア・ラトロワ
+	#Fikatsia Latrova
 	spriteType = {
 		name = "GFX_UNI_Latroi_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Latroi_pic.dds"
@@ -1677,7 +1677,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Latroi_pic_small.dds"
 	}
 	
-	#イェージ・サンダーク
+	#Jerzy Sandek
 	spriteType = {
 		name = "GFX_UNI_Sandark_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Sandark_pic.dds"
@@ -1687,7 +1687,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Sandark_pic_small.dds"
 	}
 	
-	#アラン・エース
+	#Alan Ace
 	spriteType = {
 		name = "GFX_UNI_Ace_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Ace_pic.dds"
@@ -1697,7 +1697,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Ace_pic_small.dds"
 	}
 	
-	#マーガレット・フィッシャー
+	#Margaret Fisher
 	spriteType = {
 		name = "GFX_UNI_Fisher_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Fisher_pic.dds"
@@ -1707,7 +1707,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Fisher_pic_small.dds"
 	}
 	
-	#シャノン・アレクサンダー
+	#Shannon Alexander
 	spriteType = {
 		name = "GFX_UNI_Shannon_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Shannon_pic.dds"
@@ -1717,7 +1717,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Shannon_pic_small.dds"
 	}
 	
-	#水野・真弓
+	#Mizuno Mayumi
 	spriteType = {
 		name = "GFX_UNI_Mizuno_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Mizuno_pic.dds"
@@ -1727,7 +1727,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Mizuno_pic_small.dds"
 	}
 	
-	#若林・美緒
+	#Wakabayashi Mio
 	spriteType = {
 		name = "GFX_UNI_Waka_pic"
 		textureFile = "gfx/leaders/UNI/UNI_Waka_pic.dds"
@@ -1737,16 +1737,16 @@ spriteTypes = {
 		textureFile = "gfx/leaders/UNI/UNI_Waka_pic_small.dds"
 	}
 	
-#アメリカ合衆国
+#United States of America
 	
 	
-	#ジョージア・W・ブッシュ
+	#Georgia W. Bush
 	spriteType = {
 		name = "GFX_USA_Bush_pic"
 		textureFile = "gfx/leaders/USA/USA_Bush_pic.dds"
 	}
 	
-	#ユウヤ・ブリッジス
+	#Yuuya Bridges
 	spriteType = {
 		name = "GFX_USA_Yuya_pic"
 		textureFile = "gfx/leaders/USA/USA_Yuya_pic.dds"
@@ -1756,7 +1756,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Yuya_pic_small.dds"
 	}
 	
-#レオン・クゼ
+#Leon Kuze
 	spriteType = {
 		name = "GFX_USA_Kuze_pic"
 		textureFile = "gfx/leaders/USA/USA_Kuze_pic.dds"
@@ -1766,7 +1766,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Kuze_pic_small.dds"
 	}
 	
-	#アルフレッド・ウォーケン
+	#Alfred Walken
 	spriteType = {
 		name = "GFX_USA_Walken_pic"
 		textureFile = "gfx/leaders/USA/USA_Walken_pic.dds"
@@ -1776,7 +1776,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Walken_pic_small.dds"
 	}
 	
-	#アルフレッド・ウォーケン（イベント）
+	#Alfred Walken (event)
 	spriteType = {
 		name = "GFX_USA_Walken2_pic"
 		textureFile = "gfx/leaders/USA/USA_Walken2_pic.dds"
@@ -1786,7 +1786,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Walken2_pic_small.dds"
 	}
 	
-	#ガイウス・マクラウド
+	#Gaius McLeod
 	spriteType = {
 		name = "GFX_USA_Mcleod_pic"
 		textureFile = "gfx/leaders/USA/USA_Mcleod_pic.dds"
@@ -1796,7 +1796,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Mcleod_pic_small.dds"
 	}
 	
-	#フェーベ・テオドラキス
+	#Phoebe Theodorakis
 	spriteType = {
 		name = "GFX_USA_Phoebe_pic"
 		textureFile = "gfx/leaders/USA/USA_Phoebe_pic.dds"
@@ -1806,7 +1806,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Phoebe_pic_small.dds"
 	}
 	
-	#リリア・シェルベリ
+	#Lilia Kjellberg
 	spriteType = {
 		name = "GFX_USA_Lilia_pic"
 		textureFile = "gfx/leaders/USA/USA_Lilia_pic.dds"
@@ -1816,7 +1816,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Lilia_pic_small.dds"
 	}
 	
-	#ダリル・マクマナス
+	#Daryl McManus
 	spriteType = {
 		name = "GFX_USA_Darryl_pic"
 		textureFile = "gfx/leaders/USA/USA_Darryl_pic.dds"
@@ -1827,7 +1827,7 @@ spriteTypes = {
 	}
 	
 	
-	#イルマ・テスレフ
+	#Irma Thesleff
 	spriteType = {
 		name = "GFX_USA_Irma_pic"
 		textureFile = "gfx/leaders/USA/USA_Irma_pic.dds"
@@ -1837,7 +1837,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Irma_pic_small.dds"
 	}
 	
-	#キース・ブレイザー
+	#Keith Blazer
 	spriteType = {
 		name = "GFX_USA_Blaser_pic"
 		textureFile = "gfx/leaders/USA/USA_Blaser_pic.dds"
@@ -1847,7 +1847,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Blaser_pic_small.dds"
 	}
 	
-	#キャロライン・シールズ
+	#Caroline Shields
 	spriteType = {
 		name = "GFX_USA_Caroline_pic"
 		textureFile = "gfx/leaders/USA/USA_Caroline_pic.dds"
@@ -1857,7 +1857,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Caroline_pic_small.dds"
 	}
 	
-	#シャロン・エイム
+	#Sharon Aim
 	spriteType = {
 		name = "GFX_USA_Sharon_pic"
 		textureFile = "gfx/leaders/USA/USA_Sharon_pic.dds"
@@ -1867,7 +1867,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Sharon_pic_small.dds"
 	}
 	
-	#ウィルバート・コリンズ
+	#Wilbert Collins
 	spriteType = {
 		name = "GFX_USA_Wilbert_pic"
 		textureFile = "gfx/leaders/USA/USA_Wilbert_pic.dds"
@@ -1877,7 +1877,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Wilbert_pic_small.dds"
 	}
 	
-	#ドロシー・マッカーサー
+	#Dorothy MacArthur
 	spriteType = {
 		name = "GFX_USA_Dorothy_pic"
 		textureFile = "gfx/leaders/USA/USA_Dorothy_pic.dds"
@@ -1887,7 +1887,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Dorothy_pic_small.dds"
 	}
 	
-	#コートニー・ルメイ
+	#Courtney LeMay
 	spriteType = {
 		name = "GFX_USA_Courtney_pic"
 		textureFile = "gfx/leaders/USA/USA_Courtney_pic.dds"
@@ -1897,7 +1897,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Courtney_pic_small.dds"
 	}
 	
-	#ウェンディ・ウォーカー
+	#Wendy Walker
 	spriteType = {
 		name = "GFX_USA_Wendy_pic"
 		textureFile = "gfx/leaders/USA/USA_Wendy_pic.dds"
@@ -1907,7 +1907,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/USA/USA_Wendy_pic_small.dds"
 	}
 	
-	#ジェーン・ブリントン・リー
+	#Jane Brinton Lee
 	spriteType = {
 		name = "GFX_USA_Lee_pic"
 		textureFile = "gfx/leaders/USA/USA_Lee_pic.dds"
@@ -1920,25 +1920,25 @@ spriteTypes = {
 	
 #BETA
 
-	#あ号標的
+	#Target A
 	spriteType = {
 		name = "GFX_BET_portrait_A_target_pic"
 		textureFile = "gfx/leaders/BET/BET_portrait_A_target_pic.dds"
 	}
 	
-	#上位存在（重頭脳）
+	#Superior Existence (Heavy Brain)
 	spriteType = {
 		name = "GFX_BET_portrait_Heavy_Brain_Class_pic"
 		textureFile = "gfx/leaders/BET/BET_portrait_A_target_pic.dds"
 	}
 	
-	#上位存在（頭脳）
+	#Superior Existence (Brain)
 	spriteType = {
 		name = "GFX_BET_portrait_Superior_Being_pic"
 		textureFile = "gfx/leaders/BET/BET_zunou_pic.dds"
 	}
 	
-	#頭脳級（指揮官）
+	#Brain Class (commander)
 	spriteType = {
 		name = "GFX_BET_zunou_pic"
 		textureFile = "gfx/leaders/BET/BET_zunou_pic.dds"
@@ -1948,7 +1948,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_zunou_pic_small.dds"
 	}
 	
-	#上位存在（指揮官）
+	#Superior Existence (commander)
 	spriteType = {
 		name = "GFX_BET_jyou_pic"
 		textureFile = "gfx/leaders/BET/BET_jyou_pic.dds"
@@ -1958,7 +1958,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_jyou_pic_small.dds"
 	}
 	
-	#兵士級
+	#Soldier class
 	spriteType = {
 		name = "GFX_BET_soldier_pic"
 		textureFile = "gfx/leaders/BET/BET_soldier_pic.dds"
@@ -1968,7 +1968,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_soldier_small.dds"
 	}
 	
-	#光線級
+	#Laser class
 	spriteType = {
 		name = "GFX_BET_Laser_pic"
 		textureFile = "gfx/leaders/BET/BET_Laser_pic.dds"
@@ -1978,7 +1978,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_Laser_pic_small.dds"
 	}
 	
-	#戦車級
+	#Tank class
 	spriteType = {
 		name = "GFX_BET_tank_pic"
 		textureFile = "gfx/leaders/BET/BET_tank_pic.dds"
@@ -1988,7 +1988,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_tank_pic_small.dds"
 	}
 	
-	#突撃級
+	#Destroyer class
 	spriteType = {
 		name = "GFX_BET_Destroyer_pic"
 		textureFile = "gfx/leaders/BET/BET_Destroyer_pic.dds"
@@ -1998,7 +1998,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_Destroyer_pic_small.dds"
 	}
 	
-	#闘士級
+	#Warrior class
 	spriteType = {
 		name = "GFX_BET_Warrior_pic"
 		textureFile = "gfx/leaders/BET/BET_Warrior_pic.dds"
@@ -2008,7 +2008,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_Warrior_pic_small.dds"
 	}
 	
-	#要撃級
+	#Grappler class
 	spriteType = {
 		name = "GFX_BET_Grappler_pic"
 		textureFile = "gfx/leaders/BET/BET_Grappler_pic.dds"
@@ -2018,7 +2018,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_Grappler_pic_small.dds"
 	}
 	
-	#要塞級
+	#Fort class
 	spriteType = {
 		name = "GFX_BET_Fort_pic"
 		textureFile = "gfx/leaders/BET/BET_Fort_pic.dds"
@@ -2028,7 +2028,7 @@ spriteTypes = {
 		textureFile = "gfx/leaders/BET/BET_Fort_pic_small.dds"
 	}
 	
-	#重光線級
+	#Heavy Laser class
 	spriteType = {
 		name = "GFX_BET_Heavy_Laser_pic"
 		textureFile = "gfx/leaders/BET/BET_Heavy_Laser_pic.dds"

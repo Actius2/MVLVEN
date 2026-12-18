@@ -11,7 +11,7 @@ state={
 		add_core_of = SOV
 
 
-		#ブダペスト陥落用
+		#For the fall of Budapest
 		add_claim_by = H11
 		
 

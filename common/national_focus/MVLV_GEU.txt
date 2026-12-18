@@ -651,7 +651,7 @@ focus_tree = {
 				producer = ROOT
 			}
 			division_template = {
-				name = "軌道降下兵団"
+				name = "Orbital Diver Corps"
 				division_names_group = MVLV_PAR_01
 				regiments = {
 					paratrooper = { x = 0 y = 0 }
@@ -669,7 +669,7 @@ focus_tree = {
 			}
 			capital_scope = {
 				create_unit = {
-					division = "name = \"国連派遣軍\" division_template = \"軌道降下兵団\" start_experience_factor = 0.5"
+					division = "name = \"UN Expeditionary Force\" division_template = \"Orbital Diver Corps\" start_experience_factor = 0.5"
 					owner = ROOT
 					count = 5
 				}
@@ -907,7 +907,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			division_template = {
-				name = "戦車連合師団"
+				name = "Combined Tank Division"
 				division_names_group = MVLV_ARM_01
 				regiments = {
 					medium_armor = { x = 0 y = 0 }
@@ -932,7 +932,7 @@ focus_tree = {
 			}
 			capital_scope = {
 				create_unit = {
-					division = "name = \"戦車連合軍\" division_template = \"戦車連合師団\" start_experience_factor = 0.5"
+					division = "name = \"Combined Tank Force\" division_template = \"Combined Tank Division\" start_experience_factor = 0.5"
 					owner = ROOT
 					count = 20
 				}

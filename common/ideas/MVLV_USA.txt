@@ -47,7 +47,7 @@ ideas = {
 				}
 			}
 			modifier = {
-				#　
+				#
 			}
 		}
 		army_ordnance_department = {

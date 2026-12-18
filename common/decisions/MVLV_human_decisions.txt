@@ -33,7 +33,7 @@ MVLV_G_Lancher_cut_decisions_category = {
 		}
 	}
 }
-#疎開など
+#Evacuation, etc.
 MVLV_VoluntaryEvacuation_category = {
 	MVLV_support_residents_decision = {
 		priority = 6
@@ -98,9 +98,9 @@ MVLV_VoluntaryEvacuation_category = {
 			# clr_country_flag = MVLV_VE_flag
 		}
 	}
-	#自主避難を許可する
-	#自主避難を禁止する
-	#自主避難
+	#Allow voluntary evacuation
+	#Forbid voluntary evacuation
+	#Voluntary evacuation
 	MVLV_VoluntaryEvacuation_mission = {
 		priority = 4
 		activation = {
@@ -153,9 +153,9 @@ MVLV_VoluntaryEvacuation_category = {
 				limit = { is_ai = no }
 				add_stability = -0.001
 			}
-			#避難
+			#Evacuation
 			FROM = {
-				#人口
+				#Population
 				if = {
 					limit = { state_population_k > 10 }
 					add_manpower = -10000
@@ -184,7 +184,7 @@ MVLV_VoluntaryEvacuation_category = {
 					}
 				}
 				hidden_effect ={
-					#工場の抽選
+					#Factory lottery
 					if = {
 						limit = {
 							OR = {
@@ -253,7 +253,7 @@ MVLV_VoluntaryEvacuation_category = {
 			}
 		}
 	}
-	#事前自主避難
+	#Early voluntary evacuation
 	MVLV_VoluntaryEvacuation_mission_2 = {
 		priority = 3
 		activation = {
@@ -304,13 +304,13 @@ MVLV_VoluntaryEvacuation_category = {
 		fire_only_once = no
 		days_mission_timeout = 30
 		timeout_effect = {
-			#避難
+			#Evacuation
 			if = {
 				limit = { is_ai = no }
 				add_stability = -0.001
 			}
 			FROM = {
-				#人口
+				#Population
 				if = {
 					limit = { state_population_k > 10 }
 					add_manpower = -10000
@@ -339,7 +339,7 @@ MVLV_VoluntaryEvacuation_category = {
 					}
 				}
 				hidden_effect ={
-					#工場の抽選
+					#Factory lottery
 					if = {
 						limit = {
 							OR = {
@@ -498,7 +498,7 @@ MVLV_VoluntaryEvacuation_category = {
 		}
 		remove_effect = {
 			FROM = {
-				#人口
+				#Population
 				if = {
 					limit = { state_population_k > 100 }
 					add_manpower = -100000
@@ -555,7 +555,7 @@ MVLV_VoluntaryEvacuation_category = {
 					}
 				}
 				hidden_effect ={
-					#工場の抽選
+					#Factory lottery
 					if = {
 						limit = {
 							OR = {
@@ -636,7 +636,7 @@ MVLV_VoluntaryEvacuation_category = {
 	#----------------------------------
 }
 MVLV_human_category = {
-#_______#復興__________________________________________
+#_______#Reconstruction__________________________________________
 	MVLV_reclamation_decision = {
 	
 		icon = generic_construction
@@ -699,7 +699,7 @@ MVLV_human_category = {
 		}
 		ai_will_do = { base = 100 }
 	}
-	#開発
+	#Development
 	MVLV_reclamation_decision_2 = {
 	
 		icon = generic_construction

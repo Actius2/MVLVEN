@@ -1,6 +1,6 @@
 spriteTypes = {
 
-	#ユリウス
+	#Julius
 	spriteType = {
 		name = "GFX_SRD_Julius_pic"
 		textureFile = "gfx/leaders/SRD/SRD_Julius_pic.dds"
@@ -9,7 +9,7 @@ spriteTypes = {
 		name = "GFX_SRD_Julius_pic_small"
 		textureFile = "gfx/leaders/SRD/SRD_Julius_pic_small.dds"
 	}
-	#ローザ
+	#Rosa
 	spriteType = {
 		name = "GFX_SRD_Roza_pic"
 		textureFile = "gfx/leaders/SRD/SRD_Roza_pic.dds"
@@ -18,7 +18,7 @@ spriteTypes = {
 		name = "GFX_SRD_Roza_pic_small"
 		textureFile = "gfx/leaders/SRD/SRD_Roza_pic_small.dds"
 	}
-	#ニーナ
+	#Nina
 	spriteType = {
 		name = "GFX_SRD_Nina_pic"
 		textureFile = "gfx/leaders/SRD/SRD_Nina_pic.dds"
@@ -27,7 +27,7 @@ spriteTypes = {
 		name = "GFX_SRD_Nina_pic_small"
 		textureFile = "gfx/leaders/SRD/SRD_Nina_pic_small.dds"
 	}
-	#ルイアベリア
+	#Luiaberia
 	spriteType = {
 		name = "GFX_SRD_Louiabelia_pic"
 		textureFile = "gfx/leaders/SRD/SRD_Louiabelia_pic.dds"
@@ -36,7 +36,7 @@ spriteTypes = {
 		name = "GFX_SRD_Louiabelia_pic_small"
 		textureFile = "gfx/leaders/SRD/SRD_Louiabelia_pic_small.dds"
 	}
-	#ザイーナ
+	#Zaina
 	spriteType = {
 		name = "GFX_SRD_Zaina_pic"
 		textureFile = "gfx/leaders/SRD/SRD_Zaina_pic.dds"
@@ -45,7 +45,7 @@ spriteTypes = {
 		name = "GFX_SRD_Zaina_pic_small"
 		textureFile = "gfx/leaders/SRD/SRD_Zaina_pic_small.dds"
 	}
-	#ニーシャ
+	#Nisha
 	spriteType = {
 		name = "GFX_SRD_Nisha_pic"
 		textureFile = "gfx/leaders/SRD/SRD_Nisha_pic.dds"

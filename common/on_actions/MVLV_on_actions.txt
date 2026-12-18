@@ -146,11 +146,11 @@ on_actions = {
 		effect = {
 
 		
-			#target:元の所有国がBETA陣営
-			#effect:BETA陣営で降伏値が上がったら陥落アイデア付与
+			#target: the original owner is on the BETA side
+			#effect: grant the fallen idea when the BETA side's surrender progress rises
 			#________________________________________________________
-			#target:今の所有国がBETA陣営
-			#effect:BETA陣営で降伏値が下がっていれば陥落アイデア剥奪
+			#target: the current owner is on the BETA side
+			#effect: remove the fallen idea if the BETA side's surrender progress has dropped
 			if = {
 				limit = {
 					FROM = {
@@ -180,7 +180,7 @@ on_actions = {
 				country_event = BETA.98
 			}
 			
-			#########保険
+			#########Safety net
 			if = {
 				limit = {
 					H00 = {
@@ -199,7 +199,7 @@ on_actions = {
 		}
 	}
 	on_capitulation_immediate = {
-		#########保険
+		#########Safety net
 		effect = {
 			if = {
 				limit = {
@@ -220,9 +220,9 @@ on_actions = {
 	}
 	on_capitulation = {
 		effect = {
-			#target:降伏したBETA陣営で発生
-			#effect:BETA陣営で降伏値が上がったら陥落アイデア付与
-			#effect:BETA陣営で降伏値が下がっていれば陥落アイデア剥奪
+			#target: fires for a BETA-side country that has capitulated
+			#effect: grant the fallen idea when the BETA side's surrender progress rises
+			#effect: remove the fallen idea if the BETA side's surrender progress has dropped
 			if = {
 				limit = {
 					OR = {
@@ -244,8 +244,8 @@ on_actions = {
 	}
 	on_uncapitulation = {
 		effect = {
-			#target:降伏したBETA陣営で発生
-			#effect:BETA陣営で降伏値が下がっていれば陥落アイデア剥奪
+			#target: fires for a BETA-side country that has capitulated
+			#effect: remove the fallen idea if the BETA side's surrender progress has dropped
 			if = {
 				limit = {
 					OR = {
@@ -312,7 +312,7 @@ on_actions = {
 						}
 					}
 				}
-				##BETAかSRD以外が落とした場合に発生
+				##Fires if someone other than the BETA or SRD takes it
 				add_to_variable = { global.nuke_drop_num = 1 }
 				if = {
 					limit = {
@@ -354,7 +354,7 @@ on_actions = {
 						}
 					}
 					FROM = {
-						#ニュース
+						#News
 						every_country = {
 							if = {
 								limit = {
@@ -371,7 +371,7 @@ on_actions = {
 										tag = H00
 									}
 								}
-								#BETAなら自身のBETAPOP
+								#If BETA, spawn BETA in its own state
 								BET = {
 									MVLV_BETA_start_deploy100_effect = yes
 								}
@@ -384,7 +384,7 @@ on_actions = {
 										NOT = { is_core_of = THIS }
 									}
 								}
-								#BETAなら自身のBETAPOP
+								#If BETA, spawn BETA in its own state
 								MVLV_BETA_start_deploy100_effect = yes
 							}
 							if = {
@@ -393,8 +393,8 @@ on_actions = {
 									owns_state = PREV
 									PREV = { is_core_of = THIS }
 								}
-								#BETAなら周囲のBETAPOP
-								#一旦保留
+								#If BETA, spawn BETA in surrounding states
+								#On hold for now
 							}
 							if = {
 								limit = {

@@ -1,7 +1,7 @@
 
 objectTypes = {
 
-##汎用　レオパルド2A4
+##Generic  Leopard 2A4
 
 	pdxmesh = {
 		name = "geo_leo2a4_mesh"
@@ -12,7 +12,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_leo2a4_move_animation" }
 	}
 
-##国联军　レオパルド2A6
+##UN forces  Leopard 2A6
 
 	pdxmesh = {
 		name = "geo_leo2a6_mesh"
@@ -23,7 +23,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_leo2a4_move_animation" }
 	}
 
-##アメリカ军　M1A1
+##US forces  M1A1
 
 	pdxmesh = {
 	name = "geo_m1a1_mesh"
@@ -34,7 +34,7 @@ objectTypes = {
 	animation = { id = "move"			type = "geo_m1a1_move_animation" }
 	}
 
-##オセアニア　M1A1
+##Oceania  M1A1
 
 	pdxmesh = {
 	name = "geo_m1a1_OSE_mesh"
@@ -45,7 +45,7 @@ objectTypes = {
 	animation = { id = "move"			type = "geo_m1a1_move_animation" }
 	}
 
-##中米　M1A1
+##Central America  M1A1
 
 	pdxmesh = {
 	name = "geo_m1a1_CEA_mesh"
@@ -56,7 +56,7 @@ objectTypes = {
 	animation = { id = "move"			type = "geo_m1a1_move_animation" }
 	}
 
-##アメリカ军　M1A2
+##US forces  M1A2
 
 	pdxmesh = {
 		name = "geo_m1a2_mesh"
@@ -67,7 +67,7 @@ objectTypes = {
 	animation = { id = "move"			type = "geo_m1a1_move_animation" }
 	}
 
-##ソ連军　T72BV
+##Soviet forces  T-72BV
 
 	pdxmesh = {
 		name = "geo_t72bv_mesh"
@@ -78,7 +78,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_t72_move_animation" }
 	}
 
-##帝国军　90式
+##Imperial forces  Type 90
 
 	pdxmesh = {
 		name = "geo_type90_mesh"

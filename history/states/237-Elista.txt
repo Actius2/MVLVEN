@@ -11,7 +11,7 @@ state={
 			owner = H03
 			remove_core_of = H03
 
-			#マシュハド陥落用
+			#For the fall of Mashhad
 			add_claim_by = H02
 		}
 		owner = SOV

@@ -1,7 +1,7 @@
-フォントは、以下のフォントを利用させて頂いております
+The fonts are used courtesy of the following fonts
 
-源真ゴシック
+GenShinGothic
 http://jikasei.me/font/genshin/
 
-源抜ゴシック
+GenNukiGothic
 http://blueskis.wktk.so/GenEiGenNuki/

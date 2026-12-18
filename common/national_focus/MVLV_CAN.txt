@@ -298,7 +298,7 @@ focus_tree = {
 				}
 			}
 			create_equipment_variant = {
-				name = "Rafale（カナダ）"
+				name = "Rafale (Canada)"
 				type = MVLV_TSF_chassis_2_maneuver
 				parent_version = 0
 				allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -414,7 +414,7 @@ focus_tree = {
 			add_research_slot = 1
 			
 	create_equipment_variant = {
-		name = "EF-2000（カナダ）"
+		name = "EF-2000 (Canada)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -479,7 +479,7 @@ focus_tree = {
 				uses = 2
 				category = MVLV_tsf_tech
 			}
-			#日本との秘密協定
+			#Secret agreement with Japan
 			unlock_decision_tooltip = CAN_JAP_decision
 		}
 		ai_will_do = {
@@ -839,7 +839,7 @@ focus_tree = {
 			add_political_power = -50
 			add_offsite_building = { type = arms_factory level = 10 }
 			create_equipment_variant = {
-				name = "F-18HMRV（カナダ）"
+				name = "F-18HMRV (Canada)"
 				type = MVLV_TSF_chassis_2_heavy
 				parent_version = 0
 				allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really

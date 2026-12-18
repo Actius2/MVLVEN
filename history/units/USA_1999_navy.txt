@@ -2,10 +2,10 @@ units = {
 	####### NAVAL UNITS #######
 	##### ATRANTIC FLEET #####
 	fleet = {
-		name = "第一艦隊"
+		name = "1st Fleet"
 		naval_base = 788
 		task_force = {
-			name = "第一船団"
+			name = "1st Flotilla"
 			location = 788
 			ship = {
 				name = "USS Montana"
@@ -33,7 +33,7 @@ units = {
 			}
 		}
 		task_force = {
-			name = "第一水雷船団"
+			name = "1st Destroyer Flotilla"
 			location = 788
 			#Flagship
 			ship = {
@@ -47,7 +47,7 @@ units = {
 					}
 				}
 			}
-			#第一駆逐隊
+			#1st Destroyer Division
 			ship = {
 				name = "USS William Pratt"
 				definition = destroyer
@@ -92,7 +92,7 @@ units = {
 					}
 				}
 			}
-			#第六駆逐隊
+			#6th Destroyer Division
 			ship = {
 				name = "USS Quincy"
 				definition = destroyer
@@ -137,7 +137,7 @@ units = {
 					}
 				}
 			}
-			#第十一駆逐隊
+			#11th Destroyer Division
 			ship = {
 				name = "USS Wilkinson"
 				definition = destroyer
@@ -184,14 +184,14 @@ units = {
 			}
 		}
 	}
-	##### 第七艦隊 #####
+	##### 7th Fleet #####
 	fleet = {
-		name = "第七艦隊"
+		name = "7th Fleet"
 		naval_base = 4180
 		task_force = {
-			name = "第五水雷船団"
+			name = "5th Destroyer Flotilla"
 			location = 4180
-			#第十七駆逐隊
+			#17th Destroyer Division
 			ship = {
 				name = "USS Arleigh Burke"
 				definition = destroyer
@@ -236,7 +236,7 @@ units = {
 					}
 				}
 			}
-			#第十駆逐隊
+			#10th Destroyer Division
 			ship = {
 				name = "USS Burke"
 				definition = destroyer
@@ -259,7 +259,7 @@ units = {
 					}
 				}
 			}
-			#第十六駆逐隊
+			#16th Destroyer Division
 			ship = {
 				name = "USS Ralph Johnson"
 				definition = destroyer
@@ -306,12 +306,12 @@ units = {
 			}
 		}
 	}
-	##### 第四艦隊 #####
+	##### 4th Fleet #####
 	fleet = {
-		name = "第四艦隊"
+		name = "4th Fleet"
 		naval_base = 1562
 		task_force = {
-			name = "第二船団"
+			name = "2nd Flotilla"
 			location = 1562
 			ship = {
 				name = "USS Maine"
@@ -348,7 +348,7 @@ units = {
 			}
 		}
 		task_force = {
-			name = "第二水雷船団"
+			name = "2nd Destroyer Flotilla"
 			location = 1562
 			#Flagship
 			ship = {
@@ -362,7 +362,7 @@ units = {
 					}
 				}
 			}
-			#第二駆逐隊
+			#2nd Destroyer Division
 			ship = {
 				name = "USS Fells"
 				definition = destroyer
@@ -407,7 +407,7 @@ units = {
 					}
 				}
 			}
-			#第七駆逐隊
+			#7th Destroyer Division
 			ship = {
 				name = "USS Olek"
 				definition = destroyer
@@ -452,7 +452,7 @@ units = {
 					}
 				}
 			}
-			#第十二駆逐隊
+			#12th Destroyer Division
 			ship = {
 				name = "USS Gonzalez"
 				definition = destroyer

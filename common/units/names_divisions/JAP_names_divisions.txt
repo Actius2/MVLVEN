@@ -32,7 +32,7 @@
 #                                      the current game version.
 JAP_INF_01 = 
 {
-	name = "步兵师"
+	name = "Infantry Division"
 
 	for_countries = { JAP }
 
@@ -43,7 +43,7 @@ JAP_INF_01 =
 	# Number reservation system will tie to another group.
 	#link_numbering_with = { JAP_INF_01 }
 
-	fallback_name = "第%d步兵师团"
+	fallback_name = "%d Infantry Division"
 
 
 }

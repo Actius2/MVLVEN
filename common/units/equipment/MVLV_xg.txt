@@ -1,5 +1,5 @@
 equipments = {
-	###戦略機動要塞###
+	###Strategic Mobile Fortresses###
 	xg_equipment = {
 		year = 2001
 		picture = archetype_MVLV_xg

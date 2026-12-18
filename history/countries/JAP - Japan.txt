@@ -1,4 +1,4 @@
-capital = 282#首都
+capital = 282#Capital
 if = {
 	limit = {
 		has_dlc = "No Step Back"
@@ -37,7 +37,7 @@ if = {
 		MVLV_research_maintenance_team_3 = 1
 	}
 	create_equipment_variant = {
-		name = "F-4J（日本）"
+		name = "F-4J (Japan)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -55,7 +55,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-5（日本）"
+		name = "F-5 (Japan)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -73,7 +73,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-15J（日本）"
+		name = "F-15J (Japan)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -93,7 +93,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "T-94（日本）"
+		name = "T-94 (Japan)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -115,7 +115,7 @@ if = {
 		icon = "GFX_T-94"
 	}
 	create_equipment_variant = {
-		name = "T-97（日本）"
+		name = "T-97 (Japan)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -132,7 +132,7 @@ if = {
 		icon = "GFX_T-97"
 	}
 	create_equipment_variant = {
-		name = "T-94H（日本）"
+		name = "T-94H (Japan)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -195,9 +195,9 @@ if = {
 		targeted_alliance = UNI
 		enemy = BET
 	}
-	#戦争状態を設定
+	#Set war status
 	set_technology = {
-		#初期研究を定義
+		#Define starting research
 		infantry_weapons = 1
 		infantry_weapons1 = 1
 		Mvlv_tech_support_pack = 1
@@ -248,19 +248,19 @@ if = {
 		rocket_engines = 1
 		jet_engines = 1
 		MVLV_shell_tech = 1
-		###陸军ドクトリン###
+		###Land doctrine###
 		#superior_firepower = 1
 		###TSF###
 
 		
 
 		tech_special_forces = 1
-		###军需・民需建築許可###
+		###Military and civilian construction permits###
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 
 		synth_oil_experiments = 1
@@ -268,7 +268,7 @@ if = {
 	}
 
 	add_ideas = {
-		#初期国家精神を定義
+		#Define starting national spirits
 		
 		JAP_idea_makeshift_capital
 		limited_exports
@@ -518,16 +518,16 @@ if = {
 		}
 		set_naval_oob = "JAP_1999_navy_legacy"
 	}
-	set_convoys = 1200	#初期运输船数を定義
+	set_convoys = 1200	#Define starting convoys
 	starting_train_buffer = 100
 }
 
-set_stability = 0.2#初期安定度を定義
-set_war_support = 0.9#初期戦争協力度を定義
-set_research_slots = 4#初期研究枠を定義
-army_experience = 100#初期陸军経験値を定義
+set_stability = 0.2#Define starting stability
+set_war_support = 0.9#Define starting war support
+set_research_slots = 4#Define starting research slots
+army_experience = 100#Define starting army experience
 navy_experience = 100
-add_political_power = 0#初期政治力を定義
+add_political_power = 0#Define starting political power
 
 add_offsite_building = { type = arms_factory level = 20 }
 add_offsite_building = { type = industrial_complex level = 15 }
@@ -547,7 +547,7 @@ set_popularities = {
 	fascism = 100
 }
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
 	name = JAP_denka_pol
 	desc = "POLITICS_JAP_denka_DESC"
@@ -558,7 +558,7 @@ create_country_leader = {
 		warrior_code
 		emperor_showa
 	}
-	id = 700	#Hirohito		#CN版	7000
+	id = 700	#Hirohito		#CN version	7000
 }
 
 create_country_leader = {
@@ -571,7 +571,7 @@ create_country_leader = {
 		warrior_code
 		emperor_showa
 	}
-	id = 700	#Hirohito		#CN版	7000
+	id = 700	#Hirohito		#CN version	7000
 }
 
 create_country_leader = {
@@ -584,49 +584,49 @@ create_country_leader = {
 		warrior_code
 		emperor_showa
 	}
-	id = 700	#Hirohito		#CN版	7000
+	id = 700	#Hirohito		#CN version	7000
 }
 
-recruit_character = JAP_denka			#煌武院・悠陽
-recruit_character = JAP_Kakka			#斑鳩・崇継
-recruit_character = JAP_Yuihime			#篁・唯依
-recruit_character = JAP_Sagiri			#沙霧・尚哉
-recruit_character = JAP_Mana			#月詠・真那
-recruit_character = JAP_Kamiyo			#神代・巽
-recruit_character = JAP_Tomoe			#巴・雪乃
-recruit_character = JAP_Minagi			#戎・美凪
-recruit_character = JAP_Toshizo			#真壁・清十郎
-recruit_character = JAP_Komaki			#駒木・咲代子
-recruit_character = JAP_Tatunami		#龍浪・響
-recruit_character = JAP_Yuzuka			#千堂・柚香
-recruit_character = JAP_Marika			#伊隅・まりか
-recruit_character = JAP_Akira			#伊隅・あきら
-recruit_character = JAP_Amamiya			#雨宮・まりこ
-recruit_character = JAP_Takatukasa		#崇宰・恭子
-recruit_character = JAP_Asagi			#浅葱・みのり
-recruit_character = JAP_Iwaya			#巌谷・榮二
-recruit_character = JAP_Maya			#月詠・真耶
-recruit_character = JAP_Oogami			#大上・律子
-recruit_character = JAP_Sizuku			#美桜乃・雫
-recruit_character = JAP_Kusumoto		#楠本・さやか
-recruit_character = JAP_Matukaze		#松風・諒一
-recruit_character = JAP_Kamiya			#神谷
-recruit_character = JAP_NanaseAni		#七瀬 大尉
-recruit_character = JAP_NanaseImouto	#七瀬・凛
-recruit_character = JAP_Ootori			#鳳 中佐
-recruit_character = JAP_Izumi			#和泉 中尉
-recruit_character = JAP_Takasuka		#高須賀 訓練兵
-recruit_character = JAP_Mitarai			#御手洗 中尉
-recruit_character = JAP_Toyokawa		#豊川 訓練兵
-recruit_character = JAP_Siotani			#塩谷 訓練兵
-recruit_character = JAP_Hanezawa		#羽沢 訓練兵
-recruit_character = JAP_Nitta			#新田 少佐
-recruit_character = JAP_Simizu			#清水 大尉
-recruit_character = JAP_Kawase			#川瀬 大尉
+recruit_character = JAP_denka			#Koubuin Yuuhi
+recruit_character = JAP_Kakka			#Ikaruga Takatsugu
+recruit_character = JAP_Yuihime			#Takamura Yui
+recruit_character = JAP_Sagiri			#Sagiri Naoya
+recruit_character = JAP_Mana			#Tsukuyomi Mana
+recruit_character = JAP_Kamiyo			#Kamiyo Tatsumi
+recruit_character = JAP_Tomoe			#Tomoe Yukino
+recruit_character = JAP_Minagi			#Ebisu Minagi
+recruit_character = JAP_Toshizo			#Makabe Seijuurou
+recruit_character = JAP_Komaki			#Komaki Sayoko
+recruit_character = JAP_Tatunami		#Tatsunami Hibiki
+recruit_character = JAP_Yuzuka			#Sendou Yuzuka
+recruit_character = JAP_Marika			#Isumi Marika
+recruit_character = JAP_Akira			#Isumi Akira
+recruit_character = JAP_Amamiya			#Amamiya Mariko
+recruit_character = JAP_Takatukasa		#Takatsukasa Kyouko
+recruit_character = JAP_Asagi			#Asagi Minori
+recruit_character = JAP_Iwaya			#Iwaya Eiji
+recruit_character = JAP_Maya			#Tsukuyomi Maya
+recruit_character = JAP_Oogami			#Oogami Ritsuko
+recruit_character = JAP_Sizuku			#Mioono Shizuku
+recruit_character = JAP_Kusumoto		#Kusumoto Sayaka
+recruit_character = JAP_Matukaze		#Matsukaze Ryouichi
+recruit_character = JAP_Kamiya			#Kamiya
+recruit_character = JAP_NanaseAni		#Captain Nanase
+recruit_character = JAP_NanaseImouto	#Nanase Rin
+recruit_character = JAP_Ootori			#Lt. Colonel Ootori
+recruit_character = JAP_Izumi			#Lieutenant Izumi
+recruit_character = JAP_Takasuka		#Cadet Takasuka
+recruit_character = JAP_Mitarai			#Lieutenant Mitarai
+recruit_character = JAP_Toyokawa		#Cadet Toyokawa
+recruit_character = JAP_Siotani			#Cadet Shioya
+recruit_character = JAP_Hanezawa		#Cadet Hanezawa
+recruit_character = JAP_Nitta			#Major Nitta
+recruit_character = JAP_Simizu			#Captain Shimizu
+recruit_character = JAP_Kawase			#Captain Kawase
 recruit_character = JAP_Yuihime_XFJ
 
 
-###初期提督を定義###
+###Define starting admirals###
 create_navy_leader = {
 	name = "Isoroku Yamamoto"
 	picture = "Portrait_Japan_Isoroku_Yamamoto.dds"

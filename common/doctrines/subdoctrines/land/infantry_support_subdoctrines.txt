@@ -1,4 +1,4 @@
-#人類の防波堤
+#Humanity's breakwater
 breakwater_of_humanity = {
     track = infantry_support
     name = SUBDOCTRINE_BREAKWATER_OF_HUMANITY
@@ -26,33 +26,33 @@ breakwater_of_humanity = {
 	conscription = 0.05
 	enable_tactic = tactic_hm_guerrillaDeffence
 
-    #段階ごとの強化
+    #Step-by-step reinforcement
     rewards = {
-		#激励
+		#Encouragement
         encouragement = {
 			land_night_attack = 0.1
 			infantry = {
 				default_morale = 1
 			}
         }
-		#緻密な連携
+		#Tight coordination
         close_collaboration = {
 			land_reinforce_rate = 0.30
         }
-		#支援要請
+		#Support requests
         request_assistance = {
 			category_support_battalions = {
 				soft_attack = 0.1
 				hard_attack = 0.1
 			}
         }
-		#前線急行
+		#Rush to the front
         rushing_front = {
 			infantry = {
 				maximum_speed = 0.2
 			}
         }
-		#防波堤
+		#Breakwater
         breakwaters = {
 			dig_in_speed_factor = 0.2
             infantry = {
@@ -70,7 +70,7 @@ breakwater_of_humanity = {
         }
     }
 }
-#戦場の女神
+#Goddess of the battlefield
 artillery_goddess = {
     track = infantry_support
     name = SUBDOCTRINE_ARTILLERY_GODDESS
@@ -95,34 +95,34 @@ artillery_goddess = {
     }
 
     rewards = {
-		#砲列への補給
+		#Supplying the gun line
         supplying_the_artillery = {
 			category_artillery = {
 				default_morale = 0.5
 			}
         }
-		#機動砲撃
+		#Mobile bombardment
         mobile_artillery_fire = {
             category_artillery = {
                 defense = 0.05
 				breakthrough = 0.05
             }
         }
-		#予備砲弾
+		#Reserve shells
         spare_shells = {
 			enable_tactic = tactic_human_hv_barrage_attack
             category_support_artillery = {
 				max_organisation = 10
             }
         }
-		#援護射撃
+		#Covering fire
         covering_fire = {
             category_support_artillery = {
 				soft_attack = 0.10
 				hard_attack = 0.10
             }
         }
-		#戦場の女神
+		#Goddess of the battlefield
         superior_fire = {
 			artillery_brigade = {
 				combat_width = -0.5
@@ -135,7 +135,7 @@ artillery_goddess = {
         }
     }
 }
-#汎用支援
+#General support
 general_support = {
     track = infantry_support
     name = SUBDOCTRINE_GENERAL_SUPPORT
@@ -161,13 +161,13 @@ general_support = {
    
     #OTHER BASE REWARDS
     rewards = {
-		#迅速支援
+		#Rapid support
         quick_assistance = {
             category_support_battalions = {
 				default_morale = 0.35
 			}
         }
-		#機動支援
+		#Mobile support
         mobile_support = {
         #2
 			category_support_battalions = {
@@ -175,7 +175,7 @@ general_support = {
 				breakthrough = 0.10
             }
         }
-		#強化整備
+		#Enhanced maintenance
         advanced_maintenance = {
         #3
             maintenance_company = {
@@ -183,7 +183,7 @@ general_support = {
 				default_morale = 0.5
             }
         }
-		#充実した工具
+		#Well-stocked tools
         extensive_tools = {
         #4
             engineer = {
@@ -194,7 +194,7 @@ general_support = {
 				}
             }            
         }
-		#潤沢な物資
+		#Plentiful supplies
         abundant_supplies = {
         #5
 			logistics_company = {
@@ -208,7 +208,7 @@ general_support = {
 
     }
 }
-#徹底整備
+#Thorough maintenance
 thorough_maintenance = {
     track = infantry_support
     name = SUBDOCTRINE_THOROUGH_MAINTENANCE
@@ -236,14 +236,14 @@ thorough_maintenance = {
 	}
 
     rewards = {
-		#燃費の改善
+		#Improved fuel efficiency
         improved_fuel_economy = {
         #1
-		#燃料および弾薬消費量
+		#Fuel and ammo consumption
             supply_consumption_factor = -0.2
         }
 		#
-		#整備環境の改善
+		#Improved maintenance environment
         improved_maintenance_environment = {
         #2
 			maintenance_company = {
@@ -251,18 +251,18 @@ thorough_maintenance = {
 			}
 
         }
-		#極地対応部品
+		#Polar-ready parts
         arctic_parts = {
         #3
             attrition = -0.2
 
         }
-		#性能強化
+		#Performance upgrades
         performance_enhancement = {
         #4
             army_speed_factor = 0.2
         }
-		#完全整備品
+		#Fully serviced equipment
         fully_refurbished = {
         #5
             army_strength_factor = 0.05

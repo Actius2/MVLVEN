@@ -1,24 +1,24 @@
 ###########################
-###サウンドトラック買って！####
+###Buy the soundtrack! ####
 ###Buy the soundtrack!#####
 ###########################
 play_song_Alternative_01_effect = {
-	#未来への咆哮(GAME size)
+	#Roar to the Future (GAME size)
 	hidden_effect = { play_song = "Alternative_01" } 
 }
 play_song_Alternative_14_effect = {
-	#迫撃
+	#Mortar attack
 	hidden_effect = { play_song = "Alternative_02" } 
 }
 play_song_Alternative_28_effect = {
-	#強襲上陸
+	#Amphibious assault
 	hidden_effect = { play_song = "Alternative_03" } 
 }
 play_song_Alternative_41_effect = {
-	#蹂躙
+	#Trample
 	hidden_effect = { play_song = "Alternative_04" } 
 }
 play_song_Alternative_05_effect = {
-	#迎撃
+	#Interception
 	hidden_effect = { play_song = "Alternative_05" } 
 }

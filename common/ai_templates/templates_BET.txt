@@ -1,5 +1,5 @@
 #All Hive templates is merged to here.
-#全ハイヴのテンプレートファイルをここにマージしました。
+#Merged the template files for every hive here.
 beta_tank = {
 	role = beta_tank
 

@@ -11,7 +11,7 @@ state=
 		add_core_of = SOV
 
 
-		#ヴェリスク陥落用
+		#For the fall of Velsk
 		add_core_of = H04
 
 

@@ -4,16 +4,16 @@ technologies = {
 	
 	UNI_basic_concept_research = {
 
-#コスト、開始年#
+#Cost, start year#
 		research_cost = 1
 		start_year = 1970
-#完了したらどうなるか#
+#What happens when it's done#
 		on_research_complete = {
 			hidden_effect = { }  # removed: load_oob of missing file unlock_tsf
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
 		}
 
-#どれに繋がるか#
+#What it leads to#
 		path = { leads_to_tech = generic_F-5 research_cost_coeff = 1 }
 		path = { leads_to_tech = generic_F-4 research_cost_coeff = 1 }
 		path = { leads_to_tech = generic_A-6 research_cost_coeff = 1 }
@@ -49,7 +49,7 @@ technologies = {
 		path = { leads_to_tech = AFR_F-4 research_cost_coeff = 1 }
 		path = { leads_to_tech = AFR_MiG-21 research_cost_coeff = 1 }
 		
-#フォルダ、カテゴリ#
+#Folder, category#
 		folder = { name = UNI_tsf_folder position = { x = 0 y = -1 } }
 		categories = { MVLV_tsf_tech }
 		ai_will_do = { factor = 20000 }
@@ -846,8 +846,8 @@ technologies = {
 	############
 
 #____________________________________________________________
-###各国専用ツリー###
-#USAツリー
+###Country-specific trees###
+#USA tree
 
 USA_F-14 = { enable_equipments = { tsf_equipment_F-14 }
 
@@ -998,7 +998,7 @@ USA_F-35 = { enable_equipments = { tsf_equipment_F-35 }
 }
 
 #____________________________________________________________
-#JAPツリー
+#JAP tree
 JAP_F-5J = { enable_equipments = { tsf_equipment_F-5 }
 
 	research_cost = 2
@@ -1207,7 +1207,7 @@ JAP_T94F = { enable_equipments = { tsf_equipment_T94F }
 }
 
 #____________________________________________________________
-#SOVツリー
+#SOV tree
 
 SOV_Su-11 = { enable_equipments = { tsf_equipment_Su-11 }
 
@@ -1378,7 +1378,7 @@ SOV_Su-57 = { enable_equipments = { tsf_equipment_Su-57 }
 }	
 
 #____________________________________________________________
-#CHIツリー
+#CHI tree
 
 CHI_F-4 = { enable_equipments = { tsf_equipment_F-4 }
 
@@ -1574,7 +1574,7 @@ CHI_J-20 = { enable_equipments = { tsf_equipment_Su-57 }
 }
 
 #____________________________________________________________
-#EURツリー
+#EUR tree
 
 EUR_F-15 = { enable_equipments = { tsf_equipment_F-15 }
 

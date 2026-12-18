@@ -12,10 +12,10 @@ state={
 		owner = H17
 		add_core_of = H17
 
-		#ボパール陥落用
+		#For the fall of Bhopal
 		add_claim_by = H13
 		
-		#重慶陥落用
+		#For the fall of Chongqing
 		add_claim_by = H16
 		
 		victory_points = {

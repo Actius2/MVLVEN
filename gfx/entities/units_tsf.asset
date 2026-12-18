@@ -1,4 +1,4 @@
-#######突击炮
+#######Assault guns
 entity = {
 	name = "Knife_entity"
 	pdxmesh = "Knife" 
@@ -58,7 +58,7 @@ entity = {
 	pdxmesh = "Gun_Type87_RightHand" 
 	scale = 1.2
 }
-#######战术机
+#######TSFs
 entity = {
 	name = "tsf_entity"
 	pdxmesh = "generic_tsf_mesh"

@@ -1,15 +1,15 @@
-capital = 812 #首都
+capital = 812 #Capital
 
 1999.1.1 = {
 	oob = "H00_1999"
-	declare_war_on = { target = UNI type = beta_wargoal_focus } #戦争状態を設定
+	declare_war_on = { target = UNI type = beta_wargoal_focus } #Set war status
 
 	
-	set_technology = { #初期研究を定義
+	set_technology = { #Define starting research
 		MVLV_beta_h00_tec = 1
 		can_hive = 1
 	}
-	add_ideas = { #初期国家精神を定義
+	add_ideas = { #Define starting national spirits
 		hive_phase_5
 		limited_exports
 		limited_conscription
@@ -17,34 +17,34 @@ capital = 812 #首都
 		MVLV_H00_idea
 	}
 	
-	set_convoys = 0 #初期輸送船数を定義
+	set_convoys = 0 #Define starting convoys
 }
 set_rule = { can_join_factions = no }
-set_stability = 1 #初期安定度を定義
-set_war_support = 1 #初期戦争協力度を定義
+set_stability = 1 #Define starting stability
+set_war_support = 1 #Define starting war support
 
-set_research_slots = 0 #初期研究枠を定義
+set_research_slots = 0 #Define starting research slots
 
-army_experience = 0 #初期陸軍経験値を定義
+army_experience = 0 #Define starting army experience
 
-add_political_power = 0 #初期政治力を定義
+add_political_power = 0 #Define starting political power
 
 
-set_politics = { #初期政体を定義
+set_politics = { #Define starting government
 	ruling_party = fascism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
-set_popularities = { #初期支持率を定義
+set_popularities = { #Define starting popularity
 	fascism = 100
 }
 
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
-	name = "上位存在"
+	name = "Superior Existence"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "GFX_BET_portrait_Heavy_Brain_Class_pic"
 	expire = "2040.1.1"
@@ -55,7 +55,7 @@ create_country_leader = {
 }
 	
 create_country_leader = {
-	name = "上位存在"
+	name = "Superior Existence"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "GFX_BET_portrait_Heavy_Brain_Class_pic"
 	expire = "2040.1.1"
@@ -65,7 +65,7 @@ create_country_leader = {
 	}
 }
 create_country_leader = {
-	name = "上位存在"
+	name = "Superior Existence"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "GFX_BET_portrait_Heavy_Brain_Class_pic"
 	expire = "2040.1.1"
@@ -75,9 +75,9 @@ create_country_leader = {
 	}
 }
 
-###初期将军及び元帥を定義###
+###Define starting generals and field marshals###
 create_field_marshal = {
-	name = BET_Superior_Being			#超頭脳級
+	name = BET_Superior_Being			#Super Brain class
 	gfx = "GFX_BET_portrait_Heavy_Brain_Class_pic"
 	traits = {
 		offensive_doctrine
@@ -90,4 +90,4 @@ create_field_marshal = {
 	logistics_skill = 5
 }
 
-###初期提督を定義###
+###Define starting admirals###

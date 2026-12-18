@@ -1,7 +1,7 @@
 characters = {
 
 	USA_Walken = {
-#アルフレッド・ウォーケン
+#Alfred Walken
 		name = USA_Walken
 		
 		portraits = {
@@ -46,7 +46,7 @@ characters = {
 	}
 	
 	USA_Dorothy = {
-#ドロシー・マッカーサー
+#Dorothy MacArthur
 		name = USA_Dorothy
 		
 		portraits = {
@@ -100,7 +100,7 @@ characters = {
 	}
 	
 	USA_Lee = {
-#ジェーン・ブリントン・リー
+#Jane Brinton Lee
 		name = USA_Lee
 		
 		portraits = {
@@ -152,7 +152,7 @@ characters = {
 	}
 	
 	USA_Courtney = {
-#コートニー・ルメイ
+#Courtney LeMay
 		name = USA_Courtney
 		
 		portraits = {
@@ -193,7 +193,7 @@ characters = {
 	}
 	
 	USA_Wendy = {
-#ウェンディ・ウォーカー（ウォルトン・ウォーカー）
+#Wendy Walker (Walton Walker)
 		name = USA_Wendy
 		
 		portraits = {
@@ -233,7 +233,7 @@ characters = {
 	}
 	
 	USA_Yuya = {
-#ユウヤ・ブリッジス
+#Yuuya Bridges
 		name = USA_Yuya
 		
 		portraits = {
@@ -251,7 +251,7 @@ characters = {
 				inflexible_strategist
 				trickster
 				tsf_officer
-				politically_connected	#戦争の英雄から差し替え
+				politically_connected	#Replaced from war hero
 				trait_reckless
 				
 			}
@@ -268,7 +268,7 @@ characters = {
 	}
 	
 	USA_Kuze = {
-#レオン・クゼ
+#Leon Kuze
 		name = USA_Kuze
 		
 		portraits = {
@@ -304,7 +304,7 @@ characters = {
 	}
 	
 	USA_Mcleod = {
-#ガイウス・マクラウド
+#Gaius McLeod
 		name = USA_Mcleod
 		
 		portraits = {
@@ -338,7 +338,7 @@ characters = {
 	}
 	
 	USA_Phoebe = {
-#フェーベ・テオドラキス
+#Phoebe Theodorakis
 		name = USA_Phoebe
 		
 		gender = female
@@ -371,7 +371,7 @@ characters = {
 	}
 	
 	USA_Lilia = {
-#リリア・シェルベリ
+#Lilia Kjellberg
 		name = USA_Lilia
 		
 		gender = female
@@ -408,7 +408,7 @@ characters = {
 	}
 	
 	USA_Darryl = {
-#ダリル・マクマナス
+#Daryl McManus
 		name = USA_Darryl
 		
 		gender = female
@@ -444,7 +444,7 @@ characters = {
 	}
 	
 	USA_Irma = {
-#イルマ・テスレフ
+#Irma Thesleff
 		name = USA_Irma
 		
 		gender = female
@@ -479,7 +479,7 @@ characters = {
 	}
 	
 	USA_Blaser = {
-#キース・ブレイザー
+#Keith Blazer
 		name = USA_Blaser
 		
 		portraits = {
@@ -514,7 +514,7 @@ characters = {
 	}
 	
 	USA_Caroline = {
-#キャロライン・シールズ
+#Caroline Shields
 		name = USA_Caroline
 		
 		gender = female
@@ -549,7 +549,7 @@ characters = {
 	}
 	
 	USA_Sharon = {
-#シャロン・エイム
+#Sharon Aim
 		name = USA_Sharon
 		
 		gender = female
@@ -582,7 +582,7 @@ characters = {
 	}
 	
 	USA_Wilbert = {
-#ウィルバート・コリンズ
+#Wilbert Collins
 		name = USA_Wilbert
 		
 		portraits = {
@@ -616,7 +616,7 @@ characters = {
 	}
 	
 	USA_Walken2 = {
-#アルフレッド・ウォーケン（イベント後）
+#Alfred Walken (after event)
 		name = USA_Walken2
 		
 		portraits = {

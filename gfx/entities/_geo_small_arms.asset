@@ -1,5 +1,5 @@
 
-##クローンベース
+##Clone base
 entity = {
 	name = "geo_ar_right_entity"
 	pdxmesh = "geo_hk33_mesh"
@@ -59,7 +59,7 @@ entity = {
 	pdxmesh = "geo_fal_mesh"
 }
 
-###FAL(木製)
+###FAL (wooden)
 
 entity = {
 	clone = "geo_fal_right_entity"
@@ -119,7 +119,7 @@ entity = {
 	pdxmesh = "geo_g3_mesh"
 }
 
-###G3(ワイドハンドガード)
+###G3 (wide handguard)
 
 entity = {
 	clone = "geo_fal_right_entity"
@@ -173,7 +173,7 @@ entity = {
 	pdxmesh = "geo_hk33_mesh"
 }
 
-###64式小銃
+###Type 64 rifle
 entity = {
 	clone = "geo_ar_right_entity"
 	name = "geo_type64_right_entity"
@@ -190,7 +190,7 @@ entity = {
 	pdxmesh = "geo_type64_mesh"
 }
 
-###89式小銃
+###Type 89 rifle
 entity = {
 	clone = "geo_ar_right_entity"
 	name = "geo_type89_right_entity"
@@ -447,7 +447,7 @@ entity = {
 	pdxmesh = "geo_ak103_mesh"
 }
 
-###88式(北朝鮮製AK74)
+###Type 88 (North Korean-made AK-74)
 
 entity = {
 	clone = "geo_aks74_right_entity"
@@ -527,7 +527,7 @@ entity = {
 	pdxmesh = "geo_aug_mesh"
 }
 
-###ﾏﾘｭｰｸ
+###Malyuk
 
 entity = {
 	clone = "geo_aks74_right_entity"
@@ -584,7 +584,7 @@ entity = {
 	pdxmesh = "geo_g36_mesh"
 }
 
-##ガリル
+##Galil
 entity = {
 	clone = "geo_hk33_right_entity"
 	name = "geo_galil_right_entity"

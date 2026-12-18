@@ -351,7 +351,7 @@ somaliland_underground_invasion_trigger = {
 
 
 
-#海南可地下侵攻 = {
+#hainan_underground_invasion_possible = {
 hainan_underground_invasion_trigger = {
 	OR = {
 		592 = {

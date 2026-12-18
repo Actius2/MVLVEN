@@ -95,7 +95,7 @@ focus_tree = {
 			hidden_effect = {
 				H26 = {
 					division_template = {
-						name = "超重光線級"
+						name = "Super Heavy Laser Class"
 						is_locked = yes
 						division_names_group = BET_SRF_01
 						regiments = {
@@ -107,7 +107,7 @@ focus_tree = {
 					}
 					capital_scope = {
 						create_unit = {
-							division = "name = \"Г標的\" division_template = \"超重光線級\" start_experience_factor = 0.5"
+							division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Class\" start_experience_factor = 0.5"
 							owner = PREV
 						}
 					}
@@ -160,7 +160,7 @@ focus_tree = {
 						}
 					}
 					division_template = {
-						name = "超重光線級"
+						name = "Super Heavy Laser Class"
 						is_locked = yes
 						division_names_group = BET_SRF_01
 						regiments = {
@@ -172,7 +172,7 @@ focus_tree = {
 					}
 					capital_scope = {
 						create_unit = {
-							division = "name = \"Г標的\" division_template = \"超重光線級\" start_experience_factor = 0.5"
+							division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Class\" start_experience_factor = 0.5"
 							owner = PREV
 						}
 					}

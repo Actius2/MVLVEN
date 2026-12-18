@@ -1,6 +1,6 @@
 ﻿
 division_template = {
-	name = "徴用戦術機師団"
+	name = "Requisitioned TSF Division"
 	regiments = {
 		MVLV_tsf_battalion= { x = 0 y = 0 }
 		MVLV_tsf_battalion= { x = 0 y = 1 }
@@ -17,76 +17,76 @@ division_template = {
 ##### OOB #####
 units = {
 	division = {
-		name = "国連機師団"
+		name = "UN TSF Division"
 		location = 7302
-		division_template = "徴用戦術機師団"
+		division_template = "Requisitioned TSF Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "OSE" 
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			} 
 		}
 	}
 	
 	division = {
-		name = "国連機師団"
+		name = "UN TSF Division"
 		location = 7302
-		division_template = "徴用戦術機師団"
+		division_template = "Requisitioned TSF Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "OSE" 
 				creator = UNI
-				version_name = "F-4E（国連）"
+				version_name = "F-4E (UN)"
 			} 
 		}
 	}
 	
 	division = {
-		name = "アメリカ機師団"
+		name = "US TSF Division"
 		location = 7302
-		division_template = "徴用戦術機師団"
+		division_template = "Requisitioned TSF Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
 			MVLV_TSF_chassis_2_light = { 
 				owner = "OSE" 
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			} 
 		}
 	}
 	
 	division = {
-		name = "アメリカ機師団"
+		name = "US TSF Division"
 		location = 7302
-		division_template = "徴用戦術機師団"
+		division_template = "Requisitioned TSF Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
 			MVLV_TSF_chassis_2_light = { 
 				owner = "OSE"  
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			} 
 		}
 	}
 	
 	division = {
-		name = "大東亜機師団"
+		name = "GEA TSF Division"
 		location = 7302
-		division_template = "徴用戦術機師団"
+		division_template = "Requisitioned TSF Division"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "OSE" 
 				creator = GEU
-				version_name = "F-18（大東亜）"
+				version_name = "F-18 (GEA)"
 			} 
 		}
 	}

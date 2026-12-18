@@ -15,7 +15,7 @@ focus_tree = {
 	}
 	reset_on_civilwar = no
 	
-	#北極圏絶対防衛圏
+	#Arctic absolute defense zone
 	focus = {
 		id = EEA_I_1
 		icon = GFX_goal_generic_construct_military
@@ -42,7 +42,7 @@ focus_tree = {
 		}
 	}
 	
-	#研究枠の追加
+	#Add research slots
 	focus = {
 		id = EEA_I_2
 		icon = GFX_goal_generic_scientific_exchange
@@ -71,7 +71,7 @@ focus_tree = {
 		
 	}
 	
-	#北極圏前線工場化計画
+	#Plan to industrialize the Arctic front
 	focus = {
 		id = EEA_I_3
 		icon = GFX_goal_generic_construct_civ_factory
@@ -129,7 +129,7 @@ focus_tree = {
 		}
 	}
 	
-	#生産体制の拡充
+	#Expand the production system
 	focus = {
 		id = EEA_I_4
 		icon = GFX_goal_generic_construct_mil_factory
@@ -187,7 +187,7 @@ focus_tree = {
 		}
 	}
 	
-	#軍需生産への支援
+	#Support for military production
 	focus = {
 		id = EEA_I_5
 		icon = GFX_goal_generic_construct_mil_factory
@@ -224,7 +224,7 @@ focus_tree = {
 		}
 	}
 	
-	#国連に協力を求める
+	#Ask the UN for cooperation
 	focus = {
 		id = EEA_I_6
 		icon = GFX_goal_generic_scientific_exchange
@@ -245,7 +245,7 @@ focus_tree = {
 		}
 	}
 	
-	#西側との取引
+	#Deals with the West
 	focus = {
 		id = EEA_I_7
 		icon = GFX_goal_generic_construct_civ_factory
@@ -292,7 +292,7 @@ focus_tree = {
 		}
 	}
 	
-	#同盟組織再編
+	#Reorganize the alliance
 	focus = {
 		id = EEA_P_1
 		icon = GFX_focus_generic_strike_at_democracy1
@@ -309,7 +309,7 @@ focus_tree = {
 		}
 	}
 	
-	#東西統一への歩み
+	#Steps toward East-West unification
 	focus = {
 		id = EEA_P_2_A
 		icon = GFX_focus_usa_guarantee_the_american_dream
@@ -332,7 +332,7 @@ focus_tree = {
 		}
 	}
 	
-	#軍事的知見の共有
+	#Sharing military knowledge
 	focus = {
 		id = EEA_P_3_A
 		icon = GFX_focus_ger_oppose_hitler
@@ -361,7 +361,7 @@ focus_tree = {
 		}
 	}
 	
-	#東西の装備統一
+	#Standardize Eastern and Western equipment
 	focus = {
 		id = EEA_P_4_A
 		icon = GFX_focus_RAJ_indian_gentlemen_offcers
@@ -404,7 +404,7 @@ focus_tree = {
 		}
 	}
 	
-	#研究協定
+	#Research agreement
 	focus = {
 		id = EEA_P_5_A
 		icon = GFX_focus_research
@@ -430,7 +430,7 @@ focus_tree = {
 		}
 	}
 	
-	#鉄のお嬢さん
+	#The Iron Maiden
 	focus = {
 		id = EEA_P_6_AA
 		icon = GFX_focus_BEL_maritime_phoenix
@@ -512,7 +512,7 @@ focus_tree = {
 		}
 	}
 	
-	#灯火
+	#Beacon
 	focus = {
 		id = EEA_P_6_A
 		icon = GFX_focus_spr_torchbearers_of_tomorrow
@@ -548,7 +548,7 @@ focus_tree = {
 		}
 	}
 	
-	#成就
+	#Fulfillment
 	focus = {
 		id = EEA_P_7_A
 		icon = GFX_focus_rom_parties_end
@@ -580,7 +580,7 @@ focus_tree = {
 		}
 	}
 	
-	#ひとつのドイツ
+	#One Germany
 	focus = {
 		id = EEA_P_8_A
 		icon = GFX_focus_ger_revive_kaiserreich
@@ -618,7 +618,7 @@ focus_tree = {
 		}
 	}
 	
-	#ソ連への再接近
+	#Rapprochement with the Soviet Union
 	focus = {
 		id = EEA_P_2_B
 		icon = GFX_goal_tfv_burn_the_royal_portraits
@@ -647,7 +647,7 @@ focus_tree = {
 		}
 	}
 	
-	#工業支援
+	#Industrial support
 	focus = {
 		id = EEA_P_2_BB
 		icon = GFX_goal_generic_air_production
@@ -688,7 +688,7 @@ focus_tree = {
 		}
 	}
 	
-	#対等なる関係
+	#An equal relationship
 	focus = {
 		id = EEA_P_3_B
 		icon = GFX_goal_generic_forceful_treaty
@@ -1162,7 +1162,7 @@ focus_tree = {
 		}
 	}
 
-	# 收回指挥权
+	# Take back command
 	focus = {
 		id = EEA_M_7
 		icon = GFX_focus_por_workers_of_iberia

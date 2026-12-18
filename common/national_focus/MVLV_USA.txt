@@ -14,7 +14,7 @@ focus_tree = {
 	}
 	reset_on_civilwar = no
 	focus = {
-		# 在日本的间谍活动
+		# Espionage in Japan
 		id = USA_support_japanese
 		icon = GFX_focus_jap_pacific_guardian
 		x = 1
@@ -40,7 +40,7 @@ focus_tree = {
 		}
 	}
 	
-	#最幸福的大陆与对Beta战争#
+	#The happiest continent and the war against the BETA#
 	focus = {
 		id = USA_WarOrPeace
 		icon = GFX_focus_generic_attack_usa
@@ -56,7 +56,7 @@ focus_tree = {
 			add_political_power = 100
 		}
 	}
-	#民主兵工厂#
+	#Arsenal of democracy#
 	focus = {
 		id = USA_ArsenalofDemocracy
 		icon = GFX_focus_SOV_organize_wreckers
@@ -99,7 +99,7 @@ focus_tree = {
 			}
 		}
 	}
-	#ロッキード
+	#Lockheed
 	focus = {
 		id = USA_ExpandLockheed
 		icon = GFX_focus_SWE_landsverk
@@ -125,7 +125,7 @@ focus_tree = {
 			}
 		}
 	}
-	#通用战术机研发#
+	#General-purpose TSF development#
 	focus = {
 		id = USA_GeneralPurposeTSFDev
 		icon = GFX_focus_usa_escort_fighters
@@ -161,7 +161,7 @@ focus_tree = {
 			add_political_power = 100
 		}
 	}
-	#先进对beta战车#
+	#Advanced anti-BETA tanks#
 	focus = {
 		id = USA_Advanced_Anti_BETA_MBT
 		icon = GFX_focus_usa_tank_destroyer_doctrine
@@ -184,7 +184,7 @@ focus_tree = {
 			}
 		}
 	}
-	#F15改造プログラム
+	#F-15 modification program
 	focus = {
 		id = USA_EagleModiProject
 		icon = GFX_focus_SOV_organize_wreckers
@@ -203,7 +203,7 @@ focus_tree = {
 		completion_reward = {
 		
 		create_equipment_variant = {
-		name = "F-15ACTV（米国）"
+		name = "F-15ACTV (US)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -226,7 +226,7 @@ focus_tree = {
 		}
 	}
 	
-	#国連軍を支援
+	#Support the UN forces
 	focus = {
 		id = USA_AidUNForces
 		icon = GFX_focus_GER_loyalty_to_the_fuhrer
@@ -256,7 +256,7 @@ focus_tree = {
 			
 		}
 	}
-	#组建美洲联军#
+	#Form a pan-American army#
 	focus = {
 		id = USA_FormAmericaCoalitionForce
 		icon = GFX_focus_SMB_special_forces_option_3
@@ -295,7 +295,7 @@ focus_tree = {
 			}
 			capital_scope = {
 				create_unit = {
-					division = "name = \"戦術機師団\" division_template = \"USA_TSF Division\" start_experience_factor = 0.1"					# force_equipment_variants = { tsf_equipment_F-22 = { creator = \"USA\" } }"
+					division = "name = \"TSF Division\" division_template = \"USA_TSF Division\" start_experience_factor = 0.1"					# force_equipment_variants = { tsf_equipment_F-22 = { creator = \"USA\" } }"
 					owner = ROOT
 					count = 10
 				}
@@ -327,7 +327,7 @@ focus_tree = {
 			#}
 		}
 	}
-	#21世纪美国军备计划#
+	#21st-century US armament plan#
 	focus = {
 		id = USA_21stCenturyArmsRace
 		icon = GFX_focus_NORDIC_com_civilian
@@ -353,7 +353,7 @@ focus_tree = {
 			}
 		}
 	}
-	#信息化军队建设#
+	#Building an information-age military#
 	focus = {
 		id = USA_DataLinkArmyBuild
 		icon = GFX_focus_usa_recruit_the_free_corps
@@ -372,7 +372,7 @@ focus_tree = {
 			add_ideas = USA_Informatization_army_construction
 		}
 	}
-	#无人化协助单元#
+	#Unmanned support units#
 	focus = {
 		id = USA_UnmannedAidUnit
 		icon = GFX_focus_usa_build_the_pentagon
@@ -391,7 +391,7 @@ focus_tree = {
 			add_ideas = USA_Unmanned_assistance_unit
 		}
 	}
-	#最幸福的国家#
+	#The happiest nation#
 	focus = {
 		id = USA_PeaceAboveElse
 		icon = GFX_focus_usa_guarantee_the_american_dream
@@ -417,7 +417,7 @@ focus_tree = {
 			}
 		}
 	}
-	#超大国#
+	#Superpower#
 	focus = {
 		id = USA_Superpower
 		icon = GFX_focus_usa_union_representation_act
@@ -443,7 +443,7 @@ focus_tree = {
 		}
 	}
 	
-	#先手必勝
+	#Strike first
 	focus = {
 		id = USA_StrikeFirst
 		icon = GFX_focus_CONGO_copper_cartridges
@@ -473,7 +473,7 @@ focus_tree = {
 	
 	
 
-	#曙光计划#
+	#Project Dawn#
 	focus = {
 		id = USA_ProjectDawn
 		icon = GFX_focus_FIN_weapon_caches
@@ -501,7 +501,7 @@ focus_tree = {
 			add_ideas = USA_dawn_plan_start1
 		}
 	}
-	#宇宙軍の拡大
+	#Expand the space force
 	focus = {
 		id = USA_ExpandUSSF
 		icon = GFX_focus_generic_air_research_boost
@@ -523,7 +523,7 @@ focus_tree = {
 			add_ideas = USA_expand_aerospace_force
 		}
 	}
-	#産業動員
+	#Industrial mobilization
 	focus = {
 		id = USA_IndustrialMobilization
 		icon = GFX_focus_generic_mass_production
@@ -550,7 +550,7 @@ focus_tree = {
 			}
 		}
 	}
-	#绝对安全的大陆#
+	#An absolutely safe continent#
 	focus = {
 		id = USA_UntouchableHomefront
 		icon = GFX_focus_ICE_hrafninn_flygur
@@ -573,7 +573,7 @@ focus_tree = {
 		}
 	}
 
-	#拉格朗日计划#
+	#Project Lagrange#
 	focus = {
 		id = USA_EvacuateFromEarth
 		icon = GFX_focus_ARG_universidad_de_buenos_aires
@@ -598,7 +598,7 @@ focus_tree = {
 			add_ideas = USA_project_lagrange_start
 		}
 	}
-	#难民问题#
+	#The refugee problem#
 	focus = {
 		id = USA_RefugeeIssue
 		icon = GFX_focus_spr_masters_of_our_own_fate
@@ -621,7 +621,7 @@ focus_tree = {
 			}
 		}
 	}
-	#特别城区#
+	#Special urban districts#
 	focus = {
 		id = USA_DetainZone
 		icon = GFX_focus_SWE_revoke_militia_law
@@ -651,7 +651,7 @@ focus_tree = {
 			}
 		}
 	}
-	#难民服役协议#
+	#Refugee service agreement#
 	focus = {
 		id = USA_RefugeeEnlistment
 		icon = GFX_focus_SWE_varnplikt
@@ -670,7 +670,7 @@ focus_tree = {
 		
 			#custom_effect_tooltip = USA_RefugeeEnlistment_tt
 			#add_to_variable = {
-			#	卫士训练规模 = 120
+			#	Eishi training scale = 120
 			#}
 			
 			add_manpower = 500000
@@ -680,7 +680,7 @@ focus_tree = {
 			}
 		}
 	}
-	#特別戦争産業
+	#Special war industry
 	focus = {
 		id = USA_RefugeeAssistedProduction
 		icon = GFX_focus_BEL_better_than_maginot
@@ -711,7 +711,7 @@ focus_tree = {
 			}
 		}
 	}
-	#扩大公民范围#
+	#Expand citizenship#
 	focus = {
 		id = USA_AcceptRefugees
 		icon = GFX_focus_generic_population_growth
@@ -739,7 +739,7 @@ focus_tree = {
 			}
 		}
 	}
-	#新的祖国#
+	#A new homeland#
 	focus = {
 		id = USA_NewHomeland
 		icon = GFX_focus_CHL_address_the_mapuche_conflict
@@ -765,7 +765,7 @@ focus_tree = {
 			}
 		}
 	}
-	#建设动员#
+	#Construction mobilization#
 	focus = {
 		id = USA_ConstructionMobilization
 		icon = GFX_focus_CHL_domestic_production_of_the_willys_mb
@@ -788,7 +788,7 @@ focus_tree = {
 			}
 		}
 	}
-	#美洲能源矿产开发计划#
+	#Americas energy and mineral development plan#
 	focus = {
 		id = USA_ContinentResourcesDev
 		icon = GFX_focus_CHL_work_on_the_panamerican_highway
@@ -831,7 +831,7 @@ focus_tree = {
 			}
 		}
 	}
-	#シェールオイル開発
+	#Shale oil development
 	focus = {
 		id = USA_ShaleOilProduction
 		icon = GFX_focus_generic_offshore_oil_rig
@@ -875,7 +875,7 @@ focus_tree = {
 			}
 		}
 	}
-	#アマゾン計画を拡大
+	#Expand the Amazon project
 	focus = {
 		id = USA_AmazonResourcesProduction
 		icon = GFX_focus_BRA_support_sugar_barons
@@ -918,11 +918,11 @@ focus_tree = {
 			}
 		}
 	}
-	####################    国际影响力国策   ######################
+	####################    International influence focuses   ######################
 	
 
 	
-	#21世纪NATO会议#
+	#21st-century NATO conference#
 	focus = {
 		id = USA_NATOSummit
 		icon = GFX_focus_BRA_reach_out_to_military_dem
@@ -951,7 +951,7 @@ focus_tree = {
 			}
 		}
 	}
-	#战术协调#
+	#Tactical coordination#
 	focus = {
 		id = USA_TacticalCoordination
 		icon = GFX_focus_BRA_reach_out_to_military_dem
@@ -986,7 +986,7 @@ focus_tree = {
 			}
 		}
 	}
-	#H12作戦の共同鎮圧
+	#Joint suppression in Operation H12
 	focus = {
 		id = USA_JointStrikeLyonHive
 		icon = GFX_focus_CZE_military_aeronautical_institute
@@ -1017,7 +1017,7 @@ focus_tree = {
 		}
 	}
 	
-	#欧美非计划#
+	#Euro-American-African plan#
 	focus = {
 		id = USA_US_Euro_AfricaAlliance
 		icon = GFX_focus_generic_military_academy
@@ -1055,7 +1055,7 @@ focus_tree = {
 			}
 		}
 	}
-	#オーシャンルート
+	#Ocean route
 	focus = {
 		id = USA_AtlanticSupplyLine
 		icon = GFX_focus_AUS_courting_the_princess_of_industry
@@ -1104,7 +1104,7 @@ focus_tree = {
 			}
 		}
 	}
-	#南非#
+	#South Africa#
 	focus = {
 		id = USA_SouthAfricaDevelopment
 		icon = GFX_focus_AUS_raid_military_storages
@@ -1149,7 +1149,7 @@ focus_tree = {
 			}
 		}
 	}
-	#黄金海岸#
+	#Gold Coast#
 	focus = {
 		id = USA_WestAfricaDevelopment
 		icon = GFX_focus_generic_military_industry
@@ -1237,7 +1237,7 @@ focus_tree = {
 			}
 		}
 	}
-	#NATO非联军#
+	#NATO African Union forces#
 	focus = {
 		id = USA_NATO_Africa_JointForces
 		icon = GFX_focus_GER_demonstration_of_military_achievements
@@ -1271,7 +1271,7 @@ focus_tree = {
 			
 		}
 	}
-	#米州自由貿易条約
+	#Americas free trade treaty
 	focus = {
 		id = USA_AmericaFreeTradeTreaty
 		icon = GFX_focus_COG_the_ma_loango
@@ -1300,7 +1300,7 @@ focus_tree = {
 		}
 	}
 	
-	#中米プラン
+	#Central America plan
 	focus = {
 		id = USA_CentralAmericaDevelopment
 		icon = GFX_focus_CONGO_bakwanga_mine
@@ -1386,7 +1386,7 @@ focus_tree = {
 			}
 		}
 	}
-	#中米に投資
+	#Invest in Central America
 	focus = {
 		id = USA_InvestCentralAmerica
 		icon = GFX_focus_CONGO_gold_and_diamonds
@@ -1416,7 +1416,7 @@ focus_tree = {
 		}
 	}
 	
-	#南美计划#
+	#South America plan#
 	focus = {
 		id = USA_SouthAmericaDevelopment
 		icon = GFX_focus_DEN_civilian_preparations
@@ -1502,7 +1502,7 @@ focus_tree = {
 			}
 		}
 	}
-	#投资南美#
+	#Invest in South America#
 	focus = {
 		id = USA_InvestSouthAmerica
 		icon = GFX_focus_DEN_no_regulations
@@ -1532,7 +1532,7 @@ focus_tree = {
 		}
 	}
 	######################
-	#アジア太平洋戦略
+	#Asia-Pacific strategy
 	focus = {
 		id = USA_asia_pacific_strategy
 		icon = GFX_focus_jap_strike_south
@@ -1561,7 +1561,7 @@ focus_tree = {
 		}
 	
 	
-	#東京議定書
+	#Tokyo Protocol
 	focus = {
 		id = USA_tokyo_treaty
 		icon = GFX_focus_chi_collaboration_with_the_japanese
@@ -1600,7 +1600,7 @@ focus_tree = {
 		}
 	}
 	
-	#日米関係の修復
+	#Repairing Japan-US relations
 	focus = {
 		id = USA_repair_relation_with_japan
 		icon = GFX_focus_ETH_support_from_the_japanese_communists
@@ -1638,7 +1638,7 @@ focus_tree = {
 			
 		}
 	}
-	#日米協力
+	#Japan-US cooperation
 	focus = {
 		id = USA_cooperation_with_japan
 		icon = GFX_focus_jap_spiritual_mobilization
@@ -1684,7 +1684,7 @@ focus_tree = {
 		}
 	}
 	
-	#東南アジア共同投資
+	#Joint investment in Southeast Asia
 	focus = {
 		id = USA_joint_investment_in_geu
 		icon = GFX_goal_generic_intelligence_exchange
@@ -1746,7 +1746,7 @@ focus_tree = {
 		}
 	}
 	
-	#日本の協力者
+	#Japanese collaborators
 	focus = {
 		id = USA_cooperator_in_japan
 		icon = GFX_focus_eng_concessions_to_the_trade_unions
@@ -1778,7 +1778,7 @@ focus_tree = {
 		}
 	}
 	
-	#環太平洋同盟
+	#Pacific Rim alliance
 	focus = {
 		id = USA_alliance_across_the_sea
 		icon = GFX_focus_ETH_ecole_militaire_haile_selassie_1er
@@ -1875,7 +1875,7 @@ focus_tree = {
 	}
 
 	
-	#アジア太平洋拠点
+	#Asia-Pacific base
 	focus = {
 		id = USA_asia_pacific_base
 		icon = GFX_focus_FIN_finnish_federation_of_trade_unions
@@ -1981,7 +1981,7 @@ focus_tree = {
 		}
 	}
 
-	#東南アジアにおけるリーダーシップ
+	#Leadership in Southeast Asia
 	focus = {
 		id = USA_guide_geu
 		icon = GFX_focus_ARG_the_american_push
@@ -2031,7 +2031,7 @@ focus_tree = {
 		}
 	}
 	
-	#大東亜への影響
+	#Influence over the GEA
 	focus = {
 		id = USA_influence_geu
 		icon = GFX_focus_generic_annex_country_2
@@ -2083,7 +2083,7 @@ focus_tree = {
 	}
 }
 
-	#オーストラリアへの影響
+	#Influence over Australia
 	focus = {
 		id = USA_influence_ose
 		icon = GFX_focus_NZL_bob_semple_tank
@@ -2137,7 +2137,7 @@ focus_tree = {
 	}
 }
 		
-	#中国への影響
+	#Influence over China
 	focus = {
 		id = USA_influence_china
 		icon = GFX_focus_chi_cooperation_with_the_nationalists

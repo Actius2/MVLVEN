@@ -104,7 +104,7 @@ country_event = {
 
 
 
-#明星作戦
+#Operation Lucifer
 country_event = {
 	id = mvlv_jap.7
 	desc = mvlv_jap.7.d
@@ -117,7 +117,7 @@ country_event = {
 	}
 }
 
-#東京復興
+#Tokyo reconstruction
 country_event = {
 	id = mvlv_jap.8
 	desc = mvlv_jap.8.d
@@ -182,7 +182,7 @@ country_event = {
 	}
 }
 
-#日ソ相互協定（ソ連側）
+#Japan-Soviet mutual agreement (Soviet side)
 country_event = {
 	id = mvlv_jap.9
 	desc = mvlv_jap.9.d
@@ -228,7 +228,7 @@ country_event = {
 	}
 }
 
-#日ソ相互協定（日本側）
+#Japan-Soviet mutual agreement (Japanese side)
 country_event = {
 	id = mvlv_jap.10
 	desc = mvlv_jap.10.d
@@ -241,7 +241,7 @@ country_event = {
 	}
 }
 
-#日ソ相互協定（日本側）
+#Japan-Soviet mutual agreement (Japanese side)
 country_event = {
 	id = mvlv_jap.11
 	desc = mvlv_jap.11.d
@@ -274,7 +274,7 @@ country_event = {
 		}
 	}
 }
-#横浜に対するG弾の投下
+#G-bomb drop on Yokohama
 country_event = {
 	id = mvlv_jap.12
 	desc = mvlv_jap.12.d
@@ -356,7 +356,7 @@ country_event = {
 		name = mvlv_jap.13.a
 	}
 }
-#大東亜支援
+#Support for the GEA
 country_event = {
 	id = mvlv_jap.14
 	desc = mvlv_jap.14.d
@@ -383,7 +383,7 @@ country_event = {
 		JAP = { country_event = mvlv_jap.15 }
 	}
 }
-#返事
+#Reply
 country_event = {
 	id = mvlv_jap.15
 	desc = {
@@ -416,7 +416,7 @@ country_event = {
 	}
 }
 
-#欧州交流派遣
+#European exchange deployment
 country_event = {
 	id = mvlv_jap.16
 	desc = mvlv_jap.16.d
@@ -450,7 +450,7 @@ country_event = {
 	
 	
 }
-#返事
+#Reply
 country_event = {
 	id = mvlv_jap.17
 	desc = {
@@ -491,7 +491,7 @@ country_event = {
 	}
 }
 
-#帰郷
+#Homecoming
 country_event = {
 	id = mvlv_jap.18
 	desc = mvlv_jap.18.d
@@ -639,7 +639,7 @@ country_event = {
 	}
 }
 
-####以降不明
+####Unknown from here on
 #MVLV_US_refugees
 #MVLV_BETA_decisions
 
@@ -695,7 +695,7 @@ country_event = {
 	}
 }
 
-#G弾投下通知
+#G-bomb drop notification
 country_event = {
 	id = mvlv_jap.26
 	desc = mvlv_jap.26.d

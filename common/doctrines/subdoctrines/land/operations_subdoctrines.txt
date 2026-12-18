@@ -1,4 +1,4 @@
-#死守
+#Hold to the last
 absolute_defense_line = {
     track = operations
     name = SUBDOCTRINE_ABSOLUTE_DEFENSE_LINE
@@ -44,7 +44,7 @@ absolute_defense_line = {
         }
     }
 }
-#柔軟な運用
+#Flexible operations
 flexible_operation = {
     track = operations
     name = SUBDOCTRINE_FLEXIBLE_OPERATION
@@ -89,7 +89,7 @@ flexible_operation = {
         }
     }
 }
-#徹底指導
+#Thorough instruction
 thorough_guidance = {
     track = operations
     name = SUBDOCTRINE_THOROUGH_GUIDANCE
@@ -140,7 +140,7 @@ thorough_guidance = {
         }
     }
 }
-#包括支援
+#Comprehensive support
 comprehensive_support = {
     track = operations
     name = SUBDOCTRINE_COMPREHENSIVE_SUPPORT

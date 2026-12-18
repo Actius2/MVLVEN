@@ -7,7 +7,7 @@ state={
 			owner = H25
 			add_core_of = H25
 
-			#エヴェンスク陥落用
+			#For the fall of Evensk
 			add_claim_by = H26
 
 			buildings = {

@@ -12,7 +12,7 @@ state={
 			remove_core_of = H04
 
 			
-			#ブダペスト陥落用
+			#For the fall of Budapest
 			add_claim_by = H11
 		}
 		victory_points = {

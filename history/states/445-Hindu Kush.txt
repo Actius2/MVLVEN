@@ -10,7 +10,7 @@ state={
 			owner = H13
 			remove_core_of = H13
 
-			#マシュハド陥落用
+			#For the fall of Mashhad
 			add_claim_by = H02
 		}
 		victory_points = {

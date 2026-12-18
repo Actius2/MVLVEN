@@ -1,7 +1,7 @@
 characters = {
 
 	EEA_Melkel = {
-#ドローテ・ザウアー・メルケル
+#Dorothee Sauer Merkel
 		name = EEA_Melkel
 		
 		gender = female
@@ -43,7 +43,7 @@ characters = {
 	}
 
 	EEA_Gretel = {
-#グレーテル・イェッケルン
+#Gretel Jeckeln
 		name = EEA_Gretel
 		
 		gender = female
@@ -86,7 +86,7 @@ characters = {
 	}
 	
 	EEA_Annette = {
-#アネット・ホーゼンフェルト
+#Annette Hosenfeld
 		name = EEA_Annette
 		
 		gender = female
@@ -121,7 +121,7 @@ characters = {
 	}
 	
 	EEA_Zuzi = {
-#ズーズィ・ツァプ
+#Susi Zapp
 		name = EEA_Zuzi
 		
 		gender = female
@@ -153,7 +153,7 @@ characters = {
 	}
 	
 	EEA_Circe = {
-#キルケ・シュタインホフ
+#Kirke Steinhoff
 		name = EEA_Circe
 		
 		gender = female
@@ -200,7 +200,7 @@ characters = {
 	}
 	
 	EEA_Joachim = {
-#ヨアヒム・バルク
+#Joachim Balk
 		name = EEA_Joachim
 		
 		portraits = {
@@ -241,7 +241,7 @@ characters = {
 	}
 	
 	EEA_Lorelei = {
-#ローレライ・シュヴァルツ
+#Lorelei Schwarz
 		name = EEA_Lorelei
 		
 		gender = female
@@ -272,7 +272,7 @@ characters = {
 	}
 	
 	EEA_Anamaria = {
-#アナマリア・アントネスク（衛士1）
+#Anamaria Antonescu (Eishi 1)
 		name = EEA_Anamaria
 		
 		gender = female
@@ -302,7 +302,7 @@ characters = {
 	}
 	
 	EEA_Franko = {
-#フランコ・ヴェルサーチ（衛士3）
+#Franco Versace (Eishi 3)
 		name = EEA_Franko
 		
 
@@ -331,7 +331,7 @@ characters = {
 	}
 	
 	EEA_Graeme = {
-#グレアム・オースティン（衛士2）
+#Graham Austin (Eishi 2)
 		name = EEA_Graeme
 		
 

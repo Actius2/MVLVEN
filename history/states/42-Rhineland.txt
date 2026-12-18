@@ -16,7 +16,7 @@ state={
 		add_core_of = EUR
 
 
-		#リヨン陥落用
+		#For the fall of Lyon
 		add_claim_by = H12
 	
 

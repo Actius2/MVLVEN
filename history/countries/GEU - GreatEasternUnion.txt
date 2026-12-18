@@ -1,4 +1,4 @@
-﻿capital = 335 #首都
+﻿capital = 335 #Capital
 if = {
 	limit = {
 		has_dlc = "No Step Back"
@@ -23,7 +23,7 @@ if = {
 		MVLV_research_A6 = 1
 	}
 	create_equipment_variant = {
-		name = "F-4E（大東亜）"
+		name = "F-4E (GEA)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -41,7 +41,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-5（大東亜）"
+		name = "F-5 (GEA)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -59,7 +59,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-16（大東亜）"
+		name = "F-16 (GEA)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -76,7 +76,7 @@ if = {
 		icon = "GFX_F-16"
 	}
 	create_equipment_variant = {
-		name = "F-18（大東亜）"
+		name = "F-18 (GEA)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -94,7 +94,7 @@ if = {
 		icon = "GFX_F-18"
 	}
 	create_equipment_variant = {
-		name = "F-18EF（大東亜）"
+		name = "F-18EF (GEA)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -144,9 +144,9 @@ if = {
 	load_oob = "MVLV_ASA"
 	load_oob = "MVLV_paratrooper"
 
-	add_to_war = { targeted_alliance = UNI enemy = BET } #戦争状態を設定
+	add_to_war = { targeted_alliance = UNI enemy = BET } #Set war status
 	
-	set_technology = { #初期研究を定義
+	set_technology = { #Define starting research
 		infantry_weapons = 1
 		infantry_weapons1 = 1
 		Mvlv_tech_support_pack = 1
@@ -197,25 +197,25 @@ if = {
 		
 		MVLV_shell_tech = 1
 		
-		###陸军ドクトリン###
+		###Land doctrine###
 		
 		###TSF###
 		tech_special_forces = 1
 
 		
-		###军需・民需建築許可###
+		###Military and civilian construction permits###
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
 
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 
 	}
 	
 	
-	add_ideas = { #初期国家精神を定義
+	add_ideas = { #Define starting national spirits
 
 		mvlv_nuclear_winter
 		mvlv_prominence_problem
@@ -284,15 +284,15 @@ if = {
 	set_convoys = 1500
 	starting_train_buffer = 100
 }
-set_stability = 0.5 #初期安定度を定義
-set_war_support = 0.5 #初期戦争協力度を定義
+set_stability = 0.5 #Define starting stability
+set_war_support = 0.5 #Define starting war support
 
-set_research_slots = 3 #初期研究枠を定義
+set_research_slots = 3 #Define starting research slots
 
 army_experience = 80
 navy_experience = 100
 
-add_political_power = 0 #初期政治力を定義
+add_political_power = 0 #Define starting political power
 add_offsite_building = { type = arms_factory level = 5 } 
 add_offsite_building = { type = industrial_complex level = 5 } 
 add_offsite_building = { type = dockyard level = 5 } 
@@ -313,9 +313,9 @@ set_popularities = {
 	communism = 30
 }
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
-	name = "大東亜連合理事会"
+	name = "Greater East Asian Alliance Council"
 	desc = ""
 	picture = "GEL.dds"
 	expire = "2040.3.1"
@@ -325,7 +325,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "大東亜連合理事会"
+	name = "Greater East Asian Alliance Council"
 	desc = ""
 	picture = "GEL.dds"
 	expire = "2040.3.1"
@@ -336,7 +336,7 @@ create_country_leader = {
 
 
 create_country_leader = {
-	name = "大東亜連合理事会"
+	name = "Greater East Asian Alliance Council"
 	desc = ""
 	picture = "GEL.dds"
 	expire = "2040.3.1"
@@ -346,7 +346,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "大東亜連合理事会"
+	name = "Greater East Asian Alliance Council"
 	desc = ""
 	picture = "GEL.dds"
 	expire = "2040.3.1"
@@ -356,7 +356,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "大東亜連合理事会"
+	name = "Greater East Asian Alliance Council"
 	desc = ""
 	picture = "GEL.dds"
 	expire = "2040.3.1"
@@ -378,9 +378,9 @@ recruit_character = GEU_akaru
 
 
 
-###初期将军及び元帥を定義###
+###Define starting generals and field marshals###
 
-###初期提督を定義###
+###Define starting admirals###
 create_navy_leader = {
 	name = "Herbert Fitzherbert"
 	picture = "25.dds"

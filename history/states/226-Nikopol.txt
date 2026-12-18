@@ -15,7 +15,7 @@ state={
 			owner = H11
 			remove_core_of = H11
 
-			#ウラリスク陥落用
+			#For the fall of Uralsk
 			add_claim_by = H03
 		}
 		owner = SOV

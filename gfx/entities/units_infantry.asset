@@ -1,6 +1,6 @@
 
 
-##汎用
+##Generic
 entity = {
 	name = "infantry_entity"
 	pdxmesh = "Generic_infantry_riflemen_mesh"
@@ -175,7 +175,7 @@ entity = {
 	scale = 0.8
 }
 
-##機械化歩兵フレーム
+##Mechanized infantry frame
 entity = {
 	name = "geo_combined_mechanized_entity"
 	pdxmesh = "geo_motorized_frame_mesh"
@@ -194,7 +194,7 @@ entity = {
 	attach = { 	name = "infantry"			infantry = "infantry_entity" }
 }
 
-##国联军
+##UN forces
 ##IFV
 entity = {
 	clone = "geo_bmp2_entity"
@@ -202,7 +202,7 @@ entity = {
 	pdxmesh = "geo_ypr765_mesh"
 	scale = 1.4
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "UNI_vehicle_infantry_rifle_entity"
@@ -228,14 +228,14 @@ entity = {
 	clone = "UNI_infantry_entity"
 	name = "UNI_infantry_3_entity"
 }
-##アメリカ军
-##車両
+##US forces
+##Vehicles
 entity = {
 	clone = "geo_m113_entity"
 	name = "USA_mechanized_vehicle_entity"
 	pdxmesh = "geo_m113a3_mesh"
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "USA_vehicle_infantry_rifle_entity"
@@ -263,15 +263,15 @@ entity = {
 	name = "USA_infantry_3_entity"
 }
 
-##日本帝国军
-##車両
+##Imperial Japanese forces
+##Vehicles
 entity = {
 	clone = "geo_m113_entity"
 	name = "JAP_mechanized_vehicle_entity"
 	pdxmesh = "geo_type60_mesh"
 	scale = 0.5
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "JAP_vehicle_infantry_rifle_entity"
@@ -297,8 +297,8 @@ entity = {
 	clone = "JAP_infantry_2_entity"
 	name = "JAP_infantry_3_entity"
 }
-##ソ連军
-##車両
+##Soviet forces
+##Vehicles
 entity = {
 	name = "geo_bmp3_entity"
 	pdxmesh = "geo_bmp3_mesh"
@@ -338,7 +338,7 @@ entity = {
 	
 	scale = 1.2
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "SOV_vehicle_infantry_entity"
@@ -364,14 +364,14 @@ entity = {
 	clone = "SOV_infantry_entity"
 	name = "SOV_infantry_3_entity"
 }
-##欧州連合军
-##車両
+##EU forces
+##Vehicles
 entity = {
 	clone = "UNI_mechanized_vehicle_entity"
 	name = "BEL_mechanized_vehicle_entity"
 	pdxmesh = "geo_aifv_BEL_mesh"
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "EUR_vehicle_infantry_rifle_entity"
@@ -397,14 +397,14 @@ entity = {
 	clone = "EUR_infantry_2_entity"
 	name = "EUR_infantry_3_entity"
 }
-##アフリカ連合AFR
-##車両
+##African Union AFR
+##Vehicles
 entity = {
 	clone = "geo_bmp2_entity"
 	name = "AFR_mechanized_vehicle_entity"
 	pdxmesh = "geo_bmp2_desert_mesh"
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "AFR_vehicle_infantry_rifle_entity"
@@ -430,7 +430,7 @@ entity = {
 	clone = "AFR_infantry_2_entity"
 	name = "AFR_infantry_3_entity"
 }
-##東方連合
+##Eastern Alliance
 entity = { 
 	clone = "infantry_entity"
 	name = "EEA_vehicle_infantry_rifle_entity"
@@ -457,8 +457,8 @@ entity = {
 	name = "EEA_infantry_3_entity"
 }
 
-##オセアニア
-##車両
+##Oceania
+##Vehicles
 entity = {
 	clone = "geo_m113_entity"
 	name = "AST_mechanized_vehicle_entity"
@@ -468,7 +468,7 @@ entity = {
 		texture_anim_speed = 0.5
 	}
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "OSE_vehicle_infantry_rifle_entity"
@@ -495,7 +495,7 @@ entity = {
 	name = "OSE_infantry_3_entity"
 }
 
-##カナダ
+##Canada
 entity = { 
 	clone = "infantry_entity"
 	name = "CAN_vehicle_infantry_rifle_entity"
@@ -522,7 +522,7 @@ entity = {
 	name = "CAN_infantry_3_entity"
 }
 
-##中米
+##Central America
 entity = { 
 	clone = "infantry_entity"
 	name = "CEA_vehicle_infantry_rifle_entity"
@@ -545,15 +545,15 @@ entity = {
 	name = "CEA_infantry_3_entity"
 }
 
-##南米
-##車両
+##South America
+##Vehicles
 entity = {
 	clone = "geo_m113_entity"
 	name = "BRA_mechanized_vehicle_entity"
 	pdxmesh = "geo_m113a1_BRA_mesh"
 	scale = 1
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "BRA_vehicle_infantry_rifle_entity"
@@ -580,15 +580,15 @@ entity = {
 	name = "SOA_infantry_3_entity"
 }
 
-##大東亜連合军
-##車　両
+##GEA forces
+##Vehicles
 entity = {
 	clone = "geo_aifv_b_entity"
 	name = "SIN_mechanized_vehicle_entity"
 	pdxmesh = "geo_m113ultra_mesh"
 	scale = 0.8
 }
-##歩兵
+##Infantry
 entity = { 
 	clone = "infantry_entity"
 	name = "GEU_vehicle_infantry_rifle_entity"

@@ -1,7 +1,7 @@
 characters = {
 
 	UNI_Radabinod = {
-#パウル・ラダビノッド
+#Paul Radhabinod
 		name = UNI_Radabinod
 		
 		portraits = {
@@ -43,7 +43,7 @@ characters = {
 	}
 	
 	UNI_Michiru = {
-#伊隅・みちる
+#Isumi Michiru
 		name = UNI_Michiru
 		
 		gender = female
@@ -83,7 +83,7 @@ characters = {
 	}
 	
 	UNI_Mitsuki = {
-#速瀬・水月
+#Hayase Mitsuki
 		name = UNI_Mitsuki
 		
 		gender = female
@@ -122,7 +122,7 @@ characters = {
 	}
 	
 	UNI_Munakata = {
-#宗像・美冴
+#Munakata Misae
 		name = UNI_Munakata
 		
 		gender = female
@@ -159,7 +159,7 @@ characters = {
 	}
 	
 	UNI_Kazama = {
-#風間・祷子
+#Kazama Touko
 		name = UNI_Kazama 
 		
 		gender = female
@@ -194,7 +194,7 @@ characters = {
 	}
 	
 	UNI_Ace = {
-#アラン・エース
+#Alan Ace
 		name = UNI_Ace
 		
 		gender = female
@@ -236,7 +236,7 @@ characters = {
 	}
 	
 	UNI_Yuuko = {
-#香月・夕呼
+#Kouzuki Yuuko
 		name = UNI_Yuuko
 		
 		gender = female
@@ -282,7 +282,7 @@ characters = {
 	}
 	
 	UNI_Irina = {
-#イリーナ・ピアティフ
+#Irina Pyatif
 		name = UNI_Irina
 		
 		gender = female
@@ -316,7 +316,7 @@ characters = {
 	}
 	
 	UNI_Usui = {
-#碓氷 大尉
+#Captain Usui
 		name = UNI_Usui
 		
 		gender = female
@@ -364,7 +364,7 @@ characters = {
 	}
 	
 	UNI_Suzumiya = {
-#涼宮・遙
+#Suzumiya Haruka
 		name = UNI_Suzumiya
 		
 		gender = female
@@ -401,7 +401,7 @@ characters = {
 	}
 	
 	UNI_Akane = {
-#涼宮・茜
+#Suzumiya Akane
 		name = UNI_Akane
 		
 		gender = female
@@ -435,7 +435,7 @@ characters = {
 	}
 	
 	UNI_Kasiwagi = {
-#柏木・晴子
+#Kashiwagi Haruko
 		name = UNI_Kasiwagi
 		
 		gender = female
@@ -469,7 +469,7 @@ characters = {
 	}
 	
 	UNI_Rebecca = {
-#レベッカ・リント
+#Rebecca Lint
 		name = UNI_Rebecca
 		
 		gender = female
@@ -507,7 +507,7 @@ characters = {
 	}
 	
 	UNI_Hartwig = {
-#クラウス・ハルトウィック
+#Klaus Hartwig
 		name = UNI_Hartwig
 		
 		portraits = {
@@ -548,7 +548,7 @@ characters = {
 	}
 	
 	UNI_Olson = {
-#オルソン
+#Olson
 		name = UNI_Olson
 		
 		portraits = {
@@ -582,7 +582,7 @@ characters = {
 	}
 	
 	UNI_Marimo = {
-#神宮寺・まりも
+#Jinguuji Marimo
 		name = UNI_Marimo
 		
 		gender = female
@@ -634,7 +634,7 @@ characters = {
 	}
 	
 	UNI_Motoko = {
-#香月・モトコ
+#Kouzuki Motoko
 		name = UNI_Motoko
 		
 		gender = female
@@ -669,7 +669,7 @@ characters = {
 	}
 	
 	UNI_Henri = {
-#アンリ・ギーシェン
+#Henri Guichen
 		name = UNI_Henri
 		
 		portraits = {
@@ -706,7 +706,7 @@ characters = {
 	}
 	
 	UNI_Silver = {
-#白銀・武
+#Shirogane Takeru
 		name = UNI_Silver
 		
 		portraits = {
@@ -749,7 +749,7 @@ characters = {
 	}
 	
 	UNI_Meiya = {
-#御剣・冥夜
+#Mitsurugi Meiya
 		name = UNI_Meiya
 		
 		gender = female
@@ -793,7 +793,7 @@ characters = {
 	}
 	
 	UNI_Tizuru = {
-#榊・千鶴
+#Sakaki Chizuru
 		name = UNI_Tizuru
 		
 		gender = female
@@ -839,7 +839,7 @@ characters = {
 	}
 	
 	UNI_Miki = {
-#珠瀬・壬姫
+#Tamase Miki
 		name = UNI_Miki
 		
 		gender = female
@@ -882,7 +882,7 @@ characters = {
 	}
 	
 	UNI_Ayamine = {
-#彩峰・慧
+#Ayamine Kei
 		name = UNI_Ayamine
 		
 		gender = female
@@ -926,7 +926,7 @@ characters = {
 	}
 	
 	UNI_Mikoto = {
-#鎧・美琴
+#Yoroi Mikoto
 		name = UNI_Mikoto
 		
 		gender = female
@@ -977,7 +977,7 @@ characters = {
 	}
 	
 	UNI_00 = {
-#00ユニット
+#00 Unit
 		name = UNI_00
 		
 		gender = female
@@ -1021,7 +1021,7 @@ characters = {
 	
 	
 	UNI_Yuya = {
-#ユウヤ・ブリッジス（イベント）
+#Yuuya Bridges (event)
 		name = UNI_Yuya
 		
 		portraits = {
@@ -1069,7 +1069,7 @@ characters = {
 	}
 	
 	UNI_Inia = {
-#イーニア・シェスチナ
+#Inia Sestina
 		name = UNI_Inia
 		
 		gender = female
@@ -1114,7 +1114,7 @@ characters = {
 	}
 	
 	UNI_Latroi = {
-#フィカーツィア・ラトロワ
+#Fikatsia Latrova
 		name = UNI_Latroi
 		
 		gender = female
@@ -1162,7 +1162,7 @@ characters = {
 	}
 	
 	UNI_Sandark = {
-#イェージ・サンダーク
+#Jerzy Sandek
 		name = UNI_Sandark
 		
 		portraits = {
@@ -1204,7 +1204,7 @@ characters = {
 	}
 	
 	UNI_Yasiro = {
-#社・霞
+#Yashiro Kasumi
 		name = UNI_Yasiro
 		
 		gender = female
@@ -1243,7 +1243,7 @@ characters = {
 	
 	
 	UNI_Fisher = {
-#マーガレット・フィッシャー
+#Margaret Fisher
 		name = UNI_Fisher
 		
 		gender = female
@@ -1276,7 +1276,7 @@ characters = {
 	}
 	
 	UNI_Shannon = {
-#シャノン・アレクサンダー
+#Shannon Alexander
 		name = UNI_Shannon
 		
 		gender = female
@@ -1309,7 +1309,7 @@ characters = {
 	}
 	
 	UNI_Mizuno = {
-#水野・真弓
+#Mizuno Mayumi
 		name = UNI_Mizuno
 		
 		gender = female
@@ -1340,7 +1340,7 @@ characters = {
 	}
 	
 	UNI_Waka = {
-#若林・美緒
+#Wakabayashi Mio
 		name = UNI_Waka
 		
 		gender = female

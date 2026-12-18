@@ -13,8 +13,8 @@ focus_tree = {
 		y = 1000
 	}
 	reset_on_civilwar = no
-	# 工業ツリー
-	# 加强海峡防御
+	# Industry tree
+	# Strengthen the strait defenses
 	focus = {
 		id = CHI_idea_00
 		icon = GFX_goal_generic_construct_military
@@ -37,7 +37,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	# 为了夺回祖国
+	# To reclaim the homeland
 	focus = {
 		id = CHI_idea_01
 		icon = GFX_goal_generic_construct_mil_factory
@@ -58,7 +58,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	# 重新配置研究机构
+	# Reorganize research institutes
 	focus = {
 		id = CHI_idea_01_Ex1
 		icon = GFX_focus_research
@@ -276,7 +276,7 @@ focus_tree = {
 		}
 	}
 	#________________________________________________________
-	#政治ツリー 
+	#Political tree
 	focus = {
 		id = CHI_idea_11
 		icon = GFX_goal_generic_neutrality_focus
@@ -291,7 +291,7 @@ focus_tree = {
 		}
 	}
 	#________________________________________________________
-	#政治ツリー民主化ルート
+	#Political tree: democratization route
 	focus = {
 		id = CHI_idea_12_R1
 		icon = GFX_focus_generic_china1
@@ -402,7 +402,7 @@ focus_tree = {
 		}
 	}
 	#________________________________________________________
-	#政治ツリー統一ルート
+	#Political tree: unification route
 	focus = {
 		id = CHI_idea_12_S1
 		icon = GFX_focus_prc_social_democracy
@@ -542,7 +542,7 @@ focus_tree = {
 		}
 	}
 	#________________________________________________________
-	#政治ツリー共産ルート
+	#Political tree: communist route
 	focus = {
 		id = CHI_idea_12_L1
 		icon = GFX_focus_eng_concessions_to_the_trade_unions
@@ -900,7 +900,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#重新审视外交关系和抗BETA战略#
+	#Reassess diplomatic relations and anti-BETA strategy#
 	focus = {
 		id = CHI_ReviewDiploandWarStrat
 		icon = GFX_goal_generic_national_unity
@@ -914,7 +914,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#投资澳洲的难民工厂#
+	#Invest in Australian refugee factories#
 	focus = {
 		id = CHI_InvestAUSRefugeeFactory
 		icon = GFX_goal_generic_national_unity
@@ -939,7 +939,7 @@ focus_tree = {
 
 
 
-	#投资南美的难民工厂#
+	#Invest in South American refugee factories#
 	focus = {
 		id = CHI_InvestSouthAmericaFactory
 		icon = GFX_goal_generic_national_unity
@@ -960,7 +960,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#与日本军事合作#
+	#Military cooperation with Japan#
 	focus = {
 		id = CHI_MilitaryCoopWithJapan
 		icon = GFX_goal_generic_national_unity
@@ -983,7 +983,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#向大东亚派遣军事顾问#
+	#Send military advisers to the GEA#
 	focus = {
 		id = CHI_SendGEUAdvisors
 		icon = GFX_goal_generic_national_unity
@@ -1004,7 +1004,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#寻求苏联技术合作#
+	#Seek Soviet technical cooperation#
 	focus = {
 		id = CHI_UFC_USSR_TechCoop
 		icon = GFX_goal_generic_national_unity
@@ -1026,7 +1026,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#学习东欧整备技术#
+	#Learn Eastern European maintenance techniques#
 	focus = {
 		id = CHI_LearnFromEEA
 		icon = GFX_goal_generic_national_unity
@@ -1048,7 +1048,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#海峡两岸的雷霆#
+	#Thunder on both sides of the strait#
 	focus = {
 		id = CHI_ResultOfExternalTechAid
 		icon = GFX_goal_generic_national_unity
@@ -1069,7 +1069,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#向美国请求援助#
+	#Ask the United States for aid#
 	focus = {
 		id = CHI_DemandAidFromUS
 		icon = GFX_goal_generic_national_unity
@@ -1095,7 +1095,7 @@ focus_tree = {
 			factor = 1
 		}
 	}
-	#引进美国战术机制造商#
+	#Bring in American TSF manufacturers#
 	focus = {
 		id = CHI_AbsorbUSTSFTech
 		icon = GFX_goal_generic_national_unity

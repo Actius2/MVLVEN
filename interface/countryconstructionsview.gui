@@ -24,14 +24,14 @@ guiTypes = {
 			position = { x= 5 y = 37 }
 			Orientation = "UPPER_LEFT"
 		}
-		#建設の外枠
+		#Construction outer frame
 		iconType ={
 			name ="production_header_bg"
 			spriteType = "GFX_construction_header_bg"
 			position = { x= 10 y = 5 }
 			Orientation = "UPPER_LEFT"
 		}
-		#建設の文字
+		#Construction text
 		instantTextboxType = {
 			name = "construction_title"
 			position = { x = 45 y = 5 }
@@ -49,7 +49,7 @@ guiTypes = {
 			position = { x = 28 y = 26 }
 			size = { width = 100% height = 80% }
 			verticalScrollbar = "right_vertical_slider"
-			#民需工場数
+			#Civilian factory count
 			iconType = {
 				name = "civilian_factory_icon"
 				position = { x = -11 y = 29 }
@@ -242,7 +242,7 @@ guiTypes = {
 				name = "Background"
 				quadTextureSprite ="GFX_tiled_generic_overlay_bg1_small"
 			}
-			#消費財
+			#Consumer goods
 			gridBoxType = {
 				name = "item_grid"
 				position = { x = 1 y = 5 }

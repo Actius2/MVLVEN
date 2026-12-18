@@ -1,6 +1,6 @@
 characters = {
 	OSE_Hawrei = {
-#デイヴィッド・ハーレイ（ディアナ・ハーレイ）
+#David Harley (Diana Harley)
 		name = OSE_Hawrei
 		
 		gender = female
@@ -37,7 +37,7 @@ characters = {
 	}
 	
 	OSE_Megan = {
-#ミーガン・ノースコット（ジョン・ノースコット）
+#Megan Northcott (John Northcott)
 		name = OSE_Megan
 		
 		gender = female
@@ -84,7 +84,7 @@ characters = {
 	}
 	
 	OSE_Mervina = {
-#メルヴィナ アードバニー
+#Melvina Ardbunny
 		name = OSE_Mervina
 		
 		gender = female
@@ -116,7 +116,7 @@ characters = {
 	}
 	
 	OSE_Matty = {
-#マット・ホール（マリィ・ホール）
+#Matt Hall (Marie Hall)
 		name = OSE_Matty
 		
 		gender = female
@@ -156,7 +156,7 @@ characters = {
 	
 
 	OSE_Mateparae = {
-#ジェリー・マテパラエ	
+#Jerry Mateparae
 		name = OSE_Mateparae
 
 		gender = female
@@ -194,7 +194,7 @@ characters = {
 	}
 	
 	OSE_Odilette = {
-#オフィーリア・オディレット
+#Ophelia Odilette
 		name = OSE_Odilette
 		
 		gender = female
@@ -225,7 +225,7 @@ characters = {
 	}
 	
 	OSE_Isabella = {
-#イザベラ・グリーン
+#Isabella Green
 		name = OSE_Isabella
 		
 		gender = female
@@ -256,7 +256,7 @@ characters = {
 	}
 	
 	OSE_sirakawa = {
-#白川・美乃莉
+#Shirakawa Minori
 		name = OSE_sirakawa
 		
 		gender = female
@@ -286,7 +286,7 @@ characters = {
 	}
 	
 	OSE_Valentine = {
-#ヴァレンタイン
+#Valentine
 		name = OSE_Valentine
 		
 		gender = female
@@ -327,7 +327,7 @@ characters = {
 	}
 	
 	OSE_Giselle = {
-#ジゼル・アジャーニ
+#Giselle Adjani
 		name = OSE_Giselle
 		
 		gender = female
@@ -373,7 +373,7 @@ characters = {
 	}
 	
 	OSE_natary = {
-#ナタリー
+#Natalie
 		name = OSE_natary
 		
 		gender = female

@@ -183,63 +183,63 @@ entity = {
 	}
 }
 
-##2S19ムスタ
+##2S19 Msta
 entity = {
 	clone = "geo_m109_entity"
 	name = "SOV_artillery_entity"
 	pdxmesh = "geo_2s19_mesh"
 }
 
-##国联军
+##UN forces
 entity = {
 	clone = "geo_m109_entity"
 	name = "UNI_artillery_entity"
 }
 
-##アメリカ军
+##US forces
 entity = {
 	clone = "geo_m109_entity"
 	name = "USA_artillery_entity"
 }
 
-##日本帝国军
+##Imperial Japanese forces
 entity = {
 	clone = "geo_m109_entity"
 	name = "JAP_artillery_entity"
 }
 
-##欧州連合军
+##EU forces
 entity = {
 	clone = "geo_m109_entity"
 	name = "EUR_artillery_entity"
 }
 
-##アフリカ連合军
+##African Union forces
 entity = {
 	clone = "geo_m109_entity"
 	name = "AFR_artillery_entity"
 	pdxmesh = "geo_m109_desert_mesh"
 }
 
-##東方州連合军
+##Eastern Alliance forces
 entity = { 
 	clone = "geo_dana_entity"
 	name = "EEA_artillery_entity"
 }
 
-##オセアニア
+##Oceania
 entity = {
 	clone = "geo_m109_entity"
 	name = "OSE_artillery_entity"
 }
 
-##カナダ
+##Canada
 entity = {
 	clone = "geo_m109_entity"
 	name = "CAN_artillery_entity"
 }
 
-##カナダ
+##Canada
 entity = {
 	clone = "geo_m109_entity"
 	name = "GEU_artillery_entity"

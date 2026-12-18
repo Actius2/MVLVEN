@@ -13,7 +13,7 @@ focus_tree = {
 		y = 1000
 	}
 	reset_on_civilwar = no
-	#スエズ
+	#Suez
 	focus = {
 		id = AFR_SecureSuezFront
 		icon = GFX_goal_generic_fortify_city
@@ -34,7 +34,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		#指揮系統
+		#Chain of command
 		id = AFR_ConsolidateCommandingSequence
 		icon = GFX_goal_generic_improve_relations
 		
@@ -51,7 +51,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		#防衛網の評価
+		#Assessing the defense network
 		id = AFR_EvaluateDefenceLineCapabaility
 		icon = GFX_goal_generic_propaganda
 		
@@ -69,7 +69,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		#譲れぬ守り
+		#An unyielding defense
 		id = AFR_UnbreakableDefence
 		icon = GFX_goal_generic_position_armies
 		
@@ -88,7 +88,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 专注后方
+		# Focus on the rear
 		id = AFR_FocusOnHomefront
 		icon = GFX_goal_generic_construction
 		
@@ -116,7 +116,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 吸引投资
+		# Attract investment
 		id = AFR_AttractInvestment
 		icon = GFX_goal_generic_construct_civ_factory
 		
@@ -159,7 +159,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 资源开发
+		# Resource development
 		id = AFR_IncreaseResourcesProduction
 		icon = GFX_goal_generic_construction2
 		
@@ -204,7 +204,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 安全的大陆
+		# A safe continent
 		id = AFR_SafeContinent
 		icon = GFX_goal_generic_political_pressure
 		
@@ -235,7 +235,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 解除消费品配额限制
+		# Lift rationing of consumer goods
 		id = AFR_LiftConsumerGoodsLimitation
 		icon = GFX_goal_generic_consumer_goods
 		
@@ -275,7 +275,7 @@ focus_tree = {
 	}
 
 	focus = {
-		# 太空军计划
+		# Space force plan
 		id = AFR_FormOrbitalCorps
 		icon = GFX_goal_generic_territory_or_war
 		cost = 10
@@ -293,7 +293,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 重新定位非联作用
+		# Reposition the role of the African Union
 		id = AFR_Re_evaluateOurPosition
 		icon = GFX_goal_generic_construct_civ_factory
 		cost = 5
@@ -307,7 +307,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 安稳的后方
+		# A secure rear
 		id = AFR_SafeHomeFront
 		icon = GFX_goal_generic_construct_infrastructure
 		
@@ -348,7 +348,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 未雨绸缪
+		# Prepare for a rainy day
 		id = AFR_PrepareForAllPossibilities
 		icon = GFX_goal_rhineland
 		
@@ -377,7 +377,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 备用防线
+		# Reserve defensive line
 		id = AFR_SecondaryDefenceLine
 		icon = GFX_goal_generic_fortify_city
 		
@@ -435,7 +435,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 堡垒群战术
+		# Fortress cluster tactics
 		id = AFR_FortificationGroupTactics
 		icon = GFX_goal_generic_defence
 		
@@ -460,7 +460,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 请求军事援助
+		# Request military aid
 		id = AFR_RequestMilitaryAids
 		icon = GFX_goal_generic_positive_trade_relations
 		
@@ -483,7 +483,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 参与战术机开发
+		# Take part in TSF development
 		id = AFR_ParticipateInTSFDev
 		icon = GFX_goal_generic_scientific_exchange
 		
@@ -507,7 +507,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 本土战术机生产
+		# Domestic TSF production
 		id = AFR_LocalizeTSFProduction
 		icon = GFX_goal_generic_production
 		
@@ -532,7 +532,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 成熟的防御战理论
+		# Mature defensive warfare theory
 		id = AFR_SeasonedDefenceDoctrine
 		icon = GFX_goal_generic_military_sphere
 		
@@ -554,7 +554,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 反击的准备
+		# Preparing to counterattack
 		id = AFR_PrepareForCounterAttack
 		icon = GFX_goal_generic_small_arms
 		
@@ -574,7 +574,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 剑指安巴尔
+		# Sword pointed at Anbar
 		id = AFR_TargetH09
 		icon = GFX_goal_generic_major_war
 		
@@ -598,7 +598,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 北非沿岸防线
+		# North African coastal defense line
 		id = AFR_NorthAfricaCoastalDefence
 		icon = GFX_goal_generic_small_arms
 		cost = 10
@@ -662,7 +662,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 中东联军的经验
+		# Experience of the Middle East coalition
 		id = AFR_LessonsFromJihadUnionForce
 		icon = GFX_goal_generic_attack_allies
 		cost = 2
@@ -678,7 +678,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 行政系统改革
+		# Administrative reform
 		id = AFR_ReformAdministrativeSystem
 		icon = GFX_goal_generic_dangerous_deal
 		
@@ -694,7 +694,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 更加紧密的非洲联合
+		# A closer African union
 		id = AFR_aNewAfricaUnion
 		icon = GFX_goal_generic_national_unity
 		
@@ -711,7 +711,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 向欧联靠拢
+		# Move closer to the EU
 		id = AFR_IntimateEuropeanUnion
 		icon = GFX_goal_generic_major_alliance
 		
@@ -734,7 +734,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 自主的非洲
+		# An independent Africa
 		id = AFR_IndependentAfricaUnion
 		icon = GFX_goal_generic_demand_territory
 		
@@ -754,7 +754,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 资源换工业
+		# Resources for industry
 		id = AFR_ResourcesForIndustry
 		icon = GFX_goal_generic_oil_refinery
 		
@@ -796,7 +796,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 协防西西里
+		# Help defend Sicily
 		id = AFR_CoopDefenceSicily
 		icon = GFX_goal_generic_construct_civilian
 		
@@ -846,7 +846,7 @@ focus_tree = {
 			}
 			458 = {
 				create_unit = {
-					division = "name = \"欧州アフリカ派遣師団\" division_template = \"EU_TSF Division\" start_experience_factor = 0.1"
+					division = "name = \"EU Africa Expeditionary Division\" division_template = \"EU_TSF Division\" start_experience_factor = 0.1"
 					owner = ROOT
 					count = 4
 				}
@@ -860,7 +860,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 购买欧洲战术机
+		# Buy European TSFs
 		id = AFR_PurchaseEuroTSFs
 		icon = GFX_goal_molotov_ribbentrop_pact
 		
@@ -894,7 +894,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 寻求科研合作
+		# Seek research cooperation
 		id = AFR_SeekDevCoop
 		icon = GFX_focus_research
 		cost = 10
@@ -912,7 +912,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 为欧联提供消费品
+		# Supply consumer goods to the EU
 		id = AFR_ProvideConsumableForEU
 		icon = GFX_goal_generic_consumer_goods
 		cost = 5
@@ -931,7 +931,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 联合压制H12
+		# Jointly suppress H12
 		id = AFR_JointH12Suppression
 		icon = GFX_goal_generic_army_tanks
 		cost = 10
@@ -949,7 +949,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 与欧联的有限合作
+		# Limited cooperation with the EU
 		id = AFR_LimitedCoopWithEU
 		icon = GFX_goal_generic_construct_civ_factory
 		
@@ -986,7 +986,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 增加分担金
+		# Increase cost sharing
 		id = AFR_IncreaseOurShare
 		icon = GFX_goal_generic_improve_relations
 		
@@ -1008,7 +1008,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 与国联工业合作
+		# Industrial cooperation with the UN
 		id = AFR_WorkWithUNIndustries
 		icon = GFX_goal_generic_intelligence_exchange
 		
@@ -1037,7 +1037,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 加入国联项目
+		# Join UN projects
 		id = AFR_ParticipateInUNProject
 		icon = GFX_focus_research
 		cost = 5
@@ -1056,7 +1056,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# 收获
+		# Harvest
 		id = AFR_Rewards
 		icon = GFX_goal_generic_propaganda
 		cost = 10
@@ -1074,7 +1074,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 胜利的鼓舞
+		# Inspired by victory
 		id = AFR_VictoryInspiration
 		icon = GFX_focus_wonderweapons
 		cost = 20
@@ -1102,7 +1102,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 聘请美国军事顾问
+		# Hire American military advisers
 		id = AFR_EmployUSMilitaryAdvisors
 		icon = GFX_goal_generic_intelligence_exchange
 		relative_position_id = AFR_aNewAfricaUnion
@@ -1132,7 +1132,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# 扩大A-10采购
+		# Expand A-10 procurement
 		id = AFR_IncreaseWarthogImportAmount
 		icon = GFX_goal_generic_national_unity
 		relative_position_id = AFR_EmployUSMilitaryAdvisors
@@ -1169,7 +1169,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 加入NATO情报系统
+		# id = Join the NATO intelligence system
 		id = "AFR_JoinNATOIntelNetwork"
 		icon = GFX_goal_generic_dangerous_deal
 		relative_position_id = "AFR_IncreaseWarthogImportAmount"
@@ -1203,7 +1203,7 @@ focus_tree = {
 	}
 	
 	focus = {
-		# id = 接收NATO非联军
+		# id = Receive NATO African Union forces
 		id = "AFR_AcceptNATO_AfricaCoalitionForce"
 		icon = GFX_goal_tripartite_pact
 		relative_position_id = "AFR_JoinNATOIntelNetwork"
@@ -1260,7 +1260,7 @@ focus_tree = {
 			}
 			capital_scope = {
 				create_unit = {
-					division = "name = \"米国アフリカ派遣師団\" division_template = \"USA_TSF Division\" start_experience_factor = 0.5"
+					division = "name = \"US Africa Expeditionary Division\" division_template = \"USA_TSF Division\" start_experience_factor = 0.5"
 					owner = ROOT
 					count = 6
 				}

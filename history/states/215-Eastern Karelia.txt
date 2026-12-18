@@ -10,7 +10,7 @@ state={
 			owner = H04
 			remove_core_of = H04
 
-			#ロヴァニエミ陥落用
+			#For the fall of Rovaniemi
 			add_claim_by = H08
 		}
 		owner = SOV

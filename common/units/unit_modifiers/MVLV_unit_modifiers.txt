@@ -17,15 +17,15 @@ sub_unit_modifiers = {
 	modifier_army_sub_unit_MVLV_tsf_specialForces_battalion_defence_factor
 	modifier_army_sub_unit_MVLV_tsf_specialForces_battalion_speed_factor
 	
-	###戦闘ヘリ
+	###Attack helicopters
 	modifier_army_sub_unit_light_armor_attack_factor
 	modifier_army_sub_unit_light_armor_defence_factor
 	modifier_army_sub_unit_light_armor_speed_factor
-	###戦車師団
+	###Tank divisions
 	modifier_army_sub_unit_medium_armor_attack_factor
 	modifier_army_sub_unit_medium_armor_defence_factor
 	modifier_army_sub_unit_medium_armor_speed_factor
-	###諸兵科師団
+	###Combined arms divisions
 	modifier_army_sub_unit_MVLV_combined_arms_battalion_attack_factor
 	modifier_army_sub_unit_MVLV_combined_arms_battalion_defence_factor
 	# xg

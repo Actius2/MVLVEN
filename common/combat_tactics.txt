@@ -13,7 +13,7 @@ phases = {
 	invasion_war
 }
 
-#基本攻撃
+#Basic attack
 tactic_basic_attack = {
 	is_attacker = yes
 	trigger = {
@@ -36,7 +36,7 @@ tactic_basic_attack = {
 	countered_by = tactic_counterattack
 	attacker = 0.05
 }
-#基本防御
+#Basic defense
 tactic_basic_defend = {
 	is_attacker = no
 	trigger = {
@@ -57,7 +57,7 @@ tactic_basic_defend = {
 	picture = defend
 	defender = 0.05
 }
-#反撃(防御)
+#Counterattack (defense)
 tactic_counterattack = {
 	# counters basic attack, assault
 	is_attacker = no
@@ -84,7 +84,7 @@ tactic_counterattack = {
 	picture = counterattack
 	defender = 0.25
 }
-#強襲(攻撃)
+#Assault (attack)
 tactic_assault = {
 	is_attacker = yes
 	trigger = {
@@ -112,7 +112,7 @@ tactic_assault = {
 	phase = close_combat	#changes phase to close combat
 	attacker = 0.25	#attacker gets a bonus to doing damage
 }
-#包囲
+#Encirclement
 tactic_encirclement = {
 	is_attacker = yes
 	trigger = {
@@ -151,7 +151,7 @@ tactic_encirclement = {
 	defender = 0.05
 }
 
-#衝撃
+#Shock
 tactic_shock = {
 	#counters delay
 	is_attacker = yes
@@ -178,7 +178,7 @@ tactic_shock = {
 	countered_by = tactic_ambush
 	defender = -0.25
 }
-#突破
+#Breakthrough
 tactic_breakthrough = {
 	is_attacker = yes
 	trigger = {
@@ -206,7 +206,7 @@ tactic_breakthrough = {
 	attacker = 0.25
 	defender = -0.15
 }
-#執拗攻撃
+#Relentless attack
 tactic_relentless_assault = {
 	#Deep battle attacker tactic
 	is_attacker = yes
@@ -230,7 +230,7 @@ tactic_relentless_assault = {
 	attacker = 0.2
 	defender = 0.05
 }
-#想定外の一撃
+#Unexpected blow
 tactic_unexpected_thrust = {
 	#Mobile warfare attacker tactic
 	is_attacker = yes
@@ -269,7 +269,7 @@ tactic_cc_attack = {
 	attacker = 0.1	#attacker gets a bonus to doing damage
 	defender = 0.05
 }
-#近接防御
+#Close defense
 tactic_cc_defend = {
 	is_attacker = no
 	trigger = {
@@ -285,7 +285,7 @@ tactic_cc_defend = {
 	attacker = 0.05
 	defender = 0.1	#defender gets a bonus to doing damage
 }
-#強襲突撃
+#Assault charge
 tactic_cc_storm = {
 	is_attacker = yes
 	trigger = {
@@ -301,7 +301,7 @@ tactic_cc_storm = {
 	attacker = 0.2	#attacker gets a bonus to doing damage
 	defender = 0.2
 }
-#重心防御
+#Center-of-gravity defense
 tactic_cc_local_strong_point = {
 	is_attacker = no
 	trigger = {
@@ -316,7 +316,7 @@ tactic_cc_local_strong_point = {
 	picture = cc_local_strong_point
 	attacker = -0.2	#attacker gets a penalty to doing damage
 }
-#撤退攻撃
+#Withdrawal attack
 tactic_tw_attack = {
 	is_attacker = yes
 	trigger = {
@@ -332,7 +332,7 @@ tactic_tw_attack = {
 	attacker = -0.25
 	defender = -0.1
 }
-#撤退防御
+#Withdrawal defense
 tactic_tw_defend = {
 	is_attacker = no
 	trigger = {
@@ -348,7 +348,7 @@ tactic_tw_defend = {
 	attacker = -0.3
 	defender = -0.05
 }
-#追撃
+#Pursuit
 tactic_tw_chase = {
 	is_attacker = yes
 	trigger = {
@@ -364,7 +364,7 @@ tactic_tw_chase = {
 	attacker = -0.15
 	defender = -0.05
 }
-#捕捉
+#Capture
 tactic_tw_intercept = {
 	is_attacker = yes
 	trigger = {
@@ -381,7 +381,7 @@ tactic_tw_intercept = {
 	defender = -0.1
 }
 
-#基本ハイヴ攻撃
+#Basic hive attack
 tactic_hive_attack = {
 	is_attacker = yes
 	trigger = {
@@ -403,7 +403,7 @@ tactic_hive_attack = {
 	phase = hive_war
 	attacker = 0.05
 }
-#基本ハイヴ防御
+#Basic hive defense
 tactic_hive_defend = {
 	is_attacker = no
 	trigger = {
@@ -424,7 +424,7 @@ tactic_hive_defend = {
 	defender = 0.05
 }
 
-#基本ハイヴ内攻撃
+#Basic attack inside the hive
 tactic_hive_in_attack = {
 	is_attacker = yes
 	trigger = {
@@ -444,7 +444,7 @@ tactic_hive_in_attack = {
 	phase = hive_in_war
 	attacker = 0.05
 }
-#基本ハイヴ内防御
+#Basic defense inside the hive
 tactic_hive_in_defend = {
 	is_attacker = no
 	trigger = {
@@ -464,7 +464,7 @@ tactic_hive_in_defend = {
 	defender = 0.05
 }
 #___
-#ハイヴ外攻撃
+#Attack outside the hive
 tactic_hv_attack = {
 	is_attacker = yes
 	trigger = {
@@ -479,7 +479,7 @@ tactic_hv_attack = {
 	display_phase = hive_war
 	attacker = 0.05
 }
-#ハイヴ外防御
+#Defense outside the hive
 tactic_hv_defend = {
 	is_attacker = no
 	trigger = {
@@ -494,7 +494,7 @@ tactic_hv_defend = {
 	display_phase = hive_war
 	defender = 0.05
 }
-#ハイヴ内攻撃
+#Attack inside the hive
 tactic_hvin_attack = {
 	is_attacker = yes
 	trigger = {
@@ -509,7 +509,7 @@ tactic_hvin_attack = {
 	display_phase = hive_in_war
 	attacker = 0.05
 }
-#ハイヴ内防御
+#Defense inside the hive
 tactic_hvin_defend = {
 	is_attacker = no
 	trigger = {
@@ -527,7 +527,7 @@ tactic_hvin_defend = {
 
 
 #__Human_____________________
-#軌道降下
+#Orbital drop
 tactic_human_diver_attack  = {
 	trigger = {
 		is_attacker = yes
@@ -590,7 +590,7 @@ tactic_human_hv_diver_attack  = {
 	attacker = 0.3
 	attacker_movement_speed = 0.3
 }
-#降下兵団の増援
+#Diver corps reinforcements
 tactic_human_hv_in_diver_attack  = {
 	trigger = {
 		is_attacker = yes
@@ -673,7 +673,7 @@ tactic_human_hv_diver_defend  = {
 	defender = 0.3
 
 }
-#降下兵団の増援
+#Diver corps reinforcements
 tactic_human_hv_in_diver_defend  = {
 	trigger = {
 		is_attacker = no
@@ -695,7 +695,7 @@ tactic_human_hv_in_diver_defend  = {
 	defender = 0.2
 }
 #_______________________________________
-#ハイヴ攻略戦
+#Hive assault
 tactic_human_hv_attack = {
 	is_attacker = yes
 	trigger = {
@@ -711,7 +711,7 @@ tactic_human_hv_attack = {
 	attacker = -0.05
 	defender = 0.05
 }
-#ハイヴ防衛戦
+#Hive defense
 tactic_human_hv_defend = {
 	is_attacker = no
 	trigger = {
@@ -726,7 +726,7 @@ tactic_human_hv_defend = {
 	display_phase = hive_war
 	defender = -0.05
 }
-#水陸連携ハイヴ攻略
+#Combined amphibious hive assault
 tactic_human_hv_navy_attack = {
 	is_attacker = yes
 	trigger = {
@@ -746,7 +746,7 @@ tactic_human_hv_navy_attack = {
 	attacker = 0.15
 	defender = -0.1
 }
-#門へ侵攻
+#Advance on the gate
 tactic_human_hv_gate_attack = {
 	is_attacker = yes
 	trigger = {
@@ -763,7 +763,7 @@ tactic_human_hv_gate_attack = {
 	defender = 0.05
 	attacker_movement_speed = 0.1
 }
-#一時後退
+#Temporary fallback
 tactic_human_hv_withdrawal_attack = {
 	is_attacker = yes
 	trigger = {
@@ -780,7 +780,7 @@ tactic_human_hv_withdrawal_attack = {
 	defender = -0.2
 	attacker_movement_speed = -0.6
 }
-#近接突撃
+#Close assault
 tactic_human_hv_combat_assault = {
 	is_attacker = yes
 	trigger = {
@@ -798,7 +798,7 @@ tactic_human_hv_combat_assault = {
 	defender = -0.05
 	attacker_movement_speed = 0.3
 }
-#火力を投射
+#Project firepower
 tactic_human_hv_arty_attack = {
 	is_attacker = yes
 	trigger = {
@@ -816,7 +816,7 @@ tactic_human_hv_arty_attack = {
 	attacker = 0.15
 	attacker_movement_speed = -0.4
 }
-#入念な火力投射
+#Careful fire projection
 tactic_human_hv_barrage_attack = {
 	is_attacker = yes
 	trigger = {
@@ -835,7 +835,7 @@ tactic_human_hv_barrage_attack = {
 	attacker_movement_speed = -0.6
 }
 
-#門を確保
+#Secure the gate
 tactic_human_hv_gate_secure = {
 	is_attacker = yes
 	trigger = {
@@ -854,7 +854,7 @@ tactic_human_hv_gate_secure = {
 }
 
 #-----------------------------
-#ハイヴ内攻略戦
+#Battle inside the hive
 tactic_human_hvin_attack = {
 	is_attacker = yes
 	trigger = {
@@ -871,7 +871,7 @@ tactic_human_hvin_attack = {
 	defender = 0.05
 	attacker_movement_speed = -0.2
 }
-#ハイヴ内防衛線
+#Defensive line inside the hive
 tactic_human_hvin_defend = {
 	is_attacker = no
 	trigger = {
@@ -887,7 +887,7 @@ tactic_human_hvin_defend = {
 	defender = -0.05
 	attacker_movement_speed = 0.2
 }
-#ハイヴ内から撤退
+#Withdraw from inside the hive
 tactic_human_hvin_withdrawal = {
 	is_attacker = yes
 	trigger = {
@@ -905,7 +905,7 @@ tactic_human_hvin_withdrawal = {
 	defender = -0.20
 	attacker_movement_speed = -0.9
 }
-#前進
+#Advance
 tactic_human_hvin_move = {
 	is_attacker = yes
 	trigger = {
@@ -922,7 +922,7 @@ tactic_human_hvin_move = {
 	defender = 0.05
 	attacker_movement_speed = 0.1
 }
-#侵攻路を掃討
+#Clear the invasion route
 tactic_human_hvin_fire = {
 	is_attacker = yes
 	trigger = {
@@ -939,7 +939,7 @@ tactic_human_hvin_fire = {
 	defender = 0.05
 	attacker_movement_speed = -0.4
 }
-#強行突破
+#Forced breakthrough
 tactic_human_hvin_assault = {
 	is_attacker = yes
 	trigger = {
@@ -956,7 +956,7 @@ tactic_human_hvin_assault = {
 	defender = 0.15
 	attacker_movement_speed = 0.3
 }
-#警戒進撃
+#Cautious advance
 tactic_human_hvin_caution = {
 	is_attacker = yes
 	trigger = {
@@ -973,7 +973,7 @@ tactic_human_hvin_caution = {
 	defender = -0.15
 	attacker_movement_speed = -0.3
 }
-#ハイヴ内密集近接戦
+#Dense close combat inside the hive
 tactic_human_hvin_combat_assault = {
 	is_attacker = yes
 	trigger = {
@@ -991,7 +991,7 @@ tactic_human_hvin_combat_assault = {
 	attacker_movement_speed = 0.3
 }
 
-#ハイヴ内遅滞
+#Delaying action inside the hive
 tactic_human_hvin_delay = {
 	is_attacker = no
 	trigger = {
@@ -1008,7 +1008,7 @@ tactic_human_hvin_delay = {
 	defender = -0.10
 	attacker_movement_speed = -0.2
 }
-#ハイヴ内反攻
+#Counteroffensive inside the hive
 tactic_human_hvin_counterattack = {
 	is_attacker = no
 	trigger = {
@@ -1024,7 +1024,7 @@ tactic_human_hvin_counterattack = {
 	attacker = 0.10
 	defender = 0.05
 }
-#ハイヴ内近接遅滞戦
+#Close delaying battle inside the hive
 tactic_human_hvin_combat_defence = {
 	is_attacker = no
 	trigger = {
@@ -1043,7 +1043,7 @@ tactic_human_hvin_combat_defence = {
 }
 
 #________BETA____________
-#奪還行動
+#Recapture operation
 
 tactic_beta_hv_attack = {
 	is_attacker = yes
@@ -1062,7 +1062,7 @@ tactic_beta_hv_attack = {
 	defender = -0.30
 	attacker_movement_speed = 0.5
 }
-#防衛行動
+#Defensive operation
 tactic_beta_hv_defend = {
 	is_attacker = no
 	trigger = {
@@ -1079,7 +1079,7 @@ tactic_beta_hv_defend = {
 }
 
 
-#門からの増援
+#Reinforcements from the gate
 tactic_beta_hv_reinforcements = {
 	is_attacker = no
 	trigger = {
@@ -1099,7 +1099,7 @@ tactic_beta_hv_reinforcements = {
 	defender = 0.05
 }
 
-#偽装門からの奇襲
+#Ambush from a disguised gate
 tactic_beta_hv_ambush_gate_attack = {
 	is_attacker = no
 	trigger = {
@@ -1117,7 +1117,7 @@ tactic_beta_hv_ambush_gate_attack = {
 	attacker = -0.20
 	defender = 0.4
 }
-#BETAの逆攻勢
+#BETA counteroffensive
 tactic_beta_hv_counterattack = {
 	is_attacker = no
 	trigger = {
@@ -1134,7 +1134,7 @@ tactic_beta_hv_counterattack = {
 	attacker = -0.05
 	defender = 0.35
 }
-#大規模な逆攻勢
+#Large-scale counteroffensive
 tactic_beta_hv_High_counterattack = {
 	is_attacker = no
 	trigger = {
@@ -1154,7 +1154,7 @@ tactic_beta_hv_High_counterattack = {
 
 
 #---------------------------------------
-#ハイヴ内防衛行動
+#Defensive operation inside the hive
 tactic_beta_hvin_defend = {
 	is_attacker = no
 	trigger = {
@@ -1170,7 +1170,7 @@ tactic_beta_hvin_defend = {
 	attacker = -0.20
 	defender = 0.3
 }
-#偽装横坑からの出現
+#Emergence from a disguised side drift
 tactic_beta_hvin_ambush_defend = {
 	is_attacker = no
 	trigger = {
@@ -1188,7 +1188,7 @@ tactic_beta_hvin_ambush_defend = {
 	attacker = -0.30
 	defender = 0.4
 }
-#補給路の寸断
+#Cutting the supply line
 tactic_beta_hvin_cutoff = {
 	is_attacker = no
 	trigger = {
@@ -1204,7 +1204,7 @@ tactic_beta_hvin_cutoff = {
 	attacker = -0.3
 	defender = 0.25
 }
-#ハイヴ内増援
+#Reinforcements inside the hive
 tactic_beta_hvin_reinforcements_defend = {
 	is_attacker = no
 	trigger = {
@@ -1222,7 +1222,7 @@ tactic_beta_hvin_reinforcements_defend = {
 	attacker = -0.50
 	defender = 0.1
 }
-#偽装縦坑からの崩落
+#Collapse from a disguised shaft
 tactic_beta_hvin_ambush_drift = {
 	is_attacker = no
 	trigger = {
@@ -1242,7 +1242,7 @@ tactic_beta_hvin_ambush_drift = {
 	defender = 0.5
 }
 
-#ハイヴ内奪還行動
+#Recapture operation inside the hive
 tactic_beta_hvin_attack = {
 	is_attacker = yes
 	trigger = {
@@ -1259,7 +1259,7 @@ tactic_beta_hvin_attack = {
 	defender = -0.2
 	attacker_movement_speed = 0.5
 }
-#ハイヴへの増援
+#Reinforcements to the hive
 tactic_beta_hvin_reinforcements = {
 	is_attacker = no
 	trigger = {
@@ -1278,7 +1278,7 @@ tactic_beta_hvin_reinforcements = {
 	defender = 0.05
 	attacker_movement_speed = 0.8
 }
-#大規模な奪還行動
+#Large-scale recapture operation
 tactic_beta_hvin_high_attack = {
 	is_attacker = yes
 	trigger = {
@@ -1296,7 +1296,7 @@ tactic_beta_hvin_high_attack = {
 	defender = -0.25
 	attacker_movement_speed = 0.5
 }
-#ハイヴ内包囲行動
+#Encirclement inside the hive
 tactic_beta_hvin_encirclement = {
 	is_attacker = yes
 	trigger = {
@@ -1315,7 +1315,7 @@ tactic_beta_hvin_encirclement = {
 	defender = -0.4
 	attacker_movement_speed = 0.2
 }
-#発狂的噴出
+#Frenzied eruption
 tactic_beta_hvin_gushing = {
 	is_attacker = yes
 	trigger = {
@@ -1336,8 +1336,8 @@ tactic_beta_hvin_gushing = {
 
 
 
-#BETA接近戦
-#不意の反撃
+#BETA close combat
+#Sudden counterattack
 tactic_cc_bt_suddenAttack = {
 	is_attacker = no
 	trigger = {
@@ -1354,7 +1354,7 @@ tactic_cc_bt_suddenAttack = {
 	attacker = -0.3
 	defender = 0.20
 }
-#突出点への殺到
+#Swarming the salient
 tactic_cc_bt_RushingToPoint = {
 	is_attacker = no
 	trigger = {
@@ -1372,7 +1372,7 @@ tactic_cc_bt_RushingToPoint = {
 	attacker = -0.20
 	defender = 0.15
 }
-#近接迎撃
+#Close interception
 tactic_cc_bt_Interception = {
 	is_attacker = no
 	trigger = {
@@ -1389,7 +1389,7 @@ tactic_cc_bt_Interception = {
 	attacker = -0.40
 	defender = 0.10
 }
-#波状攻撃
+#Wave attack
 tactic_cc_bt_WaveAttack = {
 	is_attacker = yes
 	trigger = {
@@ -1407,7 +1407,7 @@ tactic_cc_bt_WaveAttack = {
 	attacker = 0.30
 	defender = 0.10
 }
-#局所的突破
+#Local breakthrough
 tactic_cc_bt_LocalBreakthrough = {
 	is_attacker = yes
 	trigger = {
@@ -1424,8 +1424,8 @@ tactic_cc_bt_LocalBreakthrough = {
 	attacker = 0.35
 }
 
-#撤退戦強制終了保険
-#増援
+#Safety net to force-end a withdrawal battle
+#Reinforcements
 tactic_tw_bt_Reinforce = {
 	is_attacker = no
 	trigger = {
@@ -1443,8 +1443,8 @@ tactic_tw_bt_Reinforce = {
 	defender = -0.1
 }
 
-#通常戦術
-#突撃級突撃
+#Standard tactics
+#Destroyer class charge
 tactic_bt_DestroyerAttack = {
 	is_attacker = yes
 	trigger = {
@@ -1470,7 +1470,7 @@ tactic_bt_DestroyerAttack = {
 	defender = -0.15
 }
 
-#大規模な攻勢
+#Large-scale offensive
 tactic_bt_LargeOffensive = {
 	is_attacker = yes
 	trigger = {
@@ -1496,7 +1496,7 @@ tactic_bt_LargeOffensive = {
 	attacker = 0.20
 }
 
-#散発的な攻勢
+#Sporadic offensive
 tactic_bt_SporadicOffensive = {
 	is_attacker = yes
 	trigger = {
@@ -1521,7 +1521,7 @@ tactic_bt_SporadicOffensive = {
 	defender = -0.2
 }
 
-#破砕
+#Crush
 tactic_bt_CrushingCounter = {
 	is_attacker = no
 	trigger = {
@@ -1543,7 +1543,7 @@ tactic_bt_CrushingCounter = {
 	defender = 0.4
 }
 
-#大規模な反攻
+#Large-scale counteroffensive
 tactic_bt_LargeCounter = {
 	is_attacker = no
 	trigger = {
@@ -1568,7 +1568,7 @@ tactic_bt_LargeCounter = {
 	defender = 0.20
 }
 
-#散発的な反攻
+#Sporadic counteroffensive
 tactic_bt_SporadicCounter = {
 	is_attacker = no
 	trigger = {
@@ -1594,7 +1594,7 @@ tactic_bt_SporadicCounter = {
 
 
 
-#地下からの強襲
+#Assault from underground
 tactic_bt_underground_assault = {
 	is_attacker = yes
 	trigger = {
@@ -1622,7 +1622,7 @@ tactic_bt_underground_assault = {
 	attacker_movement_speed = 0.5
 }
 
-#地下からの奇襲
+#Ambush from underground
 tactic_bt_underground_Surprise = {
 	is_attacker = no
 	trigger = {
@@ -1650,7 +1650,7 @@ tactic_bt_underground_Surprise = {
 }
 
 ##----------------------------------
-#基本上陸攻撃
+#Basic landing attack
 tactic_df_amphibiousAttack = {
 	is_attacker = yes
 	trigger = {
@@ -1680,7 +1680,7 @@ tactic_df_amphibiousAttack = {
 	defender = -0.2
 }
 
-#基本上陸防衛
+#Basic landing defense
 tactic_df_amphibiousDefence = {
 	is_attacker = no
 	trigger = {
@@ -1709,7 +1709,7 @@ tactic_df_amphibiousDefence = {
 	attacker = -0.10
 	defender = -0.2
 }
-#BETA上陸行動
+#BETA landing operation
 tactic_bt_amphibiousInvasion = {
 	is_attacker = yes
 	trigger = {
@@ -1739,7 +1739,7 @@ tactic_bt_amphibiousInvasion = {
 	defender = -0.2
 }
 
-#BETA上陸侵攻
+#BETA landing invasion
 tactic_ab_bt_attack = {
 	is_attacker = yes
 	trigger = {
@@ -1757,7 +1757,7 @@ tactic_ab_bt_attack = {
 	defender = -0.2
 }
 
-#大規模な上陸行動
+#Large-scale landing operation
 tactic_ab_bt_LargeOffensive = {
 	is_attacker = yes
 	trigger = {
@@ -1778,7 +1778,7 @@ tactic_ab_bt_LargeOffensive = {
 	attacker = 0.3
 }
 
-#散発的な上陸行動
+#Sporadic landing operation
 tactic_ab_bt_SporadicOffensive = {
 	is_attacker = yes
 	trigger = {
@@ -1798,7 +1798,7 @@ tactic_ab_bt_SporadicOffensive = {
 	defender = -0.4
 }
 
-#BETA上陸
+#BETA landing
 tactic_ab_bt_Invasion = {
 	is_attacker = yes
 	trigger = {
@@ -1815,7 +1815,7 @@ tactic_ab_bt_Invasion = {
 	phase = invasion_war
 	attacker = 0.1
 }
-#想定外の上陸
+#Unexpected landing
 tactic_ab_bt_surpriseInvasion = {
 	is_attacker = yes
 	trigger = {
@@ -1833,7 +1833,7 @@ tactic_ab_bt_surpriseInvasion = {
 	attacker = 0.3
 	defender = -0.1
 }
-#上陸侵攻
+#Landing invasion
 tactic_iv_bt_attack = {
 	is_attacker = yes
 	trigger = {
@@ -1850,7 +1850,7 @@ tactic_iv_bt_attack = {
 	attacker = 0.3
 }
 
-#大規模な上陸侵攻
+#Large-scale landing invasion
 tactic_iv_bt_LargeOffensive = {
 	is_attacker = yes
 	trigger = {
@@ -1871,7 +1871,7 @@ tactic_iv_bt_LargeOffensive = {
 	defender = 0.2
 }
 
-#奇襲的な上陸侵攻
+#Surprise landing invasion
 tactic_iv_bt_surpriseOffensive = {
 	is_attacker = yes
 	trigger = {
@@ -1890,7 +1890,7 @@ tactic_iv_bt_surpriseOffensive = {
 	defender = -0.1
 }
 
-#散発的な上陸侵攻
+#Sporadic landing invasion
 tactic_iv_bt_SporadicOffensive = {
 	is_attacker = yes
 	trigger = {
@@ -1912,7 +1912,7 @@ tactic_iv_bt_SporadicOffensive = {
 }
 
 
-#対上陸行動
+#Anti-landing operation
 tactic_bt_amphibiousDefence = {
 	is_attacker = no
 	trigger = {
@@ -1940,7 +1940,7 @@ tactic_bt_amphibiousDefence = {
 	phase = amphibious_war
 	defender = 0.1
 }
-#BETA上陸侵攻
+#BETA landing invasion
 tactic_ab_bt_deffence = {
 	is_attacker = no
 	trigger = {
@@ -1956,7 +1956,7 @@ tactic_ab_bt_deffence = {
 	display_phase = amphibious_war
 	defender = 0.1
 }
-#大規模な対上陸行動
+#Large-scale anti-landing operation
 tactic_ab_bt_LargeDeffencive = {
 	is_attacker = no
 	trigger = {
@@ -1974,7 +1974,7 @@ tactic_ab_bt_LargeDeffencive = {
 	combat_width = 0.50
 	defender = 0.25
 }
-#水際逆襲
+#Counterattack at the water's edge
 tactic_iv_bt_counter = {
 	is_attacker = no
 	trigger = {
@@ -1990,7 +1990,7 @@ tactic_iv_bt_counter = {
 	attacker = 0.1
 	defender = 0.20
 }
-#大規模な水際逆襲
+#Large-scale counterattack at the water's edge
 tactic_iv_bt_LargeCounter = {
 	is_attacker = no
 	trigger = {
@@ -2010,7 +2010,7 @@ tactic_iv_bt_LargeCounter = {
 	defender = 0.4
 }
 
-#対上陸包囲
+#Anti-landing encirclement
 tactic_iv_bt_encirclement = {
 	is_attacker = no
 	trigger = {
@@ -2031,7 +2031,7 @@ tactic_iv_bt_encirclement = {
 	defender = 0.4
 }
 
-#対上陸増援
+#Anti-landing reinforcements
 tactic_iv_bt_SporadicDeffence = {
 	is_attacker = no
 	trigger = {
@@ -2054,7 +2054,7 @@ tactic_iv_bt_SporadicDeffence = {
 
 ####----------------------------
 
-#人類上陸戦
+#Human landing battle
 tactic_hm_amphibiousInvasion = {
 	is_attacker = yes
 	trigger = {
@@ -2083,7 +2083,7 @@ tactic_hm_amphibiousInvasion = {
 	attacker = 0.1
 }
 
-#陽陸攻撃
+#Feint landing attack
 tactic_ab_hm_attack = {
 	is_attacker = yes
 	trigger = {
@@ -2099,7 +2099,7 @@ tactic_ab_hm_attack = {
 	display_phase = amphibious_war
 	attacker = 0.1
 }
-#追加部隊の揚陸
+#Landing additional troops
 tactic_ab_hm_Reinforcements = {
 	is_attacker = yes
 	trigger = {
@@ -2118,7 +2118,7 @@ tactic_ab_hm_Reinforcements = {
 	attacker = 0.15
 	defender = -0.05
 }
-#計画的な上陸
+#Planned landing
 tactic_ab_hm_planedAttack = {
 	is_attacker = yes
 	trigger = {
@@ -2136,7 +2136,7 @@ tactic_ab_hm_planedAttack = {
 	attacker = 0.20
 }
 
-#水陸連携上陸
+#Combined amphibious landing
 tactic_ab_hm_navyAttack = {
 	is_attacker = yes
 	trigger = {
@@ -2156,7 +2156,7 @@ tactic_ab_hm_navyAttack = {
 	attacker = 0.20
 	defender = -0.15
 }
-#陽陸地点の確保
+#Secure the feint landing point
 tactic_ab_hm_SecuringSpot = {
 	is_attacker = yes
 	trigger = {
@@ -2172,7 +2172,7 @@ tactic_ab_hm_SecuringSpot = {
 	phase = invasion_war
 	attacker = 0.20
 }
-#陽陸地域の拡大
+#Expand the feint landing zone
 tactic_iv_hm_attack = {
 	is_attacker = yes
 	trigger = {
@@ -2189,7 +2189,7 @@ tactic_iv_hm_attack = {
 	defender = 0.10
 }
 
-#陽陸地域の防衛
+#Defend the feint landing zone
 tactic_iv_hm_maintain = {
 	is_attacker = yes
 	trigger = {
@@ -2206,7 +2206,7 @@ tactic_iv_hm_maintain = {
 	defender = -0.10
 }
 
-#陽陸地点を固守
+#Hold the feint landing point
 tactic_iv_hm_clinging = {
 	is_attacker = yes
 	trigger = {
@@ -2223,7 +2223,7 @@ tactic_iv_hm_clinging = {
 	defender = 0.15
 }
 
-#陽陸地域での遅滞
+#Delaying action in the feint landing zone
 tactic_iv_hm_delay = {
 	is_attacker = yes
 	trigger = {
@@ -2239,7 +2239,7 @@ tactic_iv_hm_delay = {
 	attacker = -0.1
 	defender = -0.30
 }
-#水陸連携維持
+#Maintain amphibious coordination
 tactic_iv_hm_navyAttack = {
 	is_attacker = yes
 	trigger = {
@@ -2259,7 +2259,7 @@ tactic_iv_hm_navyAttack = {
 	attacker = 0.40
 	defender = -0.15
 }
-#陽陸地点の失陥
+#Loss of the feint landing point
 tactic_iv_hm_Loss = {
 	is_attacker = yes
 	trigger = {
@@ -2278,7 +2278,7 @@ tactic_iv_hm_Loss = {
 	defender = 0.10
 }
 
-#戦略的撤退
+#Strategic withdrawal
 tactic_iv_hm_withdrawal = {
 	is_attacker = yes
 	trigger = {
@@ -2297,7 +2297,7 @@ tactic_iv_hm_withdrawal = {
 	defender = -0.30
 }
 
-#対上陸防衛
+#Anti-landing defense
 tactic_hm_amphibiousDefence = {
 	is_attacker = no
 	trigger = {
@@ -2340,7 +2340,7 @@ tactic_ab_hm_deffence = {
 	display_phase = amphibious_war
 	defender = 0.1
 }
-#火力投射
+#Fire projection
 tactic_ab_hm_barrage = {
 	is_attacker = no
 	trigger = {
@@ -2357,7 +2357,7 @@ tactic_ab_hm_barrage = {
 	countered_by = tactic_ab_bt_surpriseInvasion
 	defender = 0.3
 }
-#入念な偵察
+#Careful reconnaissance
 tactic_ab_hm_reconnaissance = {
 	is_attacker = no
 	trigger = {
@@ -2374,7 +2374,7 @@ tactic_ab_hm_reconnaissance = {
 	attacker = -0.10
 	defender = 0.2
 }
-#対上陸遅滞
+#Anti-landing delaying action
 tactic_ab_hm_dlayDeffence = {
 	is_attacker = no
 	trigger = {
@@ -2392,7 +2392,7 @@ tactic_ab_hm_dlayDeffence = {
 	attacker = -0.15
 	defender = 0.1
 }
-#引き込み戦術
+#Lure-in tactics
 tactic_ab_hm_decoy = {
 	is_attacker = no
 	trigger = {
@@ -2410,7 +2410,7 @@ tactic_ab_hm_decoy = {
 	attacker = -0.10
 	defender = 0.1
 }
-#水陸連携防衛
+#Combined amphibious defense
 tactic_ab_hm_navyDeffence = {
 	is_attacker = no
 	trigger = {
@@ -2430,7 +2430,7 @@ tactic_ab_hm_navyDeffence = {
 	attacker = -0.20
 	defender = 0.3
 }
-#水際防衛線
+#Water's-edge defensive line
 tactic_iv_hm_deffence = {
 	is_attacker = no
 	trigger = {
@@ -2445,7 +2445,7 @@ tactic_iv_hm_deffence = {
 	display_phase = invasion_war
 	defender = 0.20
 }
-#集中打撃
+#Concentrated strike
 tactic_iv_hm_overwhelming_fire = {
 	is_attacker = no
 	trigger = {
@@ -2461,7 +2461,7 @@ tactic_iv_hm_overwhelming_fire = {
 	defender = 0.30
 }
 
-#柔軟な対応
+#Flexible response
 tactic_iv_hm_elastic_defense = {
 	is_attacker = no
 	trigger = {
@@ -2482,7 +2482,7 @@ tactic_iv_hm_elastic_defense = {
 	attacker = -0.25
 	defender = 0.1
 }
-#遅延戦術
+#Delaying tactics
 tactic_iv_hm_delay_defense = {
 	is_attacker = no
 	trigger = {
@@ -2498,7 +2498,7 @@ tactic_iv_hm_delay_defense = {
 	attacker = -0.10
 	defender = 0.1
 }
-#強襲反攻
+#Assault counteroffensive
 tactic_iv_hm_AssaultCounter = {
 	is_attacker = no
 	trigger = {
@@ -2514,7 +2514,7 @@ tactic_iv_hm_AssaultCounter = {
 	attacker = 0.05
 	defender = 0.3
 }
-#局所的掃討
+#Local sweep
 tactic_iv_hm_ClearUp = {
 	is_attacker = no
 	trigger = {
@@ -2535,7 +2535,7 @@ tactic_iv_hm_ClearUp = {
 	attacker = -0.05
 	defender = 0.4
 }
-#水陸連携打撃
+#Combined amphibious strike
 tactic_iv_hm_navyFire = {
 	is_attacker = no
 	trigger = {
@@ -2556,7 +2556,7 @@ tactic_iv_hm_navyFire = {
 	attacker = -0.05
 	defender = 0.30
 }
-#引き込み打撃
+#Lure-in strike
 tactic_iv_hm_decoy = {
 	is_attacker = no
 	trigger = {
@@ -2575,7 +2575,7 @@ tactic_iv_hm_decoy = {
 }
 ##---------------------------
 
-#撤退
+#Withdrawal
 tactic_cc_withdraw = {
 	is_attacker = no
 	trigger = {
@@ -2600,7 +2600,7 @@ tactic_cc_withdraw = {
 	defender = -0.05
 }
 
-#遅滞
+#Delay
 tactic_delay = {
 	is_attacker = no
 	trigger = {
@@ -2625,7 +2625,7 @@ tactic_delay = {
 	defender = -0.15
 }
 
-#戦術的撤退
+#Tactical withdrawal
 tactic_tactical_withdrawal = {
 	#counters encirclement
 	is_attacker = no
@@ -2656,7 +2656,7 @@ tactic_tactical_withdrawal = {
 }
 
 
-#回避
+#Evasion
 tactic_tw_evade = {
 	is_attacker = no
 	trigger = {
@@ -2681,7 +2681,7 @@ tactic_tw_evade = {
 	defender = -0.1
 }
 
-#待ち伏せ
+#Ambush
 tactic_ambush = {
 	is_attacker = no
 	trigger = {
@@ -2708,7 +2708,7 @@ tactic_ambush = {
 	countered_by = tactic_breakthrough
 	attacker = -0.25
 }
-#電撃戦
+#Blitzkrieg
 tactic_blitz = {
 	is_attacker = yes
 	trigger = {
@@ -2745,7 +2745,7 @@ tactic_blitz = {
 	attacker = 0.15
 	defender = -0.15
 }
-#弾性防御
+#Elastic defense
 tactic_elastic_defense = {
 	#counters blitz
 	is_attacker = no
@@ -2773,7 +2773,7 @@ tactic_elastic_defense = {
 	attacker = -0.15
 	defender = 0.1
 }
-#後手からの一撃
+#Counterpunch
 tactic_backhand_blow = {
 	#counters breakthrough
 	is_attacker = no
@@ -2804,7 +2804,7 @@ tactic_backhand_blow = {
 	attacker = -0.2
 	defender = 0.25
 }
-#よく練られた攻撃
+#Well-planned attack
 tactic_planned_attack = {
 	#GBP -> Armor attacker tactic
 	is_attacker = yes
@@ -2827,7 +2827,7 @@ tactic_planned_attack = {
 	attacker = 0.15
 }
 
-#圧倒的火力
+#Overwhelming firepower
 tactic_overwhelming_fire = {
 	# Counters Banzai charge
 	is_attacker = no
@@ -2851,7 +2851,7 @@ tactic_overwhelming_fire = {
 	attacker = -0.1
 	defender = 0.1
 }
-#優勢火力
+#Superior firepower
 tactic_barrage = {
 	#Superior firepower attacker tactic
 	is_attacker = yes
@@ -2876,7 +2876,7 @@ tactic_barrage = {
 	defender = -0.2
 }
 
-#戦術的後退
+#Tactical retreat
 tactic_cc_tactical_withdrawal = {
 	is_attacker = yes
 	trigger = {
@@ -2903,8 +2903,8 @@ tactic_cc_tactical_withdrawal = {
 
 
 #____________________________________________________________
-##密集近接（一部機動突撃）
-#対BETA突撃
+##Dense close combat (partly mobile assault)
+#Anti-BETA charge
 tactic_hm_CloseQuarters = {
 	is_attacker = yes
 	trigger = {
@@ -2928,7 +2928,7 @@ tactic_hm_CloseQuarters = {
 	defender = 0.05
 }
 
-#近接迎撃
+#Close interception
 tactic_hm_CloseCounter = {
 	is_attacker = no
 	trigger = {
@@ -2953,7 +2953,7 @@ tactic_hm_CloseCounter = {
 }
 
 
-#密集近接
+#Dense close combat
 tactic_cc_hm_CloseQuarters = {
 	is_attacker = yes
 	trigger = {
@@ -2978,7 +2978,7 @@ tactic_cc_hm_CloseQuarters = {
 	defender = 0.05
 }
 
-#高機動格闘
+#High-mobility melee
 tactic_cc_hm_HighlyMobile = {
 	is_attacker = yes
 	trigger = {
@@ -3003,7 +3003,7 @@ tactic_cc_hm_HighlyMobile = {
 	defender = -0.05
 }
 
-#相互連携
+#Mutual coordination
 tactic_cc_hm_MutualCooperation = {
 	is_attacker = no
 	trigger = {
@@ -3027,7 +3027,7 @@ tactic_cc_hm_MutualCooperation = {
 	defender = 0.15
 }
 
-#高機動回避
+#High-mobility evasion
 tactic_cc_hm_HighlyManeuveEvac = {
 	is_attacker = no
 	trigger = {
@@ -3054,8 +3054,8 @@ tactic_cc_hm_HighlyManeuveEvac = {
 
 
 
-##機動突撃
-#機動回避
+##Mobile assault
+#Mobile evasion
 tactic_hm_MobileEvac = {
 	#Deep battle attacker tactic
 	is_attacker = no
@@ -3079,7 +3079,7 @@ tactic_hm_MobileEvac = {
 	defender = 0.05
 }
 
-#機動突撃
+#Mobile assault
 tactic_hm_MobileAttack = {
 	#Deep battle attacker tactic
 	is_attacker = yes
@@ -3105,7 +3105,7 @@ tactic_hm_MobileAttack = {
 }
 
 ######--------------
-#計画的な統合戦術
+#Planned combined tactics
 tactic_hm_jointTactics = {
 	is_attacker = yes
 	trigger = {
@@ -3128,7 +3128,7 @@ tactic_hm_jointTactics = {
 	attacker = 0.20
 	defender = -0.10
 }
-#人海遅滞
+#Human-wave delay
 tactic_hm_guerrillaDeffence = {
 	is_attacker = no
 	trigger = {
@@ -3153,7 +3153,7 @@ tactic_hm_guerrillaDeffence = {
 	attacker = -0.20
 	defender = -0.10
 }
-#柔軟な機動運用
+#Flexible mobile operations
 tactic_mobility_elastic_defense = {
 	#counters blitz
 	is_attacker = no
@@ -3182,7 +3182,7 @@ tactic_mobility_elastic_defense = {
 	defender = 0.1
 }
 
-#機動強襲
+#Mobile strike
 tactic_mobility_Assault = {
 
 	is_attacker = yes

@@ -54,7 +54,7 @@ country_event = {
 		}
 		
 		EEA = {
-		#将軍二人追加
+		#Add two generals
 			EEA_Joachim = {
 				set_character_flag = unlock_character_flag
 			}

@@ -9,10 +9,10 @@ division_template = {
 }
 
 units = {
-	#喀什
+	#Kashgar
 	#____________________________________________________________
 	division = {
-		name = "あ号標的"
+		name = "Target A"
 		location = 13254
 		division_template = "A-Target"
 		start_experience_factor = 1

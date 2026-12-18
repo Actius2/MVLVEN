@@ -14,7 +14,7 @@ state={
 			owner = H19
 			remove_core_of = H19
 			
-			#エヴェンスク陥落用
+			#For the fall of Evensk
 			add_claim_by = H26
 		}
 		owner = SOV

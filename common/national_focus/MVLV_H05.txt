@@ -48,7 +48,7 @@ focus_tree = {
 		completion_reward = {
 			hidden_effect = {
 				division_template = {
-					name = "超重光线师团"
+					name = "Super Heavy Laser Division"
 					division_names_group = BET_SRF_01
 					regiments = {
 						MVLV_beta_srf = {
@@ -59,7 +59,7 @@ focus_tree = {
 				}
 				capital_scope = {
 					create_unit = {
-						division = "name = \"Г標的\" division_template = \"超重光线师团\" start_experience_factor = 0.5"
+						division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Division\" start_experience_factor = 0.5"
 						owner = ROOT
 					}
 				}

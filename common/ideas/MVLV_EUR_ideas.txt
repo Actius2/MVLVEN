@@ -136,7 +136,7 @@ ideas = {
 			}
 		}
 		
-#アフリカとの交易
+#Trade with Africa
 		
 		EUR_trade_with_africa = {
 			allowed = {
@@ -153,7 +153,7 @@ ideas = {
 				
 			}
 		}
-		#租借地法案 
+		#Leased territory bill
 		EUR_afr_concession_bill = {
 			allowed = {
 				always = no

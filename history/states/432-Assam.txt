@@ -9,7 +9,7 @@ state={
 			owner = H13
 			remove_core_of = H13
 
-			#ヴェルホヤンスク陥落用
+			#For the fall of Verkhoyansk
 			add_claim_by = H17
 		}
 		owner = GEU

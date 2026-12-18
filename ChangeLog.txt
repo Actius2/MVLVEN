@@ -1,19 +1,19 @@
 ###########################
-###サウンドトラック買って！####
+###Buy the soundtrack! ####
 ###Buy the soundtrack!#####
 ###########################
-#必要音楽以外は廃止されました。
-#個々に購入してください
-#オリジナルサウンドトラック
+#All music except what's needed has been removed.
+#Please buy it separately
+#Original Soundtrack
 #https://www.lantis.jp/release-item/LACA-5103.html
-#オリジナルサウンドトラック Vol.1
+#Original Soundtrack Vol.1
 #https://www.lantis.jp/release-item/LACA-5508.html
-#オリジナルサウンドトラック Vol.2
+#Original Soundtrack Vol.2
 #https://www.lantis.jp/release-item/LACA-5524.html
 
-#更新ログはmodの更新履歴に書いているのでそこを参照してください。
+#The update log is in the mod's update history, so please see that.
 #https://steamcommunity.com/sharedfiles/filedetails/changelog/3244449823
-#ここはmod作者のメモ帳になりました。
+#This file is now the mod author's notepad.
 #4227 >1.19~
 #4096
 #4072~ >1.17.5
@@ -25,139 +25,139 @@
 #3444
 #3388 20251004
 #3368 20250830
-#3469 Ver由来の増加？
+#3469 Increase from Ver?
 #3434
 #3870
 #4593
 #4605
 #4632
 #3209
-#3199-1.16由来
-#2722-おそらくバニラ由来
+#3199 - from 1.16
+#2722 - probably from vanilla
 #2695
-#2301～5
-#20240607-TestVer-#以降modページに記載
-#20240605-TestVer-#ある程度動くようになった。現在翻訳と修正を継続中>>--error>2327
+#2301~5
+#20240607-TestVer-#From here on, see the mod page
+#20240605-TestVer-#Works to some extent now. Translation and fixes ongoing>>--error>2327
 #
-#なんか動くようになった。なおまだBETAは増えない
+#Somehow works now. The BETA still don't increase, though
 #
-#進行不能のクラッシュに関してイベントやディシジョンによる生成が原因と考えられる。
+#The soft-lock crashes are thought to be caused by spawning through events and decisions.
 #
-#エラーはおおよその値
-#アフリカの師団を配置
-#一般兵器と少し研究いじり
-#土地いじり（ジブラルタルやイエメンをつなげた、アラスカのソビエトの土地所属）
-#日本とアメリカにテンプレート
-#欧州にテンプレート
-#ソビエトにテンプレート
-#いくつかの国に初期設計テンプレートを追加
-#戦術機支援大隊を仮実装
-#新戦術機の研究作成完了、アフリカに設計テンプレートを追加
-#新戦術機の研究作成、途中
-#新戦術機のパーツ画像の設定
-#エラー無視での新戦術機の実装テスト（アフリカでテスト）
-#エラー減らし>>--error2300
-#エラー減らし>>--error2400
-#海軍とサポートの研究を統合してタブを削除、存在しない国のTAGを削除（途中）>>--error>2800
-#CN版からエラー削減--error>3200
-#CN版より移植>>--error>18000
+#Error counts are approximate
+#Placed African divisions
+#Tweaked generic weapons and some research
+#Map tweaks (connected Gibraltar and Yemen, Soviet ownership of land in Alaska)
+#Templates for Japan and America
+#Templates for Europe
+#Templates for the Soviet Union
+#Added starting design templates for several countries
+#Provisional TSF support battalion
+#Finished research for the new TSFs, added design templates for Africa
+#Research for the new TSFs, in progress
+#Set up part images for the new TSFs
+#Implementation test of the new TSFs ignoring errors (tested in Africa)
+#Reduced errors>>--error2300
+#Reduced errors>>--error2400
+#Merged naval and support research and removed the tab, removed tags for countries that don't exist (in progress) >>--error>2800
+#Reduced errors from the CN version--error>3200
+#Ported from the CN version>>--error>18000
 
 
-#音楽対策
+#Music workaround
 
 
-#メモ
-日本NF日本語化
+#Notes
+Japanese localisation for the Japan NF
 
-BETAの領有更新について、自分の領地に対してもやる（それ用の更新イベントとディシジョンに追記）
+For BETA ownership updates, also apply them to one's own territory (added to the update event and decision for that)
 
-欧州ナーフ、
-高級志向、戦術機のコスト、防御、突破+5％
-植民地工場、第一世代戦術機のコスト-10％、防御、突破-5％、歩兵武器、支援装備、戦車-5％
-植民地徴兵、非中核州の徴兵+20％
-全体的な人的をナーフ
-植民地を非中核州のままEUに割譲
-チュニジアと旧フランス植民地
+Europe nerf,
+Premium focus: TSF cost, defense, breakthrough +5%
+Colonial factories: 1st-generation TSF cost -10%, defense, breakthrough -5%, infantry weapons, support equipment, tanks -5%
+Colonial conscription: +20% conscription in non-core states
+Nerfed overall manpower
+Cede the colonies to the EU while keeping them non-core
+Tunisia and former French colonies
 
-アフリカ新規とナーフ
-前線の対立構造（ムスリミとユダヤは分かり合えない）
-徴兵ナーフ（後方が非協力的である表現）
-アフリカの戦術機ボーナスを減少
-後方派の増強で人的や工場生産力など
-前線派の下降で中核州攻防（上昇値は少なめ）
-後方の機嫌を取るためにしょうもないNFをとらされる。
-前線の機嫌を損ね過ぎないようにする。
+New Africa content and nerfs
+Conflict structure at the front (Muslims and Jews can't get along)
+Conscription nerf (showing that the rear won't cooperate)
+Reduced Africa's TSF bonus
+Strengthening the rear faction gives manpower, factory output and so on
+Weakening the front-line faction affects core state attack/defense (small increases)
+You're forced to take pointless NFs to keep the rear happy.
+Don't upset the front line too much.
 
-エジプトの要塞化NFは中立
-前線派と民衆派
-前線への工場建設
-徴兵要件の拡大
+Egypt's fortification NF is neutral
+Front-line faction and populist faction
+Building factories at the front
+Expanding conscription requirements
 
-後方インフラの拡充
-後方への資本投入
-欧州資本の接収
-
-
-ハイヴの陥落判定をディシジョンに変更出来るか考える。
+Expanding rear infrastructure
+Investing capital in the rear
+Seizing European capital
 
 
-日本の初期ラインに要塞
-
-全国の人口調整
-
-ソビエト的な何か
-白ロシア人の優遇を終わらせるルート
-無能な政治家を全員粛正すると国内がひどくなる
-定期的に部下が何かをやらかし、粛清するかどうか（放置すると悪化）
+Consider whether the hive-fall check can be changed into a decision.
 
 
-H26初陥落時にイベント
-例のNFを遂行していなく＞NF遂行で発動しないフラグ
-陥落のフラグがない＞陥落でイベント、フラグ立て、例のNF自動達成
+Forts on Japan's starting line
 
-乱立の条件に時期を追加。
-これは例のNFより早め（早期攻略に対するプレゼントというBETAの危機感）
+Nationwide population adjustment
 
-Г標的の早期出現
-2001年より前の場合は充足半分
-
-軽量構造材。防御、耐久を減らして防御突破速度を上げる
-
-戦術機配布系の中身の固定
-
-プロミネンス計画、全計画終了時に各国へ戦術機旅団。（唯姫のタイミング
-
-BETAにスパイに対するデバフ殺害
-
-アメリカイベント
-試験機の方向性
-F22系列パーツに微ボーナス
-政治力を使ってF23系列に少し多めのボーナス
+Something Soviet-like
+A route that ends preferential treatment of White Russians
+Purging every incompetent politician makes things worse at home
+Subordinates regularly mess something up and you choose whether to purge them (it gets worse if ignored)
 
 
+Event when H26 falls for the first time
+If that NF hasn't been completed > flag so it doesn't fire on completing the NF
+No fall flag > event on fall, set the flag, auto-complete that NF
 
-#土地のグラフィックのお掃除
+Added a time condition to the proliferation check.
+This is earlier than that NF (the BETA's sense of crisis as a reward for an early assault)
+
+Early appearance of Target Gamma
+Before 2001, half strength
+
+Lightweight structural materials: reduce defense and durability, raise breakthrough speed
+
+Fix the contents of the TSF distribution
+
+Project Prominence: TSF brigades to every country when all projects finish.  (timing of Princess Yui
+
+BETA debuff against spies: killing
+
+American events
+Direction of the test units
+Small bonus for F-22 series parts
+Slightly bigger bonus for the F-23 series using political power
 
 
-#NSBなしのtsfテクノロジーの写しがまだ
-#アメリカに産業デバフ
-#アフリカと欧州の工場の関係
+
+#Clean up map graphics
 
 
-#世界的な若干の工業デバフ
-#人的問題と徴兵法で実質工業デバフ
+#Copy of TSF technology without NSB still to do
+#Industrial debuff for America
+#Factory relationship between Africa and Europe
 
 
-#想定外の地下侵攻（母艦級出現を表現）
-#定期的にランダムな1場所へ
+#Slight worldwide industrial debuff
+#Effectively an industrial debuff through manpower problems and conscription laws
 
-#G弾を佐渡、オリジナル投下時にBETAPOP
 
-#レジスタンスの問題
+#Unexpected underground invasion (representing the appearance of the Mothership class)
+#Periodically to one random place
+
+#Spawn BETA when a G-bomb is dropped on Sado or the Original Hive
+
+#Resistance issues
 
 
 #####
-#画像設定
+#Image settings
 #
 #BET H02 H03 H04 H05 H06 H07 H08 H09 H10 H11 H12 H13 H14 H15 H16 H17 H18 H19 H20 H21 H22 H23 H24 H25 H26
 

@@ -54,8 +54,8 @@ default_production = {
 	####
 	ai_strategy = {
 		type = equipment_production_factor
-		id = armor #アーキタイプ（らしいが記述的にバニラ装備タイプ）types = { ... }<equipment archetype type>
-		value = 80 #比率
+		id = armor #Archetype (apparently a vanilla equipment type from the description) types = { ... }<equipment archetype type>
+		value = 80 #Ratio
 	}
 	ai_strategy = {
 		type = equipment_production_factor
@@ -139,11 +139,11 @@ default_production = {
 	}
 	####
 	ai_strategy = {
-		type = equipment_stockpile_surplus_ratio #備蓄
+		type = equipment_stockpile_surplus_ratio #Stockpile
 		value = 10
 	}
 
-	#role_ratio ユニットの比率？？？
+	#role_ratio: unit ratio???
 	ai_strategy = {
 		type = role_ratio
 		id = tsf
@@ -169,7 +169,7 @@ default_production = {
 		id = diver
 		value = 10
 	}
-	#作るユニットの比率？？？空海
+	#Ratio of units to build??? Air and naval
 	ai_strategy = {
 		type = unit_ratio
 		id = armor
@@ -246,7 +246,7 @@ default_unit_production = {
 		}
 	}
 	abort_when_not_enabled = yes
-	####希望する師団比率？？？
+	####Desired division ratio???
 	ai_strategy = {
 		type = build_army
 		id = tsf
@@ -285,7 +285,7 @@ default_unit_production = {
 		}
 	}
 	abort_when_not_enabled = yes
-	####希望する師団比率？？？
+	####Desired division ratio???
 	ai_strategy = {
 		type = build_army
 		id = tsf
