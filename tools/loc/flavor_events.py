@@ -38,7 +38,7 @@ STORY = [
     (5, "EUR", "EUR_TheTrueEuropeanUnion", "GFX_mvlv_start_good",
      "One Europe",
      "Ministers from East and West sat at the same table in Brussels-in-exile today and signed the treaty that ends the division of Europe. Neither bloc has a continent left to argue over. What remains is a single people with a single enemy.",
-     [("Europe stands together.", "add_political_power = 100\n\t\tadd_stability = 0.05")], 1),
+     [("Europe stands together.", "add_political_power = 100\n\t\tadd_stability = 0.05\n\t\tset_cosmetic_tag = EUR_FEDERATION")], 1),
     (6, "EUR", "EUR_LessonsFromBattleofLondon", "GFX_mvlv_shirei",
      "Veterans of London",
      "The officers who held the line at London have finished their report. Its conclusion is blunt: the city was saved by small units fighting in the ruins, not by the plans drawn up at headquarters. The staff college wants the survivors to teach the next generation.",
@@ -54,7 +54,7 @@ STORY = [
     (12, "GEU", "geu_is_god", "GFX_mvlv_un_shireibu",
      "The Jakarta Accord",
      "In Jakarta the member states of COSEAN have agreed to pool their armies, their budgets and their refineries for the war. Nobody pretends it will be easy. Half the delegates were refugees themselves ten years ago.",
-     [("Unity is survival.", "add_political_power = 75\n\t\tadd_stability = 0.03")], 2),
+     [("Unity is survival.", "add_political_power = 75\n\t\tadd_stability = 0.03\n\t\tset_cosmetic_tag = GEU_UNION")], 2),
     (13, "GEU", "geu_rep10", "GFX_mvlv_start_good",
      "The Jungle Highway",
      "The highway through the jungles of Borneo is finally open. Convoys that used to take a week by sea now take two days by road, safe from the Laser class that watch the strait. The engineers who built it are already being called the most valuable soldiers in the alliance.",
@@ -149,7 +149,7 @@ STORY = [
     (62, "CAN", "CAN_French_Canadian_Union", "GFX_mvlv_un_shireibu",
      "The French-Canadian Union",
      "France's government-in-exile and Canada have signed an act of union. Quebec is overjoyed. Alberta is not. In Ottawa, a member of parliament asked whether anyone had checked what the West thought of it.",
-     [("Vive l'Union!", "add_political_power = 50\n\t\tadd_stability = -0.02")], None),
+     [("Vive l'Union!", "add_political_power = 50\n\t\tadd_stability = -0.02\n\t\tset_cosmetic_tag = CAN_FRANCO")], None),
     (63, "CAN", "CAN_Cleansed_land", "GFX_mvlv_shireibu",
      "The Dead Lands",
      "Survey teams have returned from the zone poisoned by the nuclear strikes on the BETA landing at Athabasca in 1974. Nothing grows. Compasses spin. The scientists say it may be decades before the land recovers.",
@@ -187,6 +187,26 @@ WATCHERS = [
 ]
 
 
+# Country names set by the events above: tag -> (name, adjective)
+COSMETIC = {
+    "EUR_FEDERATION": ("European Federation", "European"),
+    "GEU_UNION": ("Southeast Asian Union", "Southeast Asian"),
+    "CAN_FRANCO": ("Franco-Canadian Union", "Franco-Canadian"),
+}
+
+# Event pictures from tools/event_pictures/scenes.py
+PICTURES = {
+    1: "ruined_city", 2: "war_room", 3: "war_room", 4: "hangar", 5: "treaty_hall", 6: "ruined_city",
+    11: "refugee_camp", 12: "treaty_hall", 13: "factory_night", 14: "hive_horizon",
+    21: "factory_night", 22: "refugee_camp", 23: "refugee_camp", 24: "hangar",
+    31: "arctic_front", 32: "war_room", 33: "war_room", 34: "arctic_front",
+    41: "ruined_city", 42: "hangar", 43: "treaty_hall", 44: "war_room",
+    51: "arctic_front", 52: "arctic_front", 53: "treaty_hall", 54: "war_room",
+    61: "refugee_camp", 62: "treaty_hall", 63: "hive_horizon", 64: "hangar",
+}
+NEWS_PICTURES = {1: "treaty_hall", 2: "treaty_hall", 3: "arctic_front", 4: "treaty_hall", 6: "hangar"}
+
+
 def esc(s):
     return s.replace('"', '\\"')
 
@@ -202,7 +222,7 @@ def main():
             f"\tid = {eid}",
             f"\ttitle = {eid}.t",
             f"\tdesc = {eid}.d",
-            f"\tpicture = {pic}",
+            f"\tpicture = GFX_mvlv_scene_{PICTURES[i]}" if i in PICTURES else f"\tpicture = {pic}",
             "\tfire_only_once = yes",
             "\ttrigger = {",
             f"\t\ttag = {tag}",
@@ -249,7 +269,7 @@ def main():
             f"\tid = {eid}",
             f"\ttitle = {eid}.t",
             f"\tdesc = {eid}.d",
-            "\tpicture = GFX_mvlv_un_shireibu",
+            f"\tpicture = GFX_mvlv_news_{NEWS_PICTURES.get(i, 'war_room')}",
             "\tis_triggered_only = yes",
             "\tmajor = yes",
             "\toption = {",
@@ -259,6 +279,11 @@ def main():
             "",
         ]
         loc += [f' {eid}.t:0 "{esc(title)}"', f' {eid}.d:0 "{esc(desc)}"', f' {eid}.a:0 "{esc(opt)}"']
+    loc.append(" # Country names set by these events")
+    for tag, (name, adj) in COSMETIC.items():
+        for ideo in ("democratic", "fascism", "communism", "neutrality"):
+            loc += [f' {tag}_{ideo}:0 "{name}"', f' {tag}_{ideo}_DEF:0 "the {name}"']
+        loc.append(f' {tag}_ADJ:0 "{adj}"')
     with open(os.path.join(ROOT, "events", "MVLV_flavor_events.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(ev))
     with open(os.path.join(ROOT, "localisation", "english", "replace", "MVLV_flavor_events_l_english.yml"),
