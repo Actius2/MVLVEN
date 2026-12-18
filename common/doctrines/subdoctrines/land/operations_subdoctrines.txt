@@ -78,16 +78,14 @@ flexible_operation = {
             army_morale_factor = 0.2
         }
         digging_in = {
-        #3
-            army_speed_factor = 0.10
+            org_loss_when_moving = -0.10
         }
         stocking_up = {
         #4
             max_planning = 0.15
         }
         breaking_out = {
-        #5
-            dig_in_speed_factor = 0.40
+            army_speed_factor = 0.10
         }
     }
 }
@@ -126,12 +124,10 @@ thorough_guidance = {
 
         }
         nightly_assaults = {
-        #2
-            army_org_factor = 0.30
+            army_org_factor = 0.15
         }
         self_sustaining_infiltration_units = {
-        #3
-            army_morale_factor = 0.5
+            army_morale_factor = 0.25
         }
         terrain_and_situation_assessment = {
         #4

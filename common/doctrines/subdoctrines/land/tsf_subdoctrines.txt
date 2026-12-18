@@ -67,11 +67,10 @@ support_tsf_operation = {
             }
         }
         weakpoint_studies = {
-        #5
             category_MVLV_tsf_support_family = {
-                defense = 0.2
-                breakthrough = 0.2
-			}
+                soft_attack = 0.1
+                hard_attack = 0.1
+            }
             MVLV_tsf_support_company = {
                 battalion_mult = {
                     category = category_line_tsf_family
@@ -395,14 +394,11 @@ close_quarters_combat = {
                 breakthrough = 0.10
             }
         }
-        counter_battery_tasks = {  
-			enable_tactic = tactic_cc_hm_CloseQuarters
-			enable_tactic = tactic_cc_hm_MutualCooperation
-            category_support_battalions = {
-                soft_attack = 0.05
-                hard_attack = 0.05
-                defense = 0.10
-				breakthrough = 0.10
+        counter_battery_tasks = {
+            enable_tactic = tactic_cc_hm_CloseQuarters
+            enable_tactic = tactic_cc_hm_MutualCooperation
+            category_MVLV_tsf_family = {
+                max_organisation = 5
             }
         }
         ballistics_corrections = {
@@ -423,42 +419,6 @@ close_quarters_combat = {
         wide_dispersal_positions = {
 			enable_tactic = tactic_human_hvin_combat_assault
 			enable_tactic = tactic_human_hvin_combat_defence
-			medium_armor = {
-				hive_gateclass = {
-					attack = 0.2
-					defence = 0.1
-				}
-				hive_mainhall = {
-					attack = 0.2
-					defence = 0.1
-				}
-				hive_drift = {
-					attack = 0.2
-					defence = 0.1
-				}
-				hive_gate = {
-					attack = 0.2
-					defence = 0.1
-				}
-			}
-			modern_sp_anti_air_brigade = {
-				hive_gateclass = {
-					attack = 0.2
-					defence = 0.1
-				}
-				hive_mainhall = {
-					attack = 0.2
-					defence = 0.1
-				}
-				hive_drift = {
-					attack = 0.2
-					defence = 0.1
-				}
-				hive_gate = {
-					attack = 0.2
-					defence = 0.1
-				}
-			}
 			MVLV_tsf_battalion = {
 				hive_gateclass = {
 					attack = 0.2
@@ -557,7 +517,7 @@ close_quarters_combat = {
 laser_jagd_tactics = {
     track = tsf
     name = SUBDOCTRINE_LASER_JAGD_TACTICS
-    description = SUBDOCTRINE_SUBDOCTRINE_LASER_JAGD_TACTICS_DESC
+    description = SUBDOCTRINE_LASER_JAGD_TACTICS_DESC
     icon = GFX_laser_jagd_tactics_medium
 
     xp_cost = 0
@@ -577,13 +537,11 @@ laser_jagd_tactics = {
 	}
 
     rewards = {
-        airborne_observers = { 
-            heat_attrition = -0.1
-			winter_attrition = -0.1
-			category_line_tsf_family = {
-				acclimatization_hot_climate_gain_factor = 0.10
-				acclimatization_cold_climate_gain_factor = 0.10
-			}
+        airborne_observers = {
+            cas_damage_reduction = 0.05
+            category_line_tsf_family = {
+                defense = 0.10
+            }
         }
         service_and_support = {
 			attrition = -0.05
