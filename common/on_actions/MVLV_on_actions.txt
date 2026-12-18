@@ -235,6 +235,11 @@ on_actions = {
 				}
 				country_event = BETA.98
 			}
+			# BETA return: check whether the BETA are gone for good
+			if = {
+				limit = { mvlv_is_beta_tag = yes }
+				mvlv_schedule_beta_return_check = yes
+			}
 		}
 	}
 	on_uncapitulation = {

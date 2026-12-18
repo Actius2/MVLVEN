@@ -256,6 +256,7 @@ focus_tree = {
 		x = 8
 		y = 6
 		completion_reward = {
+			set_global_flag = mvlv_alternatives_pursued # BETA return is cancelled once an Alternative is pursued
 			add_research_slot = 1
 		}
 		ai_will_do = {

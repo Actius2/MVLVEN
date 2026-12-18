@@ -139,6 +139,7 @@ on_actions = {
 					}
 				}
 				set_global_flag = HumanWins
+				mvlv_schedule_beta_return_check = yes
 			}
 			if = {
 				limit = {

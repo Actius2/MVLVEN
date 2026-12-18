@@ -884,6 +884,7 @@ focus_tree = {
 			factor = 1
 		}
 		completion_reward = {
+			set_global_flag = mvlv_alternatives_pursued # BETA return is cancelled once an Alternative is pursued
 			add_ideas = UNI_AL3_unity
 		}
 	}
@@ -973,6 +974,7 @@ focus_tree = {
 			factor = 1
 		}
 		completion_reward = {
+			set_global_flag = mvlv_alternatives_pursued # BETA return is cancelled once an Alternative is pursued
 			UNI = {
 				add_offsite_building = {
 					type = arms_factory
@@ -1070,6 +1072,7 @@ focus_tree = {
 			factor = 1
 		}
 		completion_reward = {
+			set_global_flag = mvlv_alternatives_pursued # BETA return is cancelled once an Alternative is pursued
 			USA = {
 				add_offsite_building = {
 					type = arms_factory
