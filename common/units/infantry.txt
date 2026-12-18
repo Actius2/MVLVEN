@@ -260,7 +260,7 @@ sub_units = {
 		weight = 0.0
 		supply_consumption = 0.01
 
-		#偵察、無線機能
+		#Reconnaissance, radio functions
 		recon = 0.5
 		initiative = 0.5 
 
@@ -389,7 +389,7 @@ sub_units = {
 		weight = 0.0
 		supply_consumption = 0.01
 
-		#偵察、無線機能
+		#Reconnaissance, radio functions
 		recon = 0.01
 		initiative = 0.01 
 

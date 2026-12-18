@@ -285,7 +285,7 @@ equipment_modules = {
 		}
 	}
 	
-	###整備班
+	###Maintenance team
 	MVLV_TSF_maintenance_team_1 = {
 		category = MVLV_TSF_sp_maintenance_team_type
 		sfx = sfx_ui_sd_module_turret

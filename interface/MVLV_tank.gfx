@@ -1,5 +1,5 @@
 spriteTypes = {	
-##大戦型戦車###
+##WWII-era tanks###
 	SpriteType = {
 		name = "GFX_gwtank_medium"
 		texturefile = "gfx/interface/technologies/USA_imp_main_tank.dds"
@@ -25,7 +25,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/chi_gwtank.dds"
 	}
 
-###主力戦車＆ヘリコプター###
+###Main battle tanks & helicopters###
 	SpriteType = {
 		name = "GFX_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/AH1.dds"
@@ -63,7 +63,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/marksman.dds"
 	}
 
-	###国联###
+	###UN###
 	SpriteType = {
 		name = "GFX_UNI_basic_medium_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/M48.dds"
@@ -73,7 +73,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/M60.dds"
 	}
 
-	###日本###
+	###Japan###
 	SpriteType = {
 		name = "GFX_JAP_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/AH1J.dds"
@@ -103,7 +103,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/T10.dds"
 	}
 
-	###ソ連###
+	###Soviet Union###
 	SpriteType = {
 		name = "GFX_SOV_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/Mi24.dds"
@@ -133,7 +133,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/T-14.dds"
 	}
 
-	###アメリカ###
+	###America###
 	SpriteType = {
 		name = "GFX_USA_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/AH1.dds"
@@ -163,7 +163,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/M1A2C.dds"
 	}
 
-	###中華###
+	###China###
 	SpriteType = {
 		name = "GFX_CHI_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/WZ9.dds"
@@ -193,7 +193,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/ZTZ99A.dds"
 	}
 
-	###欧州###
+	###Europe###
 	SpriteType = {
 		name = "GFX_EUR_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/Linx.dds"
@@ -223,7 +223,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/L2A7.dds"
 	}
 
-	###東欧###
+	###Eastern Europe###
 	SpriteType = {
 		name = "GFX_EEA_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/Mi24.dds"
@@ -253,7 +253,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/L2A7.dds"
 	}	
 
-	###オーストラリア###
+	###Australia###
 	SpriteType = {
 		name = "GFX_OSE_improved_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/EC665.dds"
@@ -279,7 +279,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/M1A2C.dds"
 	}
 
-	###アフリカ###
+	###Africa###
 	SpriteType = {
 		name = "GFX_AFR_basic_light_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/Mi24.dds"
@@ -309,7 +309,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/Challenger2Mk2.dds"
 	}
 
-	###大東亜###
+	###GEA###
 	SpriteType = {
 		name = "GFX_GEU_basic_medium_tank_medium"
 		texturefile = "gfx/interface/technologies/weapon/T-55.dds"
@@ -331,7 +331,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/K2.dds"
 	}
 
-###砲兵###
+###Artillery###
 	SpriteType = {
 		name = "GFX_gw_artillery_medium"
 		texturefile = "gfx/interface/technologies/Art_1_comintern.dds"
@@ -377,7 +377,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Rocket_Art_2_allies.dds"
 	}
 
-	###アメリカ###
+	###America###
 	SpriteType = {
 		name = "GFX_USA_gw_artillery_medium"
 		texturefile = "gfx/interface/technologies/Art_1_allies.dds"
@@ -399,7 +399,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Rocket_Art_2_allies.dds"
 	}
 
-	###日本帝国###
+	###Empire of Japan###
 	SpriteType = {
 		name = "GFX_JAP_gw_artillery_medium"
 		texturefile = "gfx/interface/technologies/Arty/Art_1_axis.dds"
@@ -413,7 +413,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Arty/Art_3_allies.dds"
 	}
 
-	###ソ連###
+	###Soviet Union###
 	SpriteType = {
 		name = "GFX_SOV_gw_artillery_medium"
 		texturefile = "gfx/interface/technologies/chi_artillery_1.dds"
@@ -435,7 +435,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Rocket_Art_2_comintern.dds"
 	}
 
-	###欧州###
+	###Europe###
 	SpriteType = {
 		name = "GFX_EUR_gw_artillery_medium"
 		texturefile = "gfx/interface/technologies/Art_1_allies.dds"
@@ -457,7 +457,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Rocket_Art_2_axis.dds"
 	}
 
-	###東欧###
+	###Eastern Europe###
 	SpriteType = {
 		name = "GFX_EEA_gw_artillery_medium"
 		texturefile = "gfx/interface/technologies/chi_artillery_1.dds"
@@ -480,8 +480,8 @@ spriteTypes = {
 	}
 
 
-###自走機関砲###
-	###日本###
+###Self-propelled autocannons###
+	###Japan###
 	SpriteType = {
 		name = "GFX_JAP_AA_tankI_medium"
 		texturefile = "gfx/interface/technologies/weapon/M163.dds"
@@ -491,7 +491,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/T87.dds"
 	}
 
-	###ソ連###
+	###Soviet Union###
 	SpriteType = {
 		name = "GFX_SOV_AA_tankI_medium"
 		texturefile = "gfx/interface/technologies/weapon/ZSU-23-4.dds"
@@ -501,7 +501,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/2K22.dds"
 	}
 
-	###アメリカ###
+	###America###
 	SpriteType = {
 		name = "GFX_USA_AA_tankI_medium"
 		texturefile = "gfx/interface/technologies/weapon/M163.dds"
@@ -511,7 +511,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/LAV-AD.dds"
 	}
 
-	###中華###
+	###China###
 	SpriteType = {
 		name = "GFX_CHI_AA_tankI_medium"
 		texturefile = "gfx/interface/technologies/weapon/ZSU-23-4.dds"
@@ -521,7 +521,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/T95.dds"
 	}
 
-	###欧州###
+	###Europe###
 	SpriteType = {
 		name = "GFX_EUR_AA_tankI_medium"
 		texturefile = "gfx/interface/technologies/weapon/SIDAM 25.dds"
@@ -531,7 +531,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/Gepard.dds"
 	}
 
-	###東欧###
+	###Eastern Europe###
 	SpriteType = {
 		name = "GFX_EEA_AA_tankI_medium"
 		texturefile = "gfx/interface/technologies/weapon/ZSU-23-4.dds"
@@ -541,7 +541,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/2K22.dds"
 	}
 
-	###大東亜###
+	###GEA###
 	SpriteType = {
 		name = "GFX_GEU_AA_tankI_medium"
 		texturefile = "gfx/interface/technologies/weapon/ZSU-23-4.dds"
@@ -551,7 +551,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/weapon/K30.dds"
 	}
 
-###戦略爆撃機###
+###Strategic bombers###
 	SpriteType = {
 		name = "GFX_jet_tactical_bomber1_medium"
 		texturefile = "gfx/interface/technologies/Tu-95.dds"
@@ -561,7 +561,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Tu-22M.dds"
 	}
 
-	###アメリカ###
+	###America###
 	SpriteType = {
 		name = "GFX_USA_jet_tactical_bomber1_medium"
 		texturefile = "gfx/interface/technologies/B-52.dds"
@@ -571,7 +571,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/B-1B.dds"
 	}
 
-	###欧州###
+	###Europe###
 	SpriteType = {
 		name = "GFX_EUR_jet_tactical_bomber1_medium"
 		texturefile = "gfx/interface/technologies/Victor.dds"
@@ -581,7 +581,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Vulcan.dds"
 	}
 
-	###ソ連###
+	###Soviet Union###
 	SpriteType = {
 		name = "GFX_SOV_jet_tactical_bomber1_medium"
 		texturefile = "gfx/interface/technologies/Tu-95.dds"
@@ -591,13 +591,13 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Tu-160.dds"
 	}	
 
-	###中華###
+	###China###
 	SpriteType = {
 		name = "GFX_CHI_jet_tactical_bomber1_medium"
 		texturefile = "gfx/interface/technologies/Tu-16.dds"
 	}
 
-	###東欧###
+	###Eastern Europe###
 	SpriteType = {
 		name = "GFX_EEA_jet_tactical_bomber1_medium"
 		texturefile = "gfx/interface/technologies/Tu-95.dds"
@@ -607,7 +607,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/Tu-22M.dds"
 	}
 	
-###軌道爆撃&光线级###
+###Orbital bombardment & laser class###
 	SpriteType = {
 		name = "GFX_fighter1_medium"
 		texturefile = "gfx/interface/technologies/fighter1.dds"

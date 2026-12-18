@@ -58,7 +58,7 @@ CAN_JAP_decisions_category = {
 		fire_only_once = yes
 		cancel_if_not_visible = no
 		complete_effect = {
-		#イベントにする
+		#Make this an event
 			set_technology = { MVLV_research_special_blade_armor = 1 }
 		}
 	}

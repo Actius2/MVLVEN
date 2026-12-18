@@ -1,4 +1,4 @@
-###汎用ツリー へ ようこそ ###
+###Welcome to the generic tree ###
 shared_focus = {
 	id = common_refugee_tech_sharing
 	icon = GFX_goal_generic_national_unity
@@ -240,7 +240,7 @@ shared_focus = {
 }
 
 #_______________________________________________
-#研究ツリー
+#Research tree
 shared_focus = {
 	id = common_experience_of_BETA_war
 	icon = GFX_goal_generic_national_unity
@@ -334,7 +334,7 @@ shared_focus = {
 }
 
 #_______________________________________________
-#政治ツリー
+#Political tree
 shared_focus = {
 	id = common_refugee_support_request
 	icon = GFX_goal_generic_national_unity

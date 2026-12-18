@@ -9,7 +9,7 @@
 @d9 = 0.35
 @d10 = 0.3
 
-#クラスノヤスク
+#Krasnoyarsk
 H15_offense_doctrine = {
 	enable = {
 		original_tag = H15

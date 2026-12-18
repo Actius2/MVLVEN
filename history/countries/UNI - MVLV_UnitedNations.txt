@@ -90,7 +90,7 @@ if = {
 
 	}
 	create_equipment_variant = {
-		name = "F-4E（国連）"
+		name = "F-4E (UN)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -108,7 +108,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-4J（国連）"
+		name = "F-4J (UN)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -126,7 +126,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-5（国連）"
+		name = "F-5 (UN)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -144,7 +144,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "TornadeADV（国連）"
+		name = "TornadeADV (UN)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -165,7 +165,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "Mirage2000（国連）"
+		name = "Mirage2000 (UN)"
 		type = MVLV_TSF_chassis_1_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -185,7 +185,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "JA-37（国連）"
+		name = "JA-37 (UN)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -204,7 +204,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-14（国連）"
+		name = "F-14 (UN)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -226,7 +226,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-15（国連）"
+		name = "F-15 (UN)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -247,7 +247,7 @@ if = {
 	}
 
 	create_equipment_variant = {
-		name = "F-16（国連）"
+		name = "F-16 (UN)"
 		type = MVLV_TSF_chassis_2_light
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -264,7 +264,7 @@ if = {
 		icon = "GFX_F-16"
 	}
 	create_equipment_variant = {
-		name = "F-18（国連）"
+		name = "F-18 (UN)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -283,7 +283,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "F-18EF（国連）"
+		name = "F-18EF (UN)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -303,7 +303,7 @@ if = {
 		icon = "GFX_F-18EF"
 	}
 	create_equipment_variant = {
-		name = "T-97（国連）"
+		name = "T-97 (UN)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -320,7 +320,7 @@ if = {
 		icon = "GFX_T-97"
 	}
 	create_equipment_variant = {
-		name = "T-94（国連）"
+		name = "T-94 (UN)"
 		type = MVLV_TSF_chassis_2_maneuver
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -342,7 +342,7 @@ if = {
 		icon = "GFX_T-94"
 	}
 	create_equipment_variant = {
-		name = "F-15E（国連）"
+		name = "F-15E (UN)"
 		type = MVLV_TSF_chassis_2_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -359,7 +359,7 @@ if = {
 		icon = "GFX_F-15E"
 	}
 	create_equipment_variant = {
-		name = "Mig-21（国連）"
+		name = "Mig-21 (UN)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -375,7 +375,7 @@ if = {
 		obsolete = yes
 	}
 	create_equipment_variant = {
-		name = "Mig-23（国連）"
+		name = "Mig-23 (UN)"
 		type = MVLV_TSF_chassis_1_heavy
 		parent_version = 0
 		allow_without_tech = yes		#For tooltip purposes, doesn't affect anything really
@@ -445,7 +445,7 @@ if = {
 	load_oob = "MVLV_ASA"
 	load_oob = "MVLV_paratrooper"
 	#12nations makes United Nations
-	create_faction = "国際連合"
+	create_faction = "United Nations"
 	add_to_faction = AFR
 	add_to_faction = CAN
 	add_to_faction = CEA
@@ -467,7 +467,7 @@ if = {
 		jet_engines = 1
 		fighter = 1
 		MVLV_shell_tech = 1
-		###陸军ドクトリン
+		###Land doctrine
 		#mobile_warfare = 1
 
 		MVLV_XG_basic_concept_research = 1
@@ -479,7 +479,7 @@ if = {
 		MVLV_EnableBuilding_industrial_complex = 1
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 	}
 
@@ -549,7 +549,7 @@ add_offsite_building = { type = ammunition_silo level = 3 }
 	set_research_slots = 5
 	set_stability = 0.85
 	set_war_support = 0.8
-	add_political_power = 150	#初期政治力を定義
+	add_political_power = 150	#Define starting political power
 	army_experience = 100
 	navy_experience = 100
 	add_ideas = {
@@ -805,7 +805,7 @@ add_offsite_building = { type = ammunition_silo level = 3 }
 		communism = 1
 	}
 	create_country_leader = {
-		name = "安全保障理事会"
+		name = "Security Council"
 		desc = "POLITICS_FRANKLIN_DELANO_ROOSEVELT_DESC"
 		picture = "UN.dds"
 		expire = "2040.1.1"
@@ -814,7 +814,7 @@ add_offsite_building = { type = ammunition_silo level = 3 }
 		}
 	}
 	create_country_leader = {
-		name = "安全保障理事会"
+		name = "Security Council"
 		desc = "POLITICS_WILLIAM_DUDLEY_PELLEY_DESC"
 		picture = "UN.dds"
 		expire = "1965.1.1"
@@ -823,7 +823,7 @@ add_offsite_building = { type = ammunition_silo level = 3 }
 		}
 	}
 	create_country_leader = {
-		name = "安全保障理事会"
+		name = "Security Council"
 		desc = "POLITICS_EARL_BROWDER_DESC"
 		picture = "UN.dds"
 		expire = "1965.1.1"
@@ -862,10 +862,10 @@ add_offsite_building = { type = ammunition_silo level = 3 }
 	recruit_character = UNI_Latroi
 	recruit_character = UNI_Sandark
 	
-	recruit_character = UNI_Fisher					#マーガレット・フィッシャー
-	recruit_character = UNI_Shannon					#シャノン・アレクサンダー
-	recruit_character = UNI_Mizuno					#水野・真弓
-	recruit_character = UNI_Waka					#若林・美緒
+	recruit_character = UNI_Fisher					#Margaret Fisher
+	recruit_character = UNI_Shannon					#Shannon Alexander
+	recruit_character = UNI_Mizuno					#Mizuno Mayumi
+	recruit_character = UNI_Waka					#Wakabayashi Mio
 	
 	########
 

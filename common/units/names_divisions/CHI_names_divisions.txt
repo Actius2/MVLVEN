@@ -1,6 +1,6 @@
 ﻿CHI_ARM_01 = 
 {
-	name = "重装师"
+	name = "Heavy Division"
 
 	for_countries = { CHI }
 
@@ -11,6 +11,6 @@
 	# Number reservation system will tie to another group.
 	#link_numbering_with = { JAP_INF_01 }
 
-	fallback_name = "第%d重装师"
+	fallback_name = "%d Heavy Division"
 
 }

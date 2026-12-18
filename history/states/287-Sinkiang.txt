@@ -16,7 +16,7 @@ state={
 		add_core_of = UNI
 		add_core_of = CHI
 
-		#ボパール陥落用
+		#For the fall of Bhopal
 		add_claim_by = H13
 		
 		buildings = {

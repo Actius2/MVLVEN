@@ -1,4 +1,4 @@
-##########坦克级##########
+##########Tank class##########
 entity = {
 	name = "MVLV_beta_tank_entity"
 	pdxmesh = "Beta_Tank_pdx"
@@ -26,7 +26,7 @@ entity = {
 	name = "MVLV_beta_tank_0_entity"
 	pdxmesh = "Beta_Tank_pdx"
 }
-########## 要击级 ##########
+########## Grappler class ##########
 entity = {
 	name = "MVLV_beta_grappler_entity"
 	pdxmesh = "Beta_Grappler_pdx"
@@ -65,7 +65,7 @@ entity = {
 	pdxmesh = "Beta_Grappler_pdx"
 }
 
-########## 突击级 ##########
+########## Destroyer class ##########
 entity = {
 	name = "MVLV_beta_destroyer_entity"
 	pdxmesh = "Beta_Destroyer_pdx"

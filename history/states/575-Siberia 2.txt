@@ -10,13 +10,13 @@ state={
 			owner = H15
 			remove_core_of = H15
 
-			#ノギンスク陥落用
+			#For the fall of Noginsk
 			add_claim_by = H10
 			
-			#ブラグエスチェンスク陥落用
+			#For the fall of Blagoveshchensk
 			add_claim_by = H19
 
-			#ヴェルホヤンスク陥落用
+			#For the fall of Verkhoyansk
 			add_claim_by = H25
 			
 		}

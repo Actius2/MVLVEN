@@ -291,7 +291,7 @@ ideas = {
 				mic_to_target_factor = -0.05
 			}
 		}
-		#空への誇り
+		#Pride in the skies
 		CAN_idea_Pride_in_the_Sky = {
 			allowed = {
 				always = no

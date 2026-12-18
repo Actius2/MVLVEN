@@ -4,7 +4,7 @@
 
 add_namespace = fall_event
 
-#大東亜用マレー北部
+#Northern Malaya for the GEA
 country_event = {
 	id = fall_event.1
 	title = fall_event.1.t

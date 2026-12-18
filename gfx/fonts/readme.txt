@@ -1,5 +1,5 @@
-このModに使用されているフォントは、以下のフォントを使用しています。
-詳細は、以下Webサイトをご確認ください。
+This mod uses the following fonts.
+See the website below for details.
 
-源真ゴシック (げんしんゴシック) | 自家製フォント工房
+GenShinGothic | Jikasei Font Koubou (homemade font workshop)
 http://jikasei.me/font/genshin/

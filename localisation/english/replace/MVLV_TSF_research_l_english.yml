@@ -1,11 +1,11 @@
 ﻿l_english:
 
  basic_machine_tools: "Future Basic Industries"
- concentrated_industry: "Large-scale industry I"
- concentrated_industry2: "Large-scale industry II"
- concentrated_industry3: "Large-scale industry III"
- concentrated_industry4: "Large-scale industry IV"
- concentrated_industry5: "Large-scale industry V"
+ concentrated_industry: "Large-Scale Industry I"
+ concentrated_industry2: "Large-Scale Industry II"
+ concentrated_industry3: "Large-Scale Industry III"
+ concentrated_industry4: "Large-Scale Industry IV"
+ concentrated_industry5: "Large-Scale Industry V"
 
  dispersed_industry: "Skilled Industry I"
  dispersed_industry2: "Skilled Industry II"
@@ -95,11 +95,11 @@
  MVLV_research_armor_composite: "Composite Armor"
  MVLV_research_armor_composite_desc: "Composite armor made of multiple materials with anti-laser coatings. Although the cost increases, it provides high survivability without compromising mobility."
 
- MVLV_research_reinforced_structure_1: "Basic Reinforcement Structure"
+ MVLV_research_reinforced_structure_1: "Basic Reinforced Structure"
  MVLV_research_reinforced_structure_1_desc: "Introduces structural materials that improve the machine's overall rigidity and strength, such as crashworthiness, at the expense of production costs and reliability."
- MVLV_research_reinforced_structure_2: "Improved Reinforcement Structure"
+ MVLV_research_reinforced_structure_2: "Improved Reinforced Structure"
  MVLV_research_reinforced_structure_2_desc: "Improved reinforced structural materials that solve the reliability issues and allow greater rigidity, at the cost of higher production costs."
- MVLV_research_reinforced_structure_3: "Advanced Reinforcement Structure"
+ MVLV_research_reinforced_structure_3: "Advanced Reinforced Structure"
  MVLV_research_reinforced_structure_3_desc: "An advanced version of reinforced structural materials. Although production costs have increased, survivability and durability have also increased."
  MVLV_research_special_structure_1: "Basic Special Structure"
  MVLV_research_special_structure_1_desc: "Introduces special structural materials to reduce production costs. Simplifies the overall structure, but sacrifices frame strength and reliability."
@@ -135,7 +135,7 @@
  MVLV_research_combat_sword: "Close Combat Weapons"
  MVLV_research_combat_sword_desc: "Close Combat Weapons Research (explanation)"
 
- MVLV_research_shield: "Normal Shield"
+ MVLV_research_shield: "Standard Shield"
  MVLV_research_shield_desc: "A shield with an anti-laser coating, which improves survivability at the cost of mobility."
  MVLV_research_reactive_shield: "Reactive Shield"
  MVLV_research_reactive_shield_desc: "A shield fitted with explosive reactive armor. It is devastating against small-class BETA clinging to the machine."
@@ -164,7 +164,7 @@
  MVLV_research_supplies: "Additional Supplies"
  MVLV_research_supplies_desc: "Part of the weapon mounts is converted to hold supplies such as missiles, ammunition, and propellant, which is useful in long battles."
 
- MVLV_research_custom_sights: "Dedicated targeting device"
+ MVLV_research_custom_sights: "Dedicated Targeting Device"
  MVLV_research_custom_sights_desc: "Dedicated Targeting Device (explanation)"
  MVLV_research_custom_shells: "Custom Shells"
  MVLV_research_custom_shells_desc: "Custom Shells (explanation)"
@@ -175,7 +175,7 @@
  MVLV_research_maintenance_team_2_desc: "Gives maintenance crews specialized Tactical Surface Fighter training. Costs increase further, but reliability improves even more."
  MVLV_research_maintenance_team_3: "Frontline Maintenance Team"
  MVLV_research_maintenance_team_3_desc: "Front-line-trained maintenance teams can maintain machines efficiently with limited resources, but maintaining the rigidity of the entire machine becomes more difficult."
- MVLV_research_capture_team: "BETA Captured Team"
+ MVLV_research_capture_team: "BETA Capture Team"
  MVLV_research_capture_team_desc: "Various equipment for capturing BETA. It sacrifices the machine's overall performance, but lets Tactical Surface Fighters collect BETA specimens."
  
 

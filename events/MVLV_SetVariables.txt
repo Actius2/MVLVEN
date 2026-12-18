@@ -1,12 +1,12 @@
 ﻿add_namespace = beta_var
 #____________________________________________________________
-#用途
-#定数セットイベント
+#Purpose
+#Constants setup event
 #
-#id:beta_var.1 effect:ゲーム開始時に定数を設定する
+#id:beta_var.1 effect: set constants at game start
 #
 #____________________________________________________________
-#ゲーム開始時に定数を設定する
+#Set constants at game start
 #____________________________________________________________
 country_event = {
 	id = beta_var.1
@@ -16,7 +16,7 @@ country_event = {
 	is_triggered_only = yes
 	hidden = yes
 	immediate = {
-		#戦況用
+		#For the war situation
 		set_variable = {
 			global.var_betawar_situation_1 = -4
 		}
@@ -29,7 +29,7 @@ country_event = {
 		set_variable = {
 			global.var_betawar_situation_4 = 35
 		}
-		#戦死モード（デフォルト1：将军削除モード）
+		#Death mode (default 1: general removal mode)
 		set_variable = {
 			global.var_generalDeathMode = 1
 		}

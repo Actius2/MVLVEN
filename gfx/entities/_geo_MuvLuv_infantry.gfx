@@ -1,7 +1,7 @@
 objectTypes = {
 
-######主要国
-###国联军
+######Major countries
+###UN forces
 	pdxmesh = {
 		name = "Generic_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry.mesh"
@@ -29,7 +29,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###国联军
+###UN forces
 	pdxmesh = {
 		name = "UNI_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_UNI.mesh"
@@ -57,7 +57,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###アメリカ军
+###US forces
 	pdxmesh = {
 		name = "USA_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_USA.mesh"
@@ -85,7 +85,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###ソ連军
+###Soviet forces
 	pdxmesh = {
 		name = "SOV_muvluv_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_SOV.mesh"
@@ -113,7 +113,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###日本帝国军
+###Imperial Japanese forces
 	pdxmesh = {
 		name = "JAP_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_JAP.mesh"
@@ -141,7 +141,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###欧州連合军
+###EU forces
 	pdxmesh = {
 		name = "EUR_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_EUR.mesh"
@@ -169,7 +169,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###アフリカ連合军
+###African Union forces
 	pdxmesh = {
 		name = "AFR_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_AFR.mesh"
@@ -197,7 +197,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###東方連合军
+###Eastern Alliance forces
 	pdxmesh = {
 		name = "EEA_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_EEA.mesh"
@@ -225,7 +225,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-###オセアニア
+###Oceania
 	pdxmesh = {
 		name = "OSE_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_OSE.mesh"
@@ -253,7 +253,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-##カナダ
+##Canada
 	pdxmesh = {
 		name = "CAN_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_CAN.mesh"
@@ -281,7 +281,7 @@ objectTypes = {
 		animation = { id = "aim_exercise"	type = "GER_infantry_aim_exercise_mg_animation" }
 	}
 
-##中米＆南米
+##Central & South America
 	pdxmesh = {
 		name = "CEA_infantry_riflemen_mesh"
 		file = "gfx/models/units/geo_infantry_CEA.mesh"

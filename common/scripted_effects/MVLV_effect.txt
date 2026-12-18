@@ -25,7 +25,7 @@ MVLV_AI_bunker = {
 			NOT = { tag = JAP }
 			is_ai = yes
 		}
-		#日本の前線で正しく要塞が建築される方
+		#The version that builds forts correctly on Japan's front line
 		#every_neighbor_state
 		every_controlled_state = {
 			limit = {
@@ -262,7 +262,7 @@ MVLV_LJ_Conversion_script_effect = {
 	}
 }
 
-########中南米は回避
+########Avoid Central and South America
 MVLV_initial_design_flag_set_effect = {
 	if = {
 		limit = {

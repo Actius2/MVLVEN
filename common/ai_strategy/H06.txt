@@ -9,7 +9,7 @@
 @d9 = 0.35
 @d10 = 0.3
 
-#エキバストゥズ
+#Ekibastuz
 H06_defend_home = {
 	enable = {
 		original_tag = H06

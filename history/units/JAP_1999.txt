@@ -1,5 +1,5 @@
 ﻿division_template = {
-	name = "斯衛師団"
+	name = "Imperial Royal Guard Division"
 	division_names_group = MVLV_JEG_01
 	regiments = {
 		mountaineers= { x = 0 y = 0 }
@@ -22,7 +22,7 @@
 }
 
 division_template = {
-	name = "斯衛連隊"
+	name = "Imperial Royal Guard Regiment"
 	division_names_group = MVLV_JEG_02
 	regiments = {
 		mountaineers= { x = 0 y = 0 }
@@ -35,9 +35,9 @@ division_template = {
 }
 
 units = {
-	####東京 1182
+	####Tokyo 1182
 	division = {
-		name = "富士教連隊"
+		name = "Fuji Instruction Regiment"
 		location = 1182
 		division_template = "TSF Regiment"
 		start_experience_factor = 1
@@ -46,7 +46,7 @@ units = {
 			MVLV_TSF_chassis_2_maneuver = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "T-94H（日本）"
+				version_name = "T-94H (Japan)"
 			} 
 		}
 	}
@@ -59,7 +59,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-15J（日本）"
+				version_name = "F-15J (Japan)"
 			} 
 		}
 	}
@@ -72,12 +72,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第51師団"
+		# "51st Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 51
@@ -92,7 +92,7 @@ units = {
 		}
 	}
 	division = {
-		# "第52師団"
+		# "52nd Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 52
@@ -107,13 +107,13 @@ units = {
 		}
 	}
 	division = {
-		# "第52師団"
+		# "52nd Division"
 		location = 1182
 		division_template = "Tank Division"
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第53師団"
+		# "53rd Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 53
@@ -123,7 +123,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第16師団"
+		# "16th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 16
@@ -133,7 +133,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第27師団"
+		# "27th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 27
@@ -143,7 +143,7 @@ units = {
 		start_experience_factor = 0.4
 	}
 	division = {
-		# "第31師団"
+		# "31st Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 31
@@ -153,7 +153,7 @@ units = {
 		start_experience_factor = 0.4
 	}
 	division = {
-		# "第31師団"
+		# "31st Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 31
@@ -163,7 +163,7 @@ units = {
 		start_experience_factor = 0.4
 	}
 	division = {
-		# "第33師団"
+		# "33rd Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 33
@@ -178,7 +178,7 @@ units = {
 		}
 	}
 	
-	####埼玉 993
+	####Saitama 993
 	division = {
 		location = 993
 		division_template = "TSF Regiment"
@@ -188,7 +188,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-15J（日本）"
+				version_name = "F-15J (Japan)"
 			} 
 		}
 	}
@@ -201,7 +201,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-15J（日本）"
+				version_name = "F-15J (Japan)"
 			} 
 		}
 	}
@@ -214,12 +214,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第21師団"
+		# "21st Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 21
@@ -248,7 +248,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第18師団"
+		# "18th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 18
@@ -263,7 +263,7 @@ units = {
 		}
 	}
 	division = {
-		# "第10師団"
+		# "10th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 10
@@ -273,7 +273,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第16師団"
+		# "16th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 16
@@ -283,7 +283,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第16師団"
+		# "16th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 16
@@ -294,7 +294,7 @@ units = {
 	}
 
 	
-	####群馬 4000
+	####Gunma 4000
 	division = {
 		location = 4000
 		division_template = "TSF Regiment"
@@ -304,7 +304,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
@@ -317,7 +317,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
@@ -347,7 +347,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第38師団"
+		# "38th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 38
@@ -363,7 +363,7 @@ units = {
 	}
 
 	
-	####長野 4122
+	####Nagano 4122
 	division = {
 		location = 4122
 		division_template = "TSF Division"
@@ -373,7 +373,7 @@ units = {
 			MVLV_TSF_chassis_2_maneuver = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "T-94（日本）"
+				version_name = "T-94 (Japan)"
 			} 
 		}
 	}
@@ -386,12 +386,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第21師団"
+		# "21st Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 21
@@ -401,7 +401,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第32師団"
+		# "32nd Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 32
@@ -416,7 +416,7 @@ units = {
 		}
 	}
 	division = {
-		# "第54師団"
+		# "54th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 54
@@ -426,7 +426,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第3師団"
+		# "3rd Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 3
@@ -436,7 +436,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第22師団"
+		# "22nd Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 22
@@ -446,7 +446,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第5師団"
+		# "5th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 5
@@ -456,7 +456,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第26師団"
+		# "26th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 26
@@ -467,7 +467,7 @@ units = {
 	}
 
 	
-	####新潟 1117
+	####Niigata 1117
 	division = {
 		location = 1117
 		division_template = "TSF Regiment"
@@ -477,7 +477,7 @@ units = {
 			MVLV_TSF_chassis_2_maneuver = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "T-94（日本）"
+				version_name = "T-94 (Japan)"
 			}
 		}
 	}
@@ -490,12 +490,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第34師団"
+		# "34th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 34
@@ -505,7 +505,7 @@ units = {
 		start_experience_factor = 0.4
 	}
 	division = {
-		# "第34師団"
+		# "34th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 34
@@ -515,7 +515,7 @@ units = {
 		start_experience_factor = 0.4
 	}
 	division = {
-		# "第34師団"
+		# "34th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 34
@@ -530,7 +530,7 @@ units = {
 		}
 	}
 	division = {
-		# "第55師団"
+		# "55th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 55
@@ -540,7 +540,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第56師団"
+		# "56th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 56
@@ -550,7 +550,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第8師団"
+		# "8th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 8
@@ -560,7 +560,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第12師団"
+		# "12th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 12
@@ -571,7 +571,7 @@ units = {
 	}
 
 	
-	####新潟後ろ 11930
+	####Behind Niigata 11930
 	division = {
 		location = 11930
 		division_template = "TSF Division"
@@ -581,7 +581,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
@@ -594,12 +594,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第6師団"
+		# "6th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 6
@@ -619,7 +619,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第35師団"
+		# "35th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 35
@@ -634,7 +634,7 @@ units = {
 		}
 	}
 	division = {
-		# "第19師団"
+		# "19th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 19
@@ -644,7 +644,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第25師団"
+		# "25th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 25
@@ -654,7 +654,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第37師団"
+		# "37th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 37
@@ -670,7 +670,7 @@ units = {
 	}
 	
 	
-	####硫黄島 13025
+	####Iwo Jima 13025
 	division = {
 		location = 13025
 		division_template = "TSF Regiment"
@@ -680,7 +680,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
@@ -693,7 +693,7 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
@@ -705,7 +705,7 @@ units = {
 		start_equipment_factor = 1
 	}
 	division = {
-		# "第11師団"
+		# "11th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 11
@@ -715,7 +715,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第14師団"
+		# "14th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 14
@@ -725,7 +725,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第1師団"
+		# "1st Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 1
@@ -735,7 +735,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		# "第25師団"
+		# "25th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 25
@@ -747,10 +747,10 @@ units = {
 
 
 
-	####仙台 7169 X 1113
+	####Sendai 7169 X 1113
 	division = {
 		location = 7169
-		division_template = "斯衛師団"
+		division_template = "Imperial Royal Guard Division"
 		start_experience_factor = 1
 		start_equipment_factor = 1
 		force_equipment_variants = {
@@ -765,7 +765,7 @@ units = {
 			name_order = 7
 		}
 		location = 1113
-		division_template = "斯衛連隊"
+		division_template = "Imperial Royal Guard Regiment"
 		start_experience_factor = 1
 		start_equipment_factor = 1
 		force_equipment_variants = {
@@ -780,7 +780,7 @@ units = {
 			name_order = 16
 		}
 		location = 1113
-		division_template = "斯衛連隊"
+		division_template = "Imperial Royal Guard Regiment"
 		start_experience_factor = 1
 		start_equipment_factor = 1
 		force_equipment_variants = {
@@ -789,9 +789,9 @@ units = {
 			}
 		}
 	}
-	#第一軌道降下旅団
+	#1st Orbital Diver Brigade
 	division = {
-		name = "第一軌道降下兵団"
+		name = "1st Orbital Diver Corps"
 		location = 3848
 		division_template = "Diver Division"
 		start_experience_factor = 0.5
@@ -799,14 +799,14 @@ units = {
 			MVLV_TSF_chassis_2_maneuver = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "T-94（日本）"
+				version_name = "T-94 (Japan)"
 			}
 		}
 	}
 	
-	####沖縄 7115
+	####Okinawa 7115
 	division = {
-		name = "沖縄守備隊"
+		name = "Okinawa Garrison"
 		location = 7115		#Naha
 		division_template = "Infantry Division"
 		start_experience_factor = 0.1
@@ -819,12 +819,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第36師団"
+		# "36th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 36
@@ -840,7 +840,7 @@ units = {
 	}
 ######
 	division = {
-		#南樺太
+		#South Sakhalin
 		location = 1820
 		division_template = "TSF Regiment"
 		start_experience_factor = 0.3
@@ -849,12 +849,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第20師団"
+		# "20th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 20
@@ -864,7 +864,7 @@ units = {
 		start_experience_factor = 0.3
 	}
 	division = {
-		#千島列島
+		#Kuril Islands
 		location = 1399
 		division_template = "TSF Regiment"
 		start_experience_factor = 0.3
@@ -873,12 +873,12 @@ units = {
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "JAP" 
 				creator = JAP
-				version_name = "F-4J（日本）"
+				version_name = "F-4J (Japan)"
 			} 
 		}
 	}
 	division = {
-		# "第9師団"
+		# "9th Division"
 		division_name = {
 			is_name_ordered = yes
 			name_order = 9
@@ -933,17 +933,17 @@ air_wings = {
 # 			owner = "JAP"
 # 			amount = 320
 # 		}
-# 		name = "炮击部队"
+# 		name = "Bombardment Unit"
 # 		transport_plane_equipment_1 = {
 # 			owner = "JAP"
 # 			amount = 5
 # 		}
-# 		name = "日本帝国航空宇宙军"
+# 		name = "Imperial Japanese Aerospace Force"
 # 		CAS_equipment_2 = {
 # 			owner = "JAP"
 # 			amount = 380
 # 		}
-# 		name = "炮击部队"
+# 		name = "Bombardment Unit"
 # 	}
 # }
 
@@ -1019,7 +1019,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_heavy
 			creator = "JAP" 
-			version_name = "F-4J（日本）"
+			version_name = "F-4J (Japan)"
 		}
 		requested_factories = 5
 		progress = 0.1
@@ -1029,7 +1029,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "JAP" 
-			version_name = "F-15J（日本）"
+			version_name = "F-15J (Japan)"
 		}
 		requested_factories = 5
 		progress = 0.1
@@ -1039,7 +1039,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_maneuver
 			creator = "JAP" 
-			version_name = "T-94（日本）"
+			version_name = "T-94 (Japan)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -1049,7 +1049,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_maneuver
 			creator = "JAP" 
-			version_name = "T-97（日本）"
+			version_name = "T-97 (Japan)"
 		}
 		requested_factories = 5
 		progress = 0.1
@@ -1059,7 +1059,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_maneuver
 			creator = "JAP" 
-			version_name = "T-94H（日本）"
+			version_name = "T-94H (Japan)"
 		}
 		requested_factories = 10
 		progress = 0.1

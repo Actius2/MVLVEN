@@ -175,7 +175,7 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 	}
-	#配備されている地方と航空機
+	#Deployed regions and aircraft
 	containerWindowType = {
 		name = "airbase_selection_item"
 		position = {x=0 y=0}
@@ -319,7 +319,7 @@ guiTypes = {
 			clicksound = click_close
 		}
 	}
-	#航空機アイコンとかのウィンドウ
+	#Window for aircraft icons and such
 	containerWindowType = {
 		name = "airwing_selection_item"
 		position = {x=0 y=0}
@@ -1394,7 +1394,7 @@ guiTypes = {
 			alwaystransparent = yes
 		}
 	}
-	#全体
+	#Overall
 	containerWindowType = {
 		name = "air_selection_view"
 		position = {x=0 y=77}
@@ -1462,7 +1462,7 @@ guiTypes = {
 				}
 			}
 		}
-		#航空機追加とか指示止めのツールバー
+		#Toolbar for adding aircraft and stopping orders
 		containerWindowType = {
 			name = "air_wing_toolbar"
 			position = {x=2 y=60}

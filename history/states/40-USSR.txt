@@ -11,9 +11,9 @@ state={
 			owner = H06
 			remove_core_of = H06
 
-			#スルグート陥落用
+			#For the fall of Surgut
 			add_claim_by = H07
-			#クラスノヤルスク陥落用
+			#For the fall of Krasnoyarsk
 			add_claim_by = H15
 			
 		}

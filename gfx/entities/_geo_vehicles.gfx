@@ -1,7 +1,7 @@
 
 objectTypes = {
 
-##フレーム
+##Frame
 
 	pdxmesh = {
 		name = "geo_motorized_frame_mesh"
@@ -12,7 +12,7 @@ objectTypes = {
 		animation = { id = "attack"			type = "geo_motorized_frame_attack_animation" }
 	}
 
-##汎用車両
+##Generic vehicle
 
 	pdxmesh = {
 		name = "geo_m1151_mesh"
@@ -123,7 +123,7 @@ objectTypes = {
 	}
 
 
-##装甲兵員运输車
+##Armored personnel carrier
 
 ##m113a1
 
@@ -175,7 +175,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_m113_with_turret_move_animation" }
 	}
 
-##m113a1サイドスカート有
+##M113A1 with side skirts
 	pdxmesh = {
 		name = "geo_m113a1_ws_mesh"
 		file = "gfx/models/units/vehicles/geo_m113a1_ws.mesh"
@@ -222,7 +222,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_m113_move_animation" }
 	}
 
-##m113a3サイドスカート有
+##M113A3 with side skirts
 
 	pdxmesh = {
 		name = "geo_m113a3_mesh"
@@ -247,7 +247,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_m113_move_animation" }
 	}
 
-##m113ウルトラ
+##M113 Ultra
 	pdxmesh = {
 		name = "geo_m113ultra_mesh"
 		file = "gfx/models/units/vehicles/geo_m113ultra.mesh"
@@ -340,7 +340,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_btr4_move_animation" }
 	}
 
-##歩兵戦闘車
+##Infantry fighting vehicle
 
 ##BMP1
 	pdxmesh = {
@@ -571,7 +571,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_m80_move_animation" }
 	}
 
-##ロソマク
+##Rosomak
 
 	pdxmesh = {
 		name = "geo_rosomak_mesh"
@@ -591,7 +591,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_rosomak_move_animation" }
 	}
 
-##パトリアAMV
+##Patria AMV
 	pdxmesh = {
 		name = "geo_patoria_amv_ifv_mesh"
 		file = "gfx/models/units/vehicles/geo_rosomak.mesh"
@@ -794,7 +794,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_btr3_move_animation" }
 	}
 
-##60式
+##Type 60
 
 	pdxmesh = {
 		name = "geo_type60_mesh"
@@ -804,7 +804,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_type60_move_animation" }
 	}
 
-##イヴェコLMV　非武装
+##Iveco LMV  unarmed
 	pdxmesh = {
 		name = "geo_ivecoLMV_mesh"
 		file = "gfx/models/units/vehicles/geo_ivecoLMV.mesh"
@@ -826,7 +826,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_ivecoLMV_move_animation" }
 	}
 
-##EE9カスカベル
+##EE-9 Cascavel
 	pdxmesh = {
 		name = "geo_ee9_mesh"
 		file = "gfx/models/units/vehicles/geo_ee9.mesh"
@@ -875,7 +875,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_ee9_move_animation" }
 	}
 
-##ランドクルーザー70
+##Land Cruiser 70
 	pdxmesh = {
 		name = "geo_land_cruiser70_mesh"
 		file = "gfx/models/units/vehicles/geo_land_cruiser70.mesh"
@@ -928,7 +928,7 @@ objectTypes = {
 		animation = { id = "move"			type = "geo_bmp3_move_animation" }
 	}
 
-##ピラーニャⅢＣ
+##Piranha IIIC
 	pdxmesh = {
 		name = "geo_piranha3c_mesh"
 		file = "gfx/models/units/vehicles/geo_pranha3c.mesh"

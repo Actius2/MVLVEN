@@ -1,5 +1,5 @@
 ﻿units = {
-	####ドーバー 3501
+	####Dover 3501
 	division = {
 		location = 3501
 		division_template = "TSF Division"
@@ -8,7 +8,7 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "TornadeADV（欧州）"
+				version_name = "TornadeADV (EU)"
 			}
 		}
 	}
@@ -20,7 +20,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "JA-37（欧州）"
+				version_name = "JA-37 (EU)"
 			}
 		}
 	}
@@ -32,7 +32,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "JAS-39（欧州）"
+				version_name = "JAS-39 (EU)"
 			}
 		}
 	}
@@ -98,9 +98,9 @@
 		start_experience_factor = 0.2
 	}
 	
-	##間 11446
+	##In between 11446
 	division = {
-		name = "第131TSF Regiment"
+		name = "131st TSF Regiment"
 		location = 11446
 		division_template = "TSF Regiment"
 		start_experience_factor = 1
@@ -108,12 +108,12 @@
 			MVLV_TSF_chassis_2_maneuver = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "Rafale（欧州）"
+				version_name = "Rafale (EU)"
 			}
 		}
 	}
 	division = {
-		name = "ツェルベルス大隊"
+		name = "Cerberus Battalion"
 		location = 11446
 		division_template = "TSF Regiment"
 		start_experience_factor = 1
@@ -126,7 +126,7 @@
 		}
 	}
 	division = {
-		name = "第13戦術竜騎兵連隊"
+		name = "13th Tactical Dragoon Regiment"
 		location = 11446
 		division_template = "TSF Regiment"
 		start_experience_factor = 1
@@ -134,7 +134,7 @@
 			MVLV_TSF_chassis_2_maneuver = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "Rafale（欧州）"
+				version_name = "Rafale (EU)"
 			}
 		}
 	}
@@ -169,7 +169,7 @@
 		start_experience_factor = 0.2
 	}
 
-	##後ろ 13070
+	##Behind 13070
 	division = {
 		location = 13070
 		division_template = "Tank Division"
@@ -201,7 +201,7 @@
 		start_experience_factor = 0.2
 	}
 
-	####ポーツマス 9458
+	####Portsmouth 9458
 	division = {
 		location = 9458
 		division_template = "TSF Division"
@@ -210,7 +210,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "JA-37（欧州）"
+				version_name = "JA-37 (EU)"
 			}
 		}
 	}
@@ -222,7 +222,7 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "TornadeADV（欧州）"
+				version_name = "TornadeADV (EU)"
 			}
 		}
 	}
@@ -234,7 +234,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "JAS-39（欧州）"
+				version_name = "JAS-39 (EU)"
 			}
 		}
 	}
@@ -364,7 +364,7 @@
 	}
 
 	
-	####シチリア  4159
+	####Sicily  4159
 	division = {
 		location = 4159
 		division_template = "TSF Division"
@@ -374,7 +374,7 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "Mirage2000（欧州）"
+				version_name = "Mirage2000 (EU)"
 			}
 		}
 	}
@@ -386,7 +386,7 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "TornadeADV（欧州）"
+				version_name = "TornadeADV (EU)"
 			}
 		}
 	}
@@ -398,7 +398,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "JA-37（欧州）"
+				version_name = "JA-37 (EU)"
 			}
 		}
 	}
@@ -509,7 +509,7 @@
 	
 	## 12047
 	division = {
-		name = "レインダンス中隊"
+		name = "Raindance Company"
 		location = 12047
 		division_template = "TSF Regiment"
 		start_experience_factor = 1
@@ -518,7 +518,7 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "TornadeADV（欧州）"
+				version_name = "TornadeADV (EU)"
 			}
 		}
 	}
@@ -548,7 +548,7 @@
 		start_experience_factor = 0.2
 	}
 	
-	####ポートサイド 12049
+	####Port Said 12049
 	division = {
 		location = 12049
 		division_template = "TSF Division"
@@ -557,7 +557,7 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "Mirage2000（欧州）"
+				version_name = "Mirage2000 (EU)"
 			}
 		}
 	}
@@ -569,12 +569,12 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "Mirage2000（欧州）"
+				version_name = "Mirage2000 (EU)"
 			}
 		}
 	}
 
-	####スエズ 4073
+	####Suez 4073
 	division = {
 		location = 4073
 		division_template = "TSF Division"
@@ -583,7 +583,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "MirageIII（欧州）"
+				version_name = "MirageIII (EU)"
 			}
 		}
 	}
@@ -596,13 +596,13 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "Mirage2000（欧州）"
+				version_name = "Mirage2000 (EU)"
 			}
 		}
 	}
 	
 	
-	####セウタ 9945
+	####Ceuta 9945
 	division = {
 		location = 9945
 		division_template = "TSF Division"
@@ -611,7 +611,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "MirageIII（欧州）"
+				version_name = "MirageIII (EU)"
 			}
 		}
 	}
@@ -623,7 +623,7 @@
 			MVLV_TSF_chassis_1_light_mod = {
 				owner = "EUR"
 				creator = EUR
-				version_name = "Mirage2000（欧州）"
+				version_name = "Mirage2000 (EU)"
 			}
 		}
 	}
@@ -733,21 +733,21 @@ air_wings = {
 			owner = "EUR"
 			amount = 1000
 		}
-		name = "AL砲撃部隊"
+		name = "AL Bombardment Unit"
 		
 		
 		transport_plane_equipment_1 = {
 			owner = "EUR"
 			amount = 5
 		}
-		name = "欧州連合宇宙軍"
+		name = "EU Space Force"
 		
 		
 		MVLV_shell_equipment_1 = {
 			owner = "EUR"
 			amount = 1000
 		}
-		name = "砲撃部隊"
+		name = "Bombardment Unit"
 		
 	}
 }
@@ -824,7 +824,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_light
 			creator = "EUR" 
-			version_name = "MirageIII（欧州）"
+			version_name = "MirageIII (EU)"
 		}
 		requested_factories = 1
 		progress = 0.1
@@ -834,7 +834,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_light_mod
 			creator = "EUR" 
-			version_name = "Mirage2000（欧州）"
+			version_name = "Mirage2000 (EU)"
 		}
 		requested_factories = 2
 		progress = 0.1
@@ -844,7 +844,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_light_mod
 			creator = "EUR" 
-			version_name = "TornadeADV（欧州）"
+			version_name = "TornadeADV (EU)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -854,7 +854,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_light
 			creator = "EUR" 
-			version_name = "JA-37（欧州）"
+			version_name = "JA-37 (EU)"
 		}
 		requested_factories = 5
 		progress = 0.1
@@ -864,7 +864,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_light
 			creator = "EUR" 
-			version_name = "JAS-39（欧州）"
+			version_name = "JAS-39 (EU)"
 		}
 		requested_factories = 20
 		progress = 0.1
@@ -874,7 +874,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_maneuver
 			creator = "EUR" 
-			version_name = "Rafale（欧州）"
+			version_name = "Rafale (EU)"
 		}
 		requested_factories = 15
 		progress = 0.1

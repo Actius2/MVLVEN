@@ -311,7 +311,7 @@ MVLV_BETA_weekly_deploy_effect = {
 			}
 			if = {
 				limit = {
-					#特定時期でない場合レーザー補給
+					#Laser resupply outside specific periods
 					OR = {
 						NOT = { has_global_flag = MVLV_underground_flag }
 						NOT = { has_global_flag = mvlv_alternative_hell_news_flag }
@@ -508,7 +508,7 @@ MVLV_underground_invasion_effect_Test = {
 
 BETA_commander_set_effect = {
 	create_field_marshal = {
-		name = BET_Fort							#要塞級
+		name = BET_Fort							#Fort class
 		gfx = GFX_BET_Fort_pic
 		traits = {
 			offensive_doctrine
@@ -522,7 +522,7 @@ BETA_commander_set_effect = {
 	}
 
 	create_field_marshal = {
-		name = BET_zunou						#頭脳級
+		name = BET_zunou						#Brain class
 		gfx = "GFX_BET_zunou_pic"
 		traits = {
 			offensive_doctrine
@@ -538,7 +538,7 @@ BETA_commander_set_effect = {
 }
 BETA_commander_set_effect2 = {
 	create_corps_commander = {
-		name = BET_soldier						#兵士級		これを✕３
+		name = BET_soldier						#Soldier class		x3 this
 		gfx = "GFX_BET_soldier_pic"
 		traits = {
 			trickster
@@ -553,7 +553,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_soldier2						#兵士級		これを✕３
+		name = BET_soldier2						#Soldier class		x3 this
 		gfx = "GFX_BET_soldier_pic"
 		traits = {
 			trickster
@@ -568,7 +568,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_soldier3					#兵士級		これを✕３
+		name = BET_soldier3					#Soldier class		x3 this
 		gfx = "GFX_BET_soldier_pic"
 		traits = {
 			trickster
@@ -583,7 +583,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Laser						#光線級		これを✕３
+		name = BET_Laser						#Laser class		x3 this
 		gfx = "GFX_BET_Laser_pic"
 		traits = {
 			trickster
@@ -598,7 +598,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Laser2						#光線級		これを✕３
+		name = BET_Laser2						#Laser class		x3 this
 		gfx = "GFX_BET_Laser_pic"
 		traits = {
 			trickster
@@ -613,7 +613,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Laser3						#光線級		これを✕３
+		name = BET_Laser3						#Laser class		x3 this
 		gfx = "GFX_BET_Laser_pic"
 		traits = {
 			trickster
@@ -629,7 +629,7 @@ BETA_commander_set_effect2 = {
 	}
 
 	create_corps_commander = {
-		name = BET_tank						#戦車級		これを✕３
+		name = BET_tank						#Tank class		x3 this
 		gfx = "GFX_BET_tank_pic"
 		traits = {
 			trickster
@@ -645,7 +645,7 @@ BETA_commander_set_effect2 = {
 	}
 
 	create_corps_commander = {
-		name = BET_Destroyer						#突撃級		これを✕３
+		name = BET_Destroyer						#Destroyer class		x3 this
 		gfx = "GFX_BET_Destroyer_pic"
 		traits = {
 			trickster
@@ -660,7 +660,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Destroyer2						#突撃級		これを✕３
+		name = BET_Destroyer2						#Destroyer class		x3 this
 		gfx = "GFX_BET_Destroyer_pic"
 		traits = {
 			trickster
@@ -675,7 +675,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Destroyer3						#突撃級		これを✕３
+		name = BET_Destroyer3						#Destroyer class		x3 this
 		gfx = "GFX_BET_Destroyer_pic"
 		traits = {
 			trickster
@@ -691,7 +691,7 @@ BETA_commander_set_effect2 = {
 	}
 
 	create_corps_commander = {
-		name = BET_Warrior						#突撃級		これを✕３
+		name = BET_Warrior						#Destroyer class		x3 this
 		gfx = "GFX_BET_Warrior_pic"
 		traits = {
 			trickster
@@ -706,7 +706,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Warrior2						#突撃級		これを✕３
+		name = BET_Warrior2						#Destroyer class		x3 this
 		gfx = "GFX_BET_Warrior_pic"
 		traits = {
 			trickster
@@ -721,7 +721,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Warrior3						#突撃級		これを✕３
+		name = BET_Warrior3						#Destroyer class		x3 this
 		gfx = "GFX_BET_Warrior_pic"
 		traits = {
 			trickster
@@ -737,7 +737,7 @@ BETA_commander_set_effect2 = {
 	}
 
 	create_corps_commander = {
-		name = BET_Grappler						#要撃級		これを✕３
+		name = BET_Grappler						#Grappler class		x3 this
 		gfx = "GFX_BET_Grappler_pic"
 		traits = {
 			trickster
@@ -752,7 +752,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Grappler2						#要撃級		これを✕３
+		name = BET_Grappler2						#Grappler class		x3 this
 		gfx = "GFX_BET_Grappler_pic"
 		traits = {
 			trickster
@@ -767,7 +767,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Grappler3					#要撃級		これを✕３
+		name = BET_Grappler3					#Grappler class		x3 this
 		gfx = "GFX_BET_Grappler_pic"
 		traits = {
 			trickster
@@ -783,7 +783,7 @@ BETA_commander_set_effect2 = {
 	}
 
 	create_corps_commander = {
-		name = BET_Heavy_Laser						#要撃級		これを✕３
+		name = BET_Heavy_Laser						#Grappler class		x3 this
 		gfx = "GFX_BET_Heavy_Laser_pic"
 		traits = {
 			trickster
@@ -798,7 +798,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Heavy_Laser2						#要撃級		これを✕３
+		name = BET_Heavy_Laser2						#Grappler class		x3 this
 		gfx = "GFX_BET_Heavy_Laser_pic"
 		traits = {
 			trickster
@@ -813,7 +813,7 @@ BETA_commander_set_effect2 = {
 		logistics_skill = 5
 	}
 	create_corps_commander = {
-		name = BET_Heavy_Laser3						#要撃級		これを✕３
+		name = BET_Heavy_Laser3						#Grappler class		x3 this
 		gfx = "GFX_BET_Heavy_Laser_pic"
 		traits = {
 			trickster

@@ -1,7 +1,7 @@
 
 objectTypes = {
 
-##2S19ムスタ
+##2S19 Msta
 	pdxmesh = {
 		name = "geo_2s19_mesh"
 		file = "gfx/models/units/tanks/geo_2s19.mesh"

@@ -9,7 +9,7 @@ state={
 			owner = H07
 			remove_core_of = H07
 
-			#エキバストゥズ陥落用
+			#For the fall of Ekibastuz
 			add_claim_by = H06
 		}
 		owner = SOV

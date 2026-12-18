@@ -10,7 +10,7 @@ state= {
 		remove_core_of = H05
 		add_core_of = EUR
 
-		#ロヴァニエミ陥落用
+		#For the fall of Rovaniemi
 		add_claim_by = H08
 
 		victory_points = { 

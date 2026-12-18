@@ -3550,8 +3550,8 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/mechanised_offensive.dds"
 		alwaystransparent = yes
 	}
-	#################################################追加ドクトリン###########################################################################
-	#######G弾
+	#################################################Additional doctrines###########################################################################
+	#######G-bomb
 	SpriteType = {
 		name = "GFX_mechanised_offensive1_medium"
 		texturefile = "gfx/interface/technologies/mechanised_offensive1.dds"
@@ -3573,7 +3573,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/blitzkrieg2.dds"
 		alwaystransparent = yes
 	}
-	###機動防御
+	###Mobile defense
 	SpriteType = {
 		name = "GFX_overwhelming_firepower1_medium"
 		texturefile = "gfx/interface/technologies/overwhelming_firepower1.dds"
@@ -3584,7 +3584,7 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/overwhelming_firepower2.dds"
 		alwaystransparent = yes
 	}
-	####密集
+	####Dense
 	SpriteType = {
 		name = "GFX_regimental_combat_teams1_medium"
 		texturefile = "gfx/interface/technologies/regimental_combat_teams1.dds"

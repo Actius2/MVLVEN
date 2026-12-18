@@ -1,7 +1,7 @@
 characters = {
 
 	AFR_Ibrahim = {
-#イブラヒム・ドーゥル
+#Ibrahim Dogulu
 	name = AFR_Ibrahim
 	portraits = {
 		army = {
@@ -36,7 +36,7 @@ characters = {
 	}
 	
 	AFR_Peres = {
-#レヴィ・ペレス
+#Levi Peres
 		name = AFR_Peres
 		
 		gender = female
@@ -80,7 +80,7 @@ characters = {
 		}
 	}
 	
-#アラブの戦姫
+#The Arabian War Princess
 	AFR_ArabQe = {
 		name = AFR_ArabQe
 		
@@ -120,7 +120,7 @@ characters = {
 		}
 	}
 	
-#サアド・アラーヴィ
+#Saad Alawi
 	AFR_Aravi = {
 		name = AFR_Aravi
 		
@@ -156,7 +156,7 @@ characters = {
 		}
 	}
 	
-#ホルシス
+#Horsis
 	AFR_Horisis = {
 		name = AFR_Horisis
 		
@@ -196,7 +196,7 @@ characters = {
 	}
 	
 	AFR_Rita = {
-#リタ・カナレス
+#Rita Canales
 		name = AFR_Rita
 		
 		gender = female
@@ -224,7 +224,7 @@ characters = {
 	}
 	
 	AFR_Varelio = {
-#ヴァレリオ・ジアコーザ	
+#Valerio Giacosa
 		name = AFR_Varelio
 		portraits = {
 			army = {
@@ -251,7 +251,7 @@ characters = {
 	}
 	
 	AFR_Monika = {
-#モニカ・ジアコーザ
+#Monica Giacosa
 		name = AFR_Monika
 		
 		gender = female

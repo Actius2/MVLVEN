@@ -9,7 +9,7 @@ state={
 		owner = H19
 		remove_core_of = H19
 
-		#ブラグエスチェンスク陥落用
+		#For the fall of Blagoveshchensk
 		add_claim_by = H16
 
 		add_core_of = CHI

@@ -1,5 +1,5 @@
 ﻿units = {
-#####ポートサイド12049
+#####Port Said 12049
 	division = {
 		location = 12049
 		division_template = "TSF Division"
@@ -22,7 +22,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "Lavi（アフリカ）"
+				version_name = "Lavi (Africa)"
 			}
 		}
 	}
@@ -35,7 +35,7 @@
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "F-4E（アフリカ）"
+				version_name = "F-4E (Africa)"
 			}
 		}
 	}
@@ -115,7 +115,7 @@
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 	}
-##その後ろ 10005
+##Behind it 10005
 	division = {
 		location = 10005
 		division_template = "Tank Division"
@@ -139,7 +139,7 @@
 		start_experience_factor = 0.2
 	}
 
-##同じく 7011
+##Same 7011
 	division = {
 		location = 7011
 		division_template = "Tank Division"
@@ -163,7 +163,7 @@
 		start_experience_factor = 0.2
 	}
 
-#####スエズ4073
+#####Suez 4073
 	division = {
 		location = 4073
 		division_template = "TSF Division"
@@ -173,7 +173,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "Kfir（アフリカ）"
+				version_name = "Kfir (Africa)"
 			}
 		}
 	}
@@ -186,7 +186,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "F-16（アフリカ）"
+				version_name = "F-16 (Africa)"
 			}
 		}
 	}
@@ -199,7 +199,7 @@
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "F-4E（アフリカ）"
+				version_name = "F-4E (Africa)"
 			}
 		}
 	}
@@ -279,7 +279,7 @@
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 	}
-##その後ろ 12004
+##Behind it 12004
 	division = {
 		location = 12004
 		division_template = "Tank Division"
@@ -303,7 +303,7 @@
 		start_experience_factor = 0.2
 	}
 
-##同じく 10126
+##Same 10126
 	division = {
 		location = 10126
 		division_template = "Tank Division"
@@ -326,7 +326,7 @@
 		division_template = "Gunship Division"
 		start_experience_factor = 0.2
 	}
-#####東部砂漠9957
+#####Eastern Desert 9957
 	division = {
 		location = 9957
 		division_template = "TSF Division"
@@ -336,7 +336,7 @@
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "F-4E（アフリカ）"
+				version_name = "F-4E (Africa)"
 			}
 		}
 	}
@@ -349,7 +349,7 @@
 			MVLV_TSF_chassis_1_heavy = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "F-4E（アフリカ）"
+				version_name = "F-4E (Africa)"
 			}
 		}
 	}
@@ -362,7 +362,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "AFR"
 				creator = EUR
-				version_name = "Mirage2000（アフリカ）"
+				version_name = "Mirage2000 (Africa)"
 			}
 		}
 	}
@@ -432,7 +432,7 @@
 		start_experience_factor = 0.2
 		start_equipment_factor = 1
 	}
-##その周り 1080
+##Around it 1080
 	division = {
 		location = 1080
 		division_template = "Tank Division"
@@ -471,7 +471,7 @@
 	}
 
 
-####イエメン対岸4985
+####Across from Yemen 4985
 	division = {
 		location = 4985
 		division_template = "TSF Division"
@@ -481,7 +481,7 @@
 			MVLV_TSF_chassis_2_light = {
 				owner = "AFR"
 				creator = SOV
-				version_name = "Mig-29（ソビエト）"
+				version_name = "Mig-29 (Soviet)"
 			}
 		}
 	}
@@ -494,7 +494,7 @@
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "F-14（アフリカ）"
+				version_name = "F-14 (Africa)"
 			}
 		}
 	}
@@ -507,7 +507,7 @@
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "F-15（アフリカ）"
+				version_name = "F-15 (Africa)"
 			}
 		}
 	}
@@ -520,7 +520,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "Mirage2000（アフリカ）"
+				version_name = "Mirage2000 (Africa)"
 			}
 		}
 	}
@@ -641,7 +641,7 @@
 	}
 
 
-####チュニス10091
+####Tunis 10091
 	division = {
 		location = 10091
 		division_template = "Tank Division"
@@ -659,7 +659,7 @@
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 	}
-##隣11969
+##Next to it 11969
 	division = {
 		location = 11969
 		division_template = "Tank Division"
@@ -677,7 +677,7 @@
 		division_template = "Infantry Division"
 		start_experience_factor = 0.2
 	}
-####セウタ9945
+####Ceuta 9945
 	division = {
 		location = 9945
 		division_template = "TSF Division"
@@ -687,7 +687,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "Mirage2000（アフリカ）"
+				version_name = "Mirage2000 (Africa)"
 			}
 		}
 	}
@@ -700,7 +700,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "Mirage2000（アフリカ）"
+				version_name = "Mirage2000 (Africa)"
 			}
 		}
 	}
@@ -713,7 +713,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "AFR"
 				creator = AFR
-				version_name = "Mirage2000（アフリカ）"
+				version_name = "Mirage2000 (Africa)"
 			}
 		}
 	}
@@ -726,7 +726,7 @@
 			MVLV_TSF_chassis_1_light = {
 				owner = "AFR"
 				creator = EUR
-				version_name = "MirageIII（欧州）"
+				version_name = "MirageIII (EU)"
 			}
 		}
 	}
@@ -926,7 +926,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_light
 			creator = "AFR" 
-			version_name = "Kfir（アフリカ）"
+			version_name = "Kfir (Africa)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -936,7 +936,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_light
 			creator = "AFR" 
-			version_name = "Lavi（アフリカ）"
+			version_name = "Lavi (Africa)"
 		}
 		requested_factories = 14
 		progress = 0.1
@@ -946,7 +946,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "AFR" 
-			version_name = "F-14（アフリカ）"
+			version_name = "F-14 (Africa)"
 		}
 		requested_factories = 10
 		progress = 0.1

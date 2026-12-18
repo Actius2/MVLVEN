@@ -48,7 +48,7 @@
  mvlv_jap_nf_construction_tt: "In production"
  mvlv_jap_nf_coastal_bunker_tt: "Build a fort on the main island's strait."
  JAP_xfj_project: "XFJ Project"
- JAP_xfj_project_desc: "Japan's Tactical Surface Fighter development has reached a dead end. Although the Shiranui has sufficient performance as a third-generation Tactical Surface Fighter, it lacks room for growth and has little future development potential. At this rate, it will clearly become obsolete quickly. In response to this, Boeing proposed a joint development plan."　
+ JAP_xfj_project_desc: "Japan's Tactical Surface Fighter development has reached a dead end. Although the Shiranui has sufficient performance as a third-generation Tactical Surface Fighter, it lacks room for growth and has little future development potential. At this rate, it will clearly become obsolete quickly. In response to this, Boeing proposed a joint development plan."
  mvlv_jap_nf1: "Operation Myojo"
  mvlv_jap_nf1_desc: ""
  mvlv_jap_nf2: "Recovery Plan"
@@ -192,7 +192,7 @@
  mvlv_jap.22.a: "A moment of silence for our heroes."
  
  
- JAP_political_restructuring_category: "Government restructuring"
+ JAP_political_restructuring_category: "Government Restructuring"
  JAP_political_restructuring_category_desc: ""
  JAP_political_restructuring_1: "Respond to Citizens' Demands"
  JAP_political_restructuring_1_desc: ""
@@ -202,7 +202,7 @@
  JAP_political_restructuring_3_desc: ""
  JAP_political_restructuring_4: "Steady Negotiations"
  JAP_political_restructuring_4_desc: ""
- JAP_political_restructuring_5: "Forcefully intervene"
+ JAP_political_restructuring_5: "Forcefully Intervene"
  JAP_political_restructuring_5_desc: ""
  # --- translated from the Japanese localisation ---
  JAP_idea_political_excessive0_desc:0 "Even an incompetent government cannot ignore the existence of the Strategic Studies Group."

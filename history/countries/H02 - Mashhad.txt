@@ -1,4 +1,4 @@
-capital = 416#首都
+capital = 416#Capital
 
 1999.1.1 = {
 	#oob = "H02_1999"
@@ -6,10 +6,10 @@ capital = 416#首都
 	add_to_war = {
 		targeted_alliance = BET
 		enemy = UNI
-	}	#戦争状態を設定
+	}	#Set war status
 	set_technology = {
-		#初期研究を定義
-		###陸軍ドクトリン###
+		#Define starting research
+		###Land doctrine###
 		pocket_defence = 1
 		defence_in_depth = 1
 		peoples_army = 1
@@ -19,20 +19,20 @@ capital = 416#首都
 		MVLV_beta_tec = 1
 	}
 	add_ideas = {
-		#初期国家精神を定義
+		#Define starting national spirits
 		hive_phase_4
 		limited_exports
 		limited_conscription
 		partial_economic_mobilisation
 	}
-	set_convoys = 0	#初期輸送船数を定義
+	set_convoys = 0	#Define starting convoys
 }
 
-set_stability = 1#初期安定度を定義
-set_war_support = 1#初期戦争協力度を定義
+set_stability = 1#Define starting stability
+set_war_support = 1#Define starting war support
 
 set_politics = {
-	#初期政体を定義
+	#Define starting government
 	ruling_party = fascism
 	last_election = "1936.1.1"
 	election_frequency = 48
@@ -40,13 +40,13 @@ set_politics = {
 }
 
 set_popularities = {
-	#初期支持率を定義
+	#Define starting popularity
 	fascism = 100
 }
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
-	name = "頭脳級"
+	name = "Brain Class"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "GFX_BET_zunou_pic"
 	expire = "2040.1.1"
@@ -56,7 +56,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "頭脳級"
+	name = "Brain Class"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "GFX_BET_zunou_pic"
 	expire = "2040.1.1"
@@ -66,7 +66,7 @@ create_country_leader = {
 }
 
 create_country_leader = {
-	name = "頭脳級"
+	name = "Brain Class"
 	desc = "POLITICS_Hirohito_DESC"
 	picture = "GFX_BET_zunou_pic"
 	expire = "2040.1.1"
@@ -75,7 +75,7 @@ create_country_leader = {
 	}
 }
 
-###初期将軍及び元帥を定義###
+###Define starting generals and field marshals###
 
 
-###初期提督を定義###
+###Define starting admirals###

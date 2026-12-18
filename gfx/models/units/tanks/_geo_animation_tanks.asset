@@ -1,4 +1,4 @@
-##M48パットン
+##M48 Patton
 animation = {
 	name = "geo_m48_idle_animation"
 	file = "geo_m48_idle.anim"
@@ -54,7 +54,7 @@ animation = {
 	file = "geo_kf51_attack.anim"
 }
 
-##レオパルド2
+##Leopard 2
 animation = {
 	name = "geo_leo2a4_idle_animation"
 	file = "geo_leo2a4_idle.anim"
@@ -68,7 +68,7 @@ animation = {
 	file = "geo_leo2a4_attack.anim"
 }
 
-##M1エイブラムス
+##M1 Abrams
 animation = {
 	name = "geo_m1a1_idle_animation"
 	file = "geo_m1a1_idle.anim"
@@ -82,7 +82,7 @@ animation = {
 	file = "geo_m1a1_attack.anim"
 }
 
-##M60パットン
+##M60 Patton
 animation = {
 	name = "geo_m60_idle_animation"
 	file = "geo_m60_idle.anim"
@@ -96,7 +96,7 @@ animation = {
 	file = "geo_m60_attack.anim"
 }
 
-##90式戦車
+##Type 90 tank
 animation = {
 	name = "geo_type90_idle_animation"
 	file = "geo_type90_idle.anim"
@@ -110,7 +110,7 @@ animation = {
 	file = "geo_type90_attack.anim"
 }
 
-##レオパルド1
+##Leopard 1
 animation = {
 	name = "geo_leo1_idle_animation"
 	file = "geo_leo1_idle.anim"
@@ -124,7 +124,7 @@ animation = {
 	file = "geo_leo1_attack.anim"
 }
 
-##2S19ムスタ
+##2S19 Msta
 animation = {
 	name = "geo_2s19_idle_animation"
 	file = "geo_2s19_idle.anim"

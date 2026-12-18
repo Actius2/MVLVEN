@@ -1,6 +1,6 @@
 characters = {
 
-	#ユリウス・レイ・ドラクロア
+	#Julius Ray Delacroix
 	SRD_Julius = {
 		name = SRD_Julius
 
@@ -37,7 +37,7 @@ characters = {
 		}
 	}
 	
-	#ローザ・デバーヌ
+	#Rosa Devane
 	SRD_Roza = {
 		name = SRD_Roza
 		gender = female
@@ -67,7 +67,7 @@ characters = {
 			legacy_id = -1
 		}
 	}
-	#ニーナ・デュジー
+	#Nina Dusy
 	SRD_Nina = {
 		name = SRD_Nina
 		gender = female
@@ -96,7 +96,7 @@ characters = {
 			legacy_id = -1
 		}
 	}
-	#ルイアベリア・デュジー
+	#Luiaberia Dusy
 	SRD_Louiabelia = {
 		name = SRD_Louiabelia
 		gender = female
@@ -125,7 +125,7 @@ characters = {
 			legacy_id = -1
 		}
 	}
-	#ザイーナ・デュジー
+	#Zaina Dusy
 	SRD_Zaina = {
 		name = SRD_Zaina
 		gender = female
@@ -154,7 +154,7 @@ characters = {
 			legacy_id = -1
 		}
 	}
-	#ニーシャ・トゥエージ
+	#Nisha Tuaji
 	SRD_Nisha = {
 		name = SRD_Nisha
 		gender = female

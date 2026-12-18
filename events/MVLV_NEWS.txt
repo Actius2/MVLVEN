@@ -1,15 +1,15 @@
 add_namespace = mvlv_news
 
 #____________________________________________________________
-#用途
-#ニュース
+#Purpose
+#News
 #
-#id:mvlv_news.1 effect:ハイヴ占領
-#id:mvlv_news.2 effect:ハイヴBETA占領
+#id:mvlv_news.1 effect: hive occupied
+#id:mvlv_news.2 effect: hive occupied by the BETA
 #
-#id:mvlv_news.8-9 effect:佐渡島関連
-#id:mvlv_news.10 effect:難易度変更通知
-#id:mvlv_news.11 ～ 13 effect:裏地獄用関連イベント
+#id:mvlv_news.8-9 effect: Sado Island related
+#id:mvlv_news.10 effect: difficulty change notification
+#id:mvlv_news.11 ~ 13 effect: events for the hidden hell difficulty
 #
 #
 #
@@ -43,7 +43,7 @@ news_event = {
 		name = mvlv_news.2.a
 	}
 }
-#佐渡陥落のニュース
+#News of the fall of Sado
 news_event = {
 	id = mvlv_news.3
 	desc = mvlv_news.3.d
@@ -214,7 +214,7 @@ news_event = {
 	}
 }
 
-####佐渡島退避
+####Sado Island evacuation
 country_event = {
 	id = mvlv_news.8
 	desc = mvlv_news.8.d
@@ -258,7 +258,7 @@ country_event = {
 		name = mvlv_news.8.a
 	}
 }
-####佐渡島消滅
+####Sado Island destroyed
 country_event = {
 	id = mvlv_news.9
 	desc = mvlv_news.9.d
@@ -266,7 +266,7 @@ country_event = {
 	picture = GFX_mvlv_G0
 	is_triggered_only = yes
 	immediate = {
-		#予備退避
+		#Backup evacuation
 		hidden_effect = {
 			789 = {
 				teleport_armies = { limit = { is_in_faction_with = UNI } to_state = 792 }
@@ -282,7 +282,7 @@ country_event = {
 					# days = 3
 				# }
 			}
-			#オンアクションで記述
+			#Written as an on_action
 
 			SRD = {
 				transfer_state = 789
@@ -345,11 +345,11 @@ news_event = {
 #set_province_name = { id = 325 name = "New Name" }
 #goto_province = 325
 #launch_nuke = { province = 1234 }
-#G弾の投下は可能なら戦略研究部（戦争中じゃないから難しい？）
-#G弾関連のonacは国連側限定で発生するように変更する。
+#If possible the G-bomb drop should be the Strategic Research Department (hard since it isn't at war?)
+#Change the G-bomb on_actions so they only fire on the UN side.
 
-#裏ルートニュース
-#可能なら画像を変える
+#Hidden route news
+#Change the picture if possible
 news_event = {
 	id = mvlv_news.11
 	desc = mvlv_news.11.d
@@ -393,21 +393,21 @@ news_event = {
 	}
 }
 
-#ストーリー開始通知用
+#For the story start notification
 news_event = {
 	id = mvlv_news.14
 	desc = mvlv_news.14.d
 	title = mvlv_news.14.t
 	#picture = GFX_mvlv_hive_uncapitulation
 	
-	#正しく機能するか要テスト
+	#Needs testing to see if it works correctly
 	is_triggered_only = yes
 
 	option = {
 		name = mvlv_news.14.a
 	}
 }
-#初回難易度選択通知
+#First difficulty selection notification
 news_event = {
 	id = mvlv_news.15
 	desc = mvlv_news.15.d

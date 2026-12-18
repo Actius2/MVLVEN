@@ -1,5 +1,5 @@
 
-##フレーム
+##Frame
 
 animation = {
 	name = "geo_motorized_frame_attack_animation"
@@ -64,7 +64,7 @@ animation = {
 	file = "geo_m113_with_turret_move.anim"
 }
 
-#m113ウルトラ
+#M113 Ultra
 
 animation = {
 	name = "geo_m113ultra_attack_animation"
@@ -192,7 +192,7 @@ animation = {
 	file = "geo_ypr765pri50_move.anim"
 }
 
-##BMCキプリ
+##BMC Kirpi
 
 animation = {
 	name = "geo_kipri_attack_animation"
@@ -226,7 +226,7 @@ animation = {
 	file = "geo_m80_move.anim"
 }
 
-##ロソマク
+##Rosomak
 
 animation = {
 	name = "geo_rosomak_attack_animation"
@@ -258,7 +258,7 @@ animation = {
 	file = "geo_rosomak_m3_move.anim"
 }
 
-##パトリアAMV
+##Patria AMV
 
 animation = {
 	name = "geo_patoria_amv_attack_animation"
@@ -309,7 +309,7 @@ animation = {
 	file = "geo_btr3_move.anim"
 }
 
-##６０式
+##Type 60
 animation = {
 	name = "geo_type60_idle_animation"
 	file = "geo_type60_idle.anim"
@@ -320,7 +320,7 @@ animation = {
 	file = "geo_type60_move.anim"
 }
 
-##イヴェコLMV
+##Iveco LMV
 animation = {
 	name = "geo_ivecoLMV_idle_animation"
 	file = "geo_ivecoLMV_idle.anim"
@@ -331,7 +331,7 @@ animation = {
 	file = "geo_ivecoLMV_move.anim"
 }
 
-##EE9カスカベル
+##EE-9 Cascavel
 animation = {
 	name = "geo_ee9_attack_animation"
 	file = "geo_ee9_attack.anim"
@@ -345,7 +345,7 @@ animation = {
 	file = "geo_ee9_move.anim"
 }
 
-##ランドクルーザー
+##Land Cruiser
 animation = {
 	name = "geo_landcruiser70_idle_animation"
 	file = "geo_landcruiser70_idle.anim"
@@ -373,7 +373,7 @@ animation = {
 	file = "geo_bmp3_move.anim"
 }
 
-##ピラーニャⅢ
+##Piranha III
 animation = {
 	name = "geo_piranha3c_attack_animation"
 	file = "geo_piranha3c_attack.anim"

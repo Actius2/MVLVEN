@@ -58,7 +58,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -71,7 +71,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -84,7 +84,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -97,7 +97,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -110,7 +110,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -123,7 +123,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -136,7 +136,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -149,7 +149,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -162,7 +162,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-18EF（アメリカ）"
+				version_name = "F-18EF (USA)"
 			}
 		}
 	}
@@ -186,7 +186,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -199,7 +199,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -212,7 +212,7 @@ units = {
 			MVLV_TSF_chassis_2_light = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-16（アメリカ）"
+				version_name = "F-16 (USA)"
 			}
 		}
 	}
@@ -225,7 +225,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -238,7 +238,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -251,7 +251,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -264,7 +264,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -277,7 +277,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -290,7 +290,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -303,7 +303,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-15E（アメリカ）"
+				version_name = "F-15E (USA)"
 			}
 		}
 	}
@@ -316,7 +316,7 @@ units = {
 			MVLV_TSF_chassis_2_heavy = {
 				owner = "USA"
 				creator = USA
-				version_name = "F-18（アメリカ）"
+				version_name = "F-18 (USA)"
 			}
 		}
 	}
@@ -591,20 +591,20 @@ air_wings = {
 			owner = "USA" 
 			amount = 2
 		}
-		name = "G弾投下部隊"
+		name = "G-Bomb Drop Unit"
 		
 		
 		MVLV_AL_shell_equipment_1  = {
 			owner = "USA"
 			amount = 1000
 		}
-		name = "AL弾投射艦隊"
+		name = "AL Shell Launch Fleet"
 		
 		transport_plane_equipment_1 = {
 			owner = "USA"
 			amount = 5
 		}
-		name = "通常弾投射艦隊"
+		name = "Conventional Shell Launch Fleet"
 		# name = ""
 		# jet_tac_bomber_equipment_2 = {
 		# 	owner = "USA"
@@ -623,7 +623,7 @@ air_wings = {
 			owner = "USA"
 			amount = 5
 		}
-		name = "軌道降下駆逐艦"
+		name = "Orbital Diver Destroyer"
 	}
 
 }
@@ -700,7 +700,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_light
 			creator = "USA" 
-			version_name = "F-16（アメリカ）"
+			version_name = "F-16 (USA)"
 		}
 		requested_factories = 40
 		progress = 0.1
@@ -710,7 +710,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "USA" 
-			version_name = "F-18EF（アメリカ）"
+			version_name = "F-18EF (USA)"
 		}
 		requested_factories = 10
 		progress = 0.1
@@ -720,7 +720,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "USA" 
-			version_name = "F-15E（アメリカ）"
+			version_name = "F-15E (USA)"
 		}
 		requested_factories = 35
 		progress = 0.1

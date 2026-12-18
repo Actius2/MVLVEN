@@ -28,7 +28,7 @@ sub_units = {
 		training_time = 60
 		weight = 2
 		supply_consumption = 0.01
-		#偵察、無線機能
+		#Reconnaissance, radio functions
 		recon = 0.5
 		initiative = 0.1
 		plains = {

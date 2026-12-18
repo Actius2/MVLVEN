@@ -1,4 +1,4 @@
-#支援運用
+#Support operations
 support_tsf_operation = {
     track = tsf
     name = SUBDOCTRINE_SUPPORT_TSF_OPERATION
@@ -57,13 +57,13 @@ support_tsf_operation = {
         artillery_groups = {
         #3
             category_MVLV_tsf_support_family = {
-                reliability_factor = 0.05 #要観察
+                reliability_factor = 0.05 #Needs observation
             }
         }
         dedicated_air_support = {
         #4
             category_MVLV_tsf_support_family = {
-                maximum_speed = 0.1 #要観察
+                maximum_speed = 0.1 #Needs observation
             }
         }
         weakpoint_studies = {
@@ -82,7 +82,7 @@ support_tsf_operation = {
     }
 }
 
-#機動強襲
+#Mobile strike
 mobile_assault = {
     track = tsf
     name = SUBDOCTRINE_MOBILE_ASSAULT
@@ -358,7 +358,7 @@ mobile_assault = {
     }
 }
 
-#密集近接
+#Dense close combat
 close_quarters_combat = {
     track = tsf
     name = SUBDOCTRINE_CLOSE_QUARTERS_COMBAT
@@ -513,7 +513,7 @@ close_quarters_combat = {
     }
 }
 
-#対光線戦
+#Anti-laser warfare
 laser_jagd_tactics = {
     track = tsf
     name = SUBDOCTRINE_LASER_JAGD_TACTICS

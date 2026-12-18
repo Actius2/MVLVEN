@@ -1,155 +1,155 @@
-﻿#マブラヴ Mod
+﻿#Muv-Luv Mod
 
 
-#= 出演 =
+#= Cast =
 
-#マブラヴオルタネイティヴ
+#Muv-Luv Alternative
 
-アルフレッド・ウォーケン
-イルマ・テスレフ
-パウル・ラダビノッド
-彩峰 慧
-斑鳩 崇継
-伊隅 あきら
-伊隅 みちる
-戎 美凪
-鑑 純夏
-風間 祷子
-柏木 晴子
-神代 巽
-煌武院 悠陽
-香月 夕呼
-駒木 咲代子
-榊 千鶴
-狭霧 尚哉
-白銀 武
-神宮寺 まりも
-涼宮 茜
-涼宮 遙
-珠瀬 壬姫
-月詠 真那
-月詠 真耶
-巴 雪乃
-速瀬 水月
-御剣 冥夜
-宗像 美冴
-社 霞
-鎧衣 美琴
-
-----------------
-#マブラヴオルタネイティヴ トータル・イクリプス
-
-イェジー・サンダーク
-イブラヒム・ドーゥル
-イーニァ・シェスチナ
-ヴァレリオ・ジアコーザ
-オルソン
-ガイロス・マクラウド
-キース・ブレイザー
-クリスカ・ビャーチェノワ
-クリストファー
-グネーシン
-シャロン・エイム
-ステラ・ブレーメル
-タリサ・マナンダル
-トーニャ・ウペンスコナ
-ナスターシャ・イヴァノワ
-ナタリー・デュクレール
-ニイラム・ラワムナンド
-マーティカ・ビャーチェノワ
-フィカーツィア・ラトロワ
-フェーベ・テオドラキス
-ベリャーエフ
-ユウヤ・ブリッジス
-リダ・カナレス
-リトヴィネンコ
-レオン・クゼ
-レベッカ・リント
-ロゴフスキー
-雨宮 まりこ
-巌谷 榮二
-指導者
-崇宰 恭子
-篁 唯依
-崔 亦菲
-李 玲美
-慮 雅華
-王 壽鳳
+Alfred Walken
+Irma Thesleff
+Paul Radhabinod
+Ayamine Kei
+Ikaruga Takatsugu
+Isumi Akira
+Isumi Michiru
+Ebisu Minagi
+Kagami Sumika
+Kazama Touko
+Kashiwagi Haruko
+Kamiyo Tatsumi
+Koubuin Yuuhi
+Kouzuki Yuuko
+Komaki Sayoko
+Sakaki Chizuru
+Sagiri Naoya
+Shirogane Takeru
+Jinguuji Marimo
+Suzumiya Akane
+Suzumiya Haruka
+Tamase Miki
+Tsukuyomi Mana
+Tsukuyomi Maya
+Tomoe Yukino
+Hayase Mitsuki
+Mitsurugi Meiya
+Munakata Misae
+Yashiro Kasumi
+Yoroi Mikoto
 
 ----------------
-#マブラヴオルタネイティヴ クロニクルズ
+#Muv-Luv Alternative Total Eclipse
 
-アンリ・ギーツェン
-イルフリーデ・フォイルナー
-ウィルバート・コリンズ
-ヴィルフリート・アイヒベルガー
-ヴォルフガング・ブラウアー
-エレン・エイス
-ゲルハルト・ララーシュタイン
-ジークリンデ・ファーレンホルスト
-ダリル・マクマナス
-ヒュー・ウィンストン
-ヘルガローゼ・ファルケンマイヤー
-ベルナデット・リヴィエール
-ブリギッテ・ヴェスターナッハ
-メルヴィナ・アードヴァニー
-モニカ・ジアコーザ
-リリア・シェルベリ
-レア・ゲグラン
-ルナテレジア・ヴィッツレーベン
-浅葱 みのり
-伊隅 まりか
-伊隅 やよい
-大上 律子
-楠本 さやか
-千堂 柚香
-龍浪 響
-真壁 清十郎
-松風 諒一
-美桜乃 雫
-
-----------------
-#君が望む永遠
-
-香月 モトコ
-
-----------------
-#マブラヴオルタネイティヴ ストライクフロンティア
-
-キャロライン・シールズ
-
+Jerzy Sandek
+Ibrahim Dogulu
+Inia Sestina
+Valerio Giacosa
+Olson
+Gairos McLeod
+Keith Blazer
+Cryska Barchenowa
+Christopher
+Gnesin
+Sharon Aim
+Stella Bremer
+Talisa Manandal
+Tonya Uspenskova
+Nastasha Ivanova
+Natalie Duclair
+Nirum Rawamunando
+Martika Barchenowa
+Fikatsia Latrova
+Phoebe Theodorakis
+Belyaev
+Yuuya Bridges
+Rida Canales
+Litvinenko
+Leon Kuze
+Rebecca Lint
+Rogovsky
+Amamiya Mariko
+Iwaya Eiji
+Leader
+Takatsukasa Kyouko
+Takamura Yui
+Cui Yifei
+Li Lingmei
+Lu Yahua
+Wang Shoufeng
 
 ----------------
-#= 出典 =
+#Muv-Luv Alternative Chronicles
+
+Henri Guichen
+Irfried Eisner
+Wilbert Collins
+Wilfried Eichberger
+Wolfgang Brauer
+Ellen Eiss
+Gerhard Lahrerstein
+Sieglinde Fahrenholtz
+Daryl McManus
+Hugh Winston
+Helgarose Falkenmayer
+Bernadette Rivière
+Brigitte Westernach
+Melvina Ardvany
+Monica Giacosa
+Lilia Kjellberg
+Léa Gegran
+Lunateresia Witzleben
+Asagi Minori
+Isumi Marika
+Isumi Yayoi
+Oogami Ritsuko
+Kusumoto Sayaka
+Sendou Yuzuka
+Tatsunami Hibiki
+Makabe Seijuurou
+Matsukaze Ryouichi
+Mioono Shizuku
+
+----------------
+#Kimi ga Nozomu Eien
+
+Kouzuki Motoko
+
+----------------
+#Muv-Luv Alternative Strike Frontier
+
+Caroline Shields
+
+
+----------------
+#= Sources =
 
 #Game
 
-君が望む永遠
-マブラヴ アンリミテッド
-マブラヴオルタネイティヴ
-マブラヴオルタネイティヴ トータル・イクリプス
-マブラヴオルタネイティヴ トータル・イクリプス 帝都燃ゆ
-マブラヴオルタネイティヴ シュヴァルツェスマーケン 紅血の紋章
-マブラヴオルタネイティヴ シュヴァルツェスマーケン 殉教者たち
-マブラヴオルタネイティヴ クロニクルズ 01~04
-マブラヴオルタネイティヴ ストライクフロンティア
+Kimi ga Nozomu Eien
+Muv-Luv Unlimited
+Muv-Luv Alternative
+Muv-Luv Alternative Total Eclipse
+Muv-Luv Alternative Total Eclipse: The Imperial Capital Burns
+Muv-Luv Alternative Schwarzesmarken: Crest of Crimson Blood
+Muv-Luv Alternative Schwarzesmarken: The Martyrs
+Muv-Luv Alternative Chronicles 01~04
+Muv-Luv Alternative Strike Frontier
 
-#書籍
+#Books
 
 Muv-Luv Alternative CODEX
 https://store.steampowered.com/app/1251940/MuvLuv_Alternative_CODEX/
 
-#映像
+#Video
 
-マブラヴオルタネイティヴ トータル・イクリプス
+Muv-Luv Alternative Total Eclipse
 https://muv-luv-te-anime.com/
 
-マブラヴオルタネイティヴ シュヴァルツェスマーケン
+Muv-Luv Alternative Schwarzesmarken
 https://schwarzesmarken-anime.jp/
 
 #WEB
 
-マブラヴ　オルタネイティヴ まとめWiki
+Muv-Luv Alternative summary wiki
 https://www9.atwiki.jp/alternative
 
 Muv-luv wiki English
@@ -157,13 +157,11 @@ http://muvluv.wikia.com/wiki/Muv-Luv_Wiki
 
 
 ----------------
-#謝辞
+#Acknowledgments
 
-このModはマブラヴを開発し、世に出してくれた人たちが
-いなければ作成されませんでした。
-マブラヴに関わった人全てに格別の感謝をいたします。
-
-
+This mod could not have been made without the people
+who developed Muv-Luv and brought it into the world.
+Our special thanks to everyone involved with Muv-Luv.
 
 
 
@@ -171,9 +169,11 @@ http://muvluv.wikia.com/wiki/Muv-Luv_Wiki
 
 
 
-このModを遊んでくれた
 
-そなたに、心よりの感謝を
+
+To you, who played this mod,
+
+our heartfelt thanks
 
 
 

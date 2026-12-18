@@ -741,7 +741,7 @@ technologies = {
 
 
 	#########
-	#エンジン
+	#Engine
 	MVLV_research_engine_1 = {
 		research_cost = 0.8
 		start_year = 1973
@@ -2110,7 +2110,7 @@ technologies = {
 			factor = 12
 		}
 	}
-####暫定封印処置
+####Temporarily sealed off
 	MVLV_research_support_assault_cannon_1 = {
 		research_cost = 0.5
 		start_year = 1973

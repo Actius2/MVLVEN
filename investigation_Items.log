@@ -2202,25 +2202,25 @@
 [22:36:28][1999.08.01.01][equipmentpool.cpp:1369]: Country "OSE" does not have any equipment variant for type "MVLV_TSF_chassis_1_heavy" version 0 created by "OSE".
 [22:36:28][1999.08.01.01][equipmentpool.cpp:1369]: Country "EUR" does not have any equipment variant for type "MVLV_TSF_chassis_1_light" version 0 created by "EUR".
 
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 2 -  ラティウム has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 219 -  モスクワ has too many buildings : -2
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 446 -  カイロ has too many buildings : -5
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 447 -  アレクサンドリア has too many buildings : -5
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 467 -  マニトバ has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 469 -  サスカチュワン has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 470 -  アルバータ has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 516 -  ハタンガハイヴ has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 528 -  九州 has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 543 -  マダガスカル has too many buildings : -22
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 574 -  オリョクミンスクハイヴ has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 633 -  マーシャル諸島 has too many buildings : -12
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 645 -  硫黄島 has too many buildings : -6
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 682 -  オンタリオ北部 has too many buildings : -2
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 708 -  コモロ諸島 has too many buildings : -26
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 789 -  佐渡島ハイヴ has too many buildings : -7
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 794 -  ヴェルホヤンスクハイヴ has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 795 -  ノギンスクハイヴ has too many buildings : -1
-[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 796 -  ボパールハイヴ has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 2 -  Latium has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 219 -  Moscow has too many buildings : -2
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 446 -  Cairo has too many buildings : -5
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 447 -  Alexandria has too many buildings : -5
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 467 -  Manitoba has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 469 -  Saskatchewan has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 470 -  Alberta has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 516 -  Khatanga Hive has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 528 -  Kyushu has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 543 -  Madagascar has too many buildings : -22
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 574 -  Olyokminsk Hive has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 633 -  Marshall Islands has too many buildings : -12
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 645 -  Iwo Jima has too many buildings : -6
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 682 -  Northern Ontario has too many buildings : -2
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 708 -  Comoros has too many buildings : -26
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 789 -  Sado Island Hive has too many buildings : -7
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 794 -  Verkhoyansk Hive has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 795 -  Noginsk Hive has too many buildings : -1
+[22:36:28][1999.08.01.01][gamestate.cpp:6605]: 796 -  Bhopal Hive has too many buildings : -1
 [22:36:28][1999.08.01.01][pdx_audio.cpp:1040]: Missing sound effect: Spy_Map_Mode_Select_Agent
 [22:36:28][1999.08.01.01][pdx_audio.cpp:1040]: Missing sound effect: ui_ship_designer_role_entry
 [22:36:28][1999.08.01.01][pdx_audio.cpp:1040]: Missing sound effect: ui_ship_designer_role_entry

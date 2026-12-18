@@ -36,7 +36,7 @@
  CHI_CAS_equipment_1:0 "Boom Six"
  CHI_CAS_equipment_1_short:0 "H-6"
  strategic_bomber:0 "G-Bomb Projector"
- strategic_bomber1:0 "G-Bomb Projector"
+ strategic_bomber1:0 "G-Bomb Launcher"
  CHI_strategic_bomber1:0 "G-Bomb Projector"
  JAP_strategic_bomber1:0 "G-Bomb Projector"
  UNI_strategic_bomber1:0 "G-Bomb Projector"
@@ -105,13 +105,13 @@
  MVLV_AL_shell_equipment_1_short:0 "Advanced AL"
  MVLV_AL_shell_equipment_1_desc:0 "When evaporated by lasers, Anti-Laser Munitions explode into a dense cloud of heavy metals that makes lasers weaker and less accurate. This model leverages denser packing and an arrangement that increases the effective coverage of the heavy metal cloud."
 
- #通常弹
- #cas:1 "通常弹"
- #CAS_equipment:0 "通常弹"
- #CAS_equipment_desc:0 "通常弹"
- #CAS_equipment_2:0 "多用途运输炮弹"
- #CAS_equipment_2_short:0 "通常弹"
- #CAS_equipment_2_desc:0 "通常弹"
+ # Conventional shell
+ # cas:1 "Conventional shell"
+ # CAS_equipment:0 "Conventional shell"
+ # CAS_equipment_desc:0 "Conventional shell"
+ # CAS_equipment_2:0 "Multi-purpose transport shell"
+ # CAS_equipment_2_short:0 "Conventional shell"
+ # CAS_equipment_2_desc:0 "Conventional shell"
 
  #Conventional Munitions
  cas:1 "Conventional Munition"

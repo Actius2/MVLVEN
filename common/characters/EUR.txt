@@ -2,7 +2,7 @@ characters = {
 
 
 	EUR_Daw = {
-#アーサー・ダウディング
+#Arthur Dowding
 		name = EUR_Daw
 		
 		gender = female
@@ -46,7 +46,7 @@ characters = {
 	}
 	
 	EUR_Alexander = {
-#エリー・アレクサンダー
+#Ellie Alexander
 		name = EUR_Alexander
 		
 		gender = female
@@ -94,7 +94,7 @@ characters = {
 	}
 
 	EUR_Villefried = {
-#ヴィルフリート・アイヒベルガー
+#Wilfried Eichberger
 		name = EUR_Villefried
 		portraits = {
 			army = {
@@ -133,7 +133,7 @@ characters = {
 	}
 	
 	EUR_Sieglinde = {
-#ジークリンデ・フォン・ファーレンホルスト
+#Sieglinde von Fahrenholtz
 		name = EUR_Sieglinde
 		
 		gender = female
@@ -176,7 +176,7 @@ characters = {
 	}
 	
 	EUR_Gerhard = {
-#ゲルハルト・ララーシュタイン
+#Gerhard Lahrerstein
 		name = EUR_Gerhard
 		
 		portraits = {
@@ -214,7 +214,7 @@ characters = {
 	}
 	
 	EUR_Brigitte = {
-#ブリギッテ・ヴェスターナッハ
+#Brigitte Westernach
 		name = EUR_Brigitte
 		
 		gender = female
@@ -247,7 +247,7 @@ characters = {
 	}
 	
 	EUR_Bernadette = {
-#ベルナデット・リヴィエール
+#Bernadette Rivière
 		name = EUR_Bernadette
 		
 		gender = female
@@ -283,7 +283,7 @@ characters = {
 	}
 	
 	EUR_Ilfriede = {
-#イルフリーデ・フォイルナー
+#Irfried Eisner
 		name = EUR_Ilfriede
 		
 		gender = female
@@ -314,7 +314,7 @@ characters = {
 	}
 	
 	EUR_Lunateresia = {
-#ルナテレジア・ヴィッツレーベン
+#Lunateresia Witzleben
 		name = EUR_Lunateresia
 		
 		gender = female
@@ -348,7 +348,7 @@ characters = {
 	}
 	
 	EUR_Helgarose = {
-#ヘルガローゼ・フォン・ファルケンマイヤー
+#Helgarose von Falkenmayer
 		name = EUR_Helgarose
 		
 		gender = female
@@ -379,7 +379,7 @@ characters = {
 	}
 	
 	EUR_Stella = {
-#ステラ・ブレーメル
+#Stella Bremer
 		name = EUR_Stella
 		
 		gender = female
@@ -413,7 +413,7 @@ characters = {
 	}
 
 	EUR_Wolfgang = {
-#ヴォルフガング・ブラウアー
+#Wolfgang Brauer
 		name = EUR_Wolfgang
 		
 		portraits = {
@@ -444,7 +444,7 @@ characters = {
 	}
 	
 	EUR_Winston = {
-#ヒュー・ウィンストン
+#Hugh Winston
 		name = EUR_Winston
 		
 		portraits = {
@@ -477,7 +477,7 @@ characters = {
 	}
 	
 	EUR_Auvergne = {
-#ヴィヴィアン・D・オービニュ
+#Vivienne D'Aubigné
 		name = EUR_Auvergne
 		
 		gender = female

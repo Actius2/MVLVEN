@@ -1,4 +1,4 @@
-#機動防御
+#Mobile defense
 mobile_defense = {
     track = armor
     name = SUBDOCTRINE_MOBILE_DEFENCE
@@ -62,7 +62,7 @@ mobile_defense = {
         }
     }
 }
-#漸減作戦
+#Attrition operations
 attrition_strategy = {
     track = armor
     name = SUBDOCTRINE_ATTRITION_STRATEGY
@@ -128,7 +128,7 @@ attrition_strategy = {
         }
     }
 }
-#高回転運用
+#High-turnover operations
 high_rotation = {
     track = armor
     name = SUBDOCTRINE_HIGH_ROTATION
@@ -189,7 +189,7 @@ high_rotation = {
         }
     }
 }
-#諸兵科連携
+#Combined arms
 arms_cooperation = {
     track = armor
     name = SUBDOCTRINE_ARMS_COOPERATION

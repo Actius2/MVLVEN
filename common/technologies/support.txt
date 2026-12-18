@@ -117,7 +117,7 @@ technologies = {
 	#basic_train
 	#wartime_train
 	
-	#砲兵か歩兵タブへの移動。多分カントリテックツリーをいじる
-	#もしくは砲兵派生で
+	#Move to the artillery or infantry tab. Probably by editing the country tech tree
+	#Or as an artillery offshoot
 
 }

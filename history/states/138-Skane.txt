@@ -13,7 +13,7 @@ state={
 
 		
 
-		#ミンスク陥落用
+		#For the fall of Minsk
 		add_claim_by = H05
 
 		victory_points = {

@@ -1,103 +1,103 @@
-このModはmuvluvCNをベースに1.10.8のMuvLuv JPおよび修正パッチのMvlv_testの内容で更新するものです。
+This mod is based on muvluvCN and updated with the contents of MuvLuv JP for 1.10.8 and the Mvlv_test fix patch.
 This Mod is based on muvluvCN and updates it with the contents of MuvLuv JP 1.10.8 and the patch Mvlv_test.
 
-このmodは複数のDLCを前提に制作されています。
-詳しくはmodページで必須DLCを確認してください。
+This mod is built on the assumption that you own several DLCs.
+See the mod page for the required DLCs.
 This mod is designed to require multiple DLC.
 Please check the required DLC on the mod page for details.
 
-※テストが不十分な可能性があるのでバグが残っている可能性があります。
-　自己責任でご使用ください。
+*Testing may not have been thorough, so bugs may remain.
+  Use at your own risk.
 *There may be bugs due to insufficient testing.
 Please use at your own risk.
 
-「概説」
-＜マブラヴとは＞
-マブラヴは、アージュソフトが2003年に発売したアドベンチャーゲームです。王道の学園ラブコメからいきなり人類とBETAが戦う異世界へ放り込まれる衝撃の展開や、緻密な世界観設定、アダルトゲームとは思えない豪華な声優陣や主題歌が話題を集め、また数多くのスピンオフ作品が作られました。近年はスピンオフ作品のアニメ化、英語版の発売を経て海外にも多くのファンを獲得しました。また、2019年に本編のアニメ化と本編の正統な続編が発表されました。
+"Overview"
+<What is Muv-Luv?>
+Muv-Luv is an adventure game released by âge in 2003. It drew attention for its shocking twist, which throws the player out of a classic school romantic comedy into another world where humanity is at war with the BETA, as well as for its detailed worldbuilding and a voice cast and theme songs far more lavish than usual for an adult game. Many spin-offs followed. In recent years, anime adaptations of the spin-offs and an English release have won it many fans overseas. In 2019, an anime adaptation of the main story and an official sequel were announced.
 
-＜BETAとは＞
-BETAとは人類に敵対的な地球外起源種の略称であり、1958年に火星で発見されました。彼らは驚異的な生命力で宇宙を渡って1973年に地球進攻を開始し、30年に渡って人類と戦い続けています。数あるBETA種の中でも特に人類に影響を与えたのが光線属種と呼ばれるBETAで、レーザー攻撃によって人類の航空兵器を完全に無力化しました。人類の知識では理解不能な能力を持つBETAに人類は苦戦を続け、99年段階でユーラシア大陸を殆ど失陥しています。また、BETAはある程度地表を進攻した段階でハイヴと呼ばれる要塞を築きそこを補給の拠点とします。ハイヴは地下茎構造になっており、その最新部に反応炉と呼ばれる拠点のようなものを備えています。
+<What are the BETA?>
+BETA is the abbreviation for an extraterrestrial species hostile to humanity, discovered on Mars in 1958. With astonishing vitality they crossed space and began invading Earth in 1973, and they have been fighting humanity for 30 years. Of all the BETA types, the ones that hit humanity hardest are the laser types, whose laser attacks completely neutralized humanity's aircraft. Humanity keeps struggling against the BETA, whose abilities are beyond human understanding, and by 1999 has lost almost all of the Eurasian continent. Once the BETA have advanced far enough across the surface, they build fortresses called hives and use them as supply bases. A hive is a rhizome-like underground structure, with something like a base called the reactor at its deepest point.
 
-＜対BETA兵器＞
-驚異的な力を持つBETAに対して人類は敗戦を続けていますが、30年に及ぶ戦いのなかで人類は対BETA兵器を進化させ時間を稼いできました。その代表とも言えるのが戦術歩行戦闘機 "戦術機"です。宇宙において使用されるMMUを元にした新概念の兵器である戦術機は近接戦闘能力と中距離戦闘能力両方を併せ持ち、戦闘ヘリを上回る機動力で光線属種によって無力化された航空兵器の穴を埋め、地下茎構造であるハイヴ攻略に絶対的に必要な兵器として世界中で研究、開発が行われ様々なバリエーションが生み出されました。
+<Anti-BETA weapons>
+Humanity keeps losing to the BETA and their astonishing power, but over 30 years of fighting it has evolved its anti-BETA weapons and bought time. The prime example is the Tactical Surface Fighter, or "TSF". A new kind of weapon based on the MMU used in space, the TSF combines close-combat and mid-range combat ability. With mobility greater than an attack helicopter, it fills the gap left by aircraft that the laser types neutralized, and as a weapon absolutely necessary for assaulting the underground hives, it has been researched and developed all over the world in many variants.
 
-＜空軍＞
-このmodにおいて空軍は、AL弾、通常弾、光線級、重光線級、再突入型駆逐艦に分かれています。AL弾と光線級が戦闘機、通常弾と重光線級がCASとなっています。AL弾と通常弾はとても脆弱なため、常時制空権を取るのではなく、貯めておいて、攻勢時等に一時的に制空権を取るために用いるのが良いと思われます。また、再突入型駆逐艦は輸送機扱いなので空挺可能な戦術機の軌道降下や輸送に利用出来ます。
+<Air force>
+In this mod the air force is divided into AL shells, conventional shells, laser class, heavy laser class and re-entry destroyers. AL shells and the laser class act as fighters, and conventional shells and the heavy laser class act as CAS. AL shells and conventional shells are very fragile, so rather than holding air superiority at all times, it's best to stockpile them and use them to take air superiority temporarily, for example during an offensive. Re-entry destroyers count as transport aircraft, so they can be used for orbital drops and transport of paradrop-capable TSFs.
 
-＜略史＞(1944～2049)
-1944年:日本の条件付き降伏により大東亜戦争終結
-1945年:マクデブルク、ロストックへの核攻撃によりドイツ 無条件降伏 東西に分断 WW2終結
-1958年:火星にて探査機ヴァイキング1号が生命体を発見
-1966年:オルタネイティブ計画始動　火星生命体とのコミュニケーション手段模索開始
-1967年:火星生命体 月面へ進攻 第1次月面戦争勃発
-1967年:火星生命体をBETAと命名
-1973年:中華人民共和国 喀什にBETA降下、人類 月面より撤退
-1973年:光線級BETA出現、人類 制空権を失う
-1974年:カナダ アサバスカにBETA降下、核の集中投下により殲滅
-1974年:初の戦術機 F-4ファントム配備開始
-1978年:パレオロゴス作戦 ミンスクハイヴ突入に成功するも部隊は全滅 戦術機数機のみ生還
-1979年:バンクーバー協定締結 国連統合軍が設立される
-1983年:海王星作戦 一部成功、直後にBETA 東独へ大侵攻開始、東独にてクーデター発生
-1985年:フランス陥落、英国本土防衛戦 始まる
-1985年:ソ連 アラスカへ国家機能移転完了
-1990年:BETA 東進開始 主戦場が東アジアへ
-1992年:スワラージ作戦 初めて宇宙戦力が投入されたハイヴ攻略戦 失敗したがインド戦線安定化
-1993年:BETA イギリスを除く全欧州制圧
-1995年:オルタネイティブ4に日本案が採用される 香月夕呼 総責任者へ
-1996年:アメリカ主導によるオルタネイティブ5が第4計画失敗時の予備計画として始動
-1998年:BETA 日本本土進攻開始 日本国民3000万人が一週間の内に死亡する
-1998年:帝都防衛戦 日本軍と米軍により一か月以上BETAの侵攻を食い止める
-1998年:日本 首都を東京へ移動
-1999年:明星作戦 国連軍、日本軍、大東亜連合軍、米軍による横浜ハイヴ攻略作戦
-2000年:日本 米国と共同で不知火の強化と技術吸収を目的としたXFJ計画を始動
-2001年:国連 香月夕呼博士の要請により米国から全XGシリーズを接収する
-2001年:国連 ユーコン基地がテロリストに襲撃され、一時制圧されるが鎮圧に成功
-2001年:これまでにない概念による新型戦術機用OS XM3の運用試験が開始される
-2001年:12.5事件 日本において将軍の権利回復を訴えるクーデターが勃発
-2001年:甲21号作戦 国連軍及び日本軍による佐渡島ハイヴ攻略作戦
-2001年:横浜基地防衛戦 佐渡島ハイヴの残存BETAが横浜基地を襲撃 横浜基地は壊滅。
-2002年:桜花作戦 前線の全てのハイヴへの攻撃を陽動としたオリジナルハイヴ攻略作戦
-2003年:甲20号作戦 日本軍による鉄源ハイヴ攻略作戦
-2049年:人類統合体 BETAの創造種の住む星系に向けて使節艦隊を派遣
+<Brief history> (1944~2049)
+1944: The Greater East Asia War ends with Japan's conditional surrender
+1945: After nuclear strikes on Magdeburg and Rostock, Germany surrenders unconditionally and is split into East and West; WWII ends
+1958: The Viking 1 probe discovers life on Mars
+1966: The Alternative Plan begins, searching for a way to communicate with the Martian life forms
+1967: The Martian life forms advance onto the Moon; the First Lunar War breaks out
+1967: The Martian life forms are named BETA
+1973: The BETA land in Kashgar in the People's Republic of China; humanity withdraws from the Moon
+1973: Laser class BETA appear; humanity loses air superiority
+1974: The BETA land in Athabasca, Canada, and are wiped out by concentrated nuclear strikes
+1974: Deployment of the first TSF, the F-4 Phantom, begins
+1978: Operation Palaiologos breaks into the Minsk Hive, but the force is wiped out and only a few TSFs return
+1979: The Vancouver Accord is signed and the UN Combined Forces are established
+1983: Operation Neptune partly succeeds; right after, the BETA launch a major invasion of East Germany and a coup breaks out there
+1985: France falls; the defense of the British mainland begins
+1985: The Soviet Union completes the move of its state functions to Alaska
+1990: The BETA begin moving east; the main battlefield shifts to East Asia
+1992: Operation Swaraj, the first hive assault to use space forces, fails but stabilizes the Indian front
+1993: The BETA take all of Europe except Britain
+1995: Japan's proposal is adopted for Alternative 4, with Kouzuki Yuuko in overall charge
+1996: The US-led Alternative 5 begins as a backup plan if the fourth plan fails
+1998: The BETA begin invading the Japanese mainland; 30 million Japanese die within a week
+1998: Defense of the Imperial Capital: Japanese and US forces hold back the BETA for more than a month
+1998: Japan moves its capital to Tokyo
+1999: Operation Lucifer, the assault on the Yokohama Hive by UN, Japanese, GEA and US forces
+2000: Japan and the US launch Project XFJ to upgrade the Shiranui and absorb technology
+2001: At Dr. Kouzuki Yuuko's request, the UN takes over the entire XG series from the US
+2001: UN Yukon Base is attacked and briefly taken by terrorists, but they are put down
+2001: Operational testing begins on XM3, a new TSF OS based on an unprecedented concept
+2001: 12.5 Incident: a coup breaks out in Japan demanding the restoration of the Shogun's authority
+2001: Operation Kou-21, the assault on the Sado Island Hive by UN and Japanese forces
+2001: Defense of Yokohama Base: surviving BETA from the Sado Island Hive attack Yokohama Base, which is destroyed.
+2002: Operation Ouka, an assault on the Original Hive using attacks on every front-line hive as a diversion
+2003: Operation Kou-20, the Japanese assault on the Cheorwon Hive
+2049: The unified human state sends an envoy fleet toward the star system where the BETA's creators live
 
-(誤字対策)　マブラブ マヴラヴ マヴラブ
+(Common misspellings)  Mabu-Lab Mavu-Luv Mavu-Lab
 
 ※※※
-このModは以下の先人たちの技術と作業の上で成り立っています。
-彼らに最大限の感謝を...
+This mod stands on the skills and work of the predecessors below.
+Our deepest thanks to them...
 
-muvluvCN：https://steamcommunity.com/sharedfiles/filedetails/?id=2800380626
-作者：光天辉夜
+muvluvCN: https://steamcommunity.com/sharedfiles/filedetails/?id=2800380626
+Author: Guangtian Huiye
 
-MuvLuvJP：https://steamcommunity.com/workshop/filedetails/?id=1897041159
-作者：yoshihiga
+MuvLuvJP: https://steamcommunity.com/workshop/filedetails/?id=1897041159
+Author: yoshihiga
 
-Mvlv_test：https://steamcommunity.com/sharedfiles/filedetails/?id=2204413078
-作者：rakutuki
+Mvlv_test: https://steamcommunity.com/sharedfiles/filedetails/?id=2204413078
+Author: rakutuki
 
 
-以下CN版に取り込まれた内容と作者様
-muvluvCNsub：https://steamcommunity.com/sharedfiles/filedetails/?id=2989050816
-作者：1332457203
+Below: content incorporated into the CN version and its authors
+muvluvCNsub: https://steamcommunity.com/sharedfiles/filedetails/?id=2989050816
+Author: 1332457203
 
-muvluv_Alternative V (Gravity Bomb)：https://steamcommunity.com/sharedfiles/filedetails/?id=2639241896
-作者：k1214y63
+muvluv_Alternative V (Gravity Bomb): https://steamcommunity.com/sharedfiles/filedetails/?id=2639241896
+Author: k1214y63
 
-Realistic Nukes：https://steamcommunity.com/sharedfiles/filedetails/?id=2803203662
-作者：KEKSIC
+Realistic Nukes: https://steamcommunity.com/sharedfiles/filedetails/?id=2803203662
+Author: KEKSIC
 
-GEO Modern Models Mod：https://steamcommunity.com/sharedfiles/filedetails/?id=2914708104
-作者：Kakheti Kartli
+GEO Modern Models Mod: https://steamcommunity.com/sharedfiles/filedetails/?id=2914708104
+Author: Kakheti Kartli
 
-マブラヴ 1998 JAPAN：https://steamcommunity.com/sharedfiles/filedetails/?id=3004109283
-作者：Maj.Katosan
+Muv-Luv 1998 JAPAN: https://steamcommunity.com/sharedfiles/filedetails/?id=3004109283
+Author: Maj.Katosan
 
-muvluvCN战术机模型扩展(MuvLuv TSF model extend)：https://steamcommunity.com/sharedfiles/filedetails/?id=3159250338
-作者：OFPFree
+muvluvCN TSF model extension (MuvLuv TSF model extend): https://steamcommunity.com/sharedfiles/filedetails/?id=3159250338
+Author: OFPFree
 
 -Supporter-
 nassyusan
 Maj.Katosan
 
-一部の画像には AI によって生成された画像が含まれています。
+Some images include images generated by AI.
 Some images contain AI-generated images.

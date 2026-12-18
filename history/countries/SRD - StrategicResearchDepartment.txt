@@ -1,4 +1,4 @@
-﻿capital = 713 #首都
+﻿capital = 713 #Capital
 if = {
 	limit = {
 		has_dlc = "No Step Back"
@@ -123,7 +123,7 @@ if = {
 		icon = "GFX_F-15E"
 		obsolete = yes
 	}
-	#後半配布用
+	#For later distribution
 	create_equipment_variant = {
 		name = "F-15Ex"
 		type = MVLV_TSF_chassis_2_heavy
@@ -180,10 +180,10 @@ if = {
 	}
 }
 
-# set_country_flag = monroe_doctrine #国旗を設定
+# set_country_flag = monroe_doctrine #Set country flag
 1999.1.1 = {
 	set_technology = {
-		#初期研究を定義
+		#Define starting research
 		infantry_weapons = 1
 		infantry_weapons1 = 1
 		Mvlv_tech_support_pack = 1
@@ -226,16 +226,16 @@ if = {
 		
 		MVLV_shell_tech = 1
 		
-		###陸軍ドクトリン###
+		###Land doctrine###
 		###TSF###
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
-		###戦術###
+		###Tactics###
 		human_combat_tactics = 1
 	}
 
 	add_ideas = {
-		#初期国家精神を定義
+		#Define starting national spirits
 		SRD_idea
 	}
 	if = {
@@ -291,7 +291,7 @@ if = {
 	starting_train_buffer = 50
 }
 create_equipment_variant = {
-	name = "大型戦艦"
+	name = "Large Battleship"
 	type = ship_hull_super_heavy_1
 	parent_version = 0
 	modules = {
@@ -313,15 +313,15 @@ create_equipment_variant = {
 }
 
 
-set_stability = 0.5#初期安定度を定義
-set_war_support = 0.5#初期戦争協力度を定義
-set_research_slots = 1 #初期研究枠を定義
-add_political_power = 0#初期政治力を定義
+set_stability = 0.5#Define starting stability
+set_war_support = 0.5#Define starting war support
+set_research_slots = 1 #Define starting research slots
+add_political_power = 0#Define starting political power
 
 add_offsite_building = { type = arms_factory level = 1 }
 
 set_politics = {
-	#初期政体を定義
+	#Define starting government
 	ruling_party = neutrality
 	last_election = "1934.7.17"
 	election_frequency = 48
@@ -329,11 +329,11 @@ set_politics = {
 }
 
 set_popularities = {
-	#初期支持率を定義
+	#Define starting popularity
 	neutrality = 100
 }
 
-###各政体における指導者を定義###
+###Define leaders for each government type###
 create_country_leader = {
 	name = "rakutuki"
 	desc = "POLITICS_GETULIO_VARGAS_DESC"

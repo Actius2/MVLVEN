@@ -3,7 +3,7 @@
 @endF = 400
 
 BETA_decisions_category = {
-	#崇宰志望イベント
+	#Takatsukasa volunteer event
 	BETA_jap_mission = {
 		allowed = { tag = H20 }
 		activation = {
@@ -28,7 +28,7 @@ BETA_decisions_category = {
 		}
 		
 	}
-	#高速pop用(nobroken)
+	#For fast spawning (nobroken)
 	BETA_pop_mission_1 = {
 		activation = {
 			is_in_faction_with = BET
@@ -54,7 +54,7 @@ BETA_decisions_category = {
 			MVLV_BETA_weekly_deploy_effect = yes
 		}
 	}
-	#通常pop用(間引き・占領)
+	#For normal spawning (thinning, occupation)
 	BETA_pop_mission_2 = {
 		activation = {
 			is_in_faction_with = BET
@@ -98,7 +98,7 @@ BETA_decisions_category = {
 			}		
 		}
 	}
-	#高難易度用pop
+	#Spawning for high difficulty
 	BETA_pop_mission_3 = {
 		activation = {
 			is_in_faction_with = BET
@@ -207,7 +207,7 @@ BETA_decisions_category = {
 		}
 		ai_will_do = { base = 100 }
 	}
-	#緊急配備
+	#Emergency deployment
 	BETA_gushing_decision = {
 		available = {
 			has_idea = mvlv_brokenhive
@@ -260,7 +260,7 @@ BETA_decisions_category = {
 			clr_country_flag = mvlv_gushing_beta_flag
 		}
 	}
-	#大規模攻勢の準備
+	#Preparing a major offensive
 	BETA_aggressive_event_mission = {
 		activation = {
 			is_in_faction_with = BET
@@ -295,7 +295,7 @@ BETA_decisions_category = {
 		fire_only_once = no
 		days_mission_timeout = 1
 		timeout_effect = {
-			#占領状態更新
+			#Occupation status update
 			every_enemy_country = {
 				limit = {
 					any_neighbor_country = {
@@ -304,7 +304,7 @@ BETA_decisions_category = {
 				}
 				country_event = mvlv_generic.33
 			}
-			#通知
+			#Notification
 			every_enemy_country = {
 				limit = {
 					any_neighbor_country = {
@@ -325,7 +325,7 @@ BETA_decisions_category = {
 			activate_mission = BETA_aggressive_active_mission
 		}
 	}
-	#佐渡用大規模攻勢猶予
+	#Grace period before Sado's major offensive
 	BETA_aggressive_event_mission_sado = {
 		activation = {
 			is_in_faction_with = BET
@@ -369,7 +369,7 @@ BETA_decisions_category = {
 			activate_mission = BETA_aggressive_active_mission
 		}
 	}
-	#大規模攻勢までの猶予
+	#Grace period before the major offensive
 	BETA_aggressive_active_mission = {
 		activation = {
 			always = no
@@ -389,10 +389,10 @@ BETA_decisions_category = {
 		fire_only_once = no
 		days_mission_timeout = 14
 		cancel_effect = {
-			#必要ならイベント
+			#Event if needed
 			set_country_flag = mvlv_aggressive_beta_cool_down_flag
 			clr_country_flag = MVLV_aggressive_preparation_flag
-			#初回強制地下侵攻
+			#First forced underground invasion
 			if = {
 				limit = {
 					has_global_flag = MVLV_underground_flag
@@ -448,7 +448,7 @@ BETA_decisions_category = {
 		}
 	}
 	
-	#汎用大規模攻勢時の定期イベント(視線用衝撃突破戦術)
+	#Recurring event during a generic major offensive (shock breakthrough tactics for sightlines)
 	BETA_aggressive_event_decision = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -484,7 +484,7 @@ BETA_decisions_category = {
 		}
 	}
 	###########
-	#佐渡用大規模攻勢中の定期イベント(汎用)
+	#Recurring event during Sado's major offensive (generic)
 	BETA_aggressive_event_sado_decision = {
 		icon = generic_prepare_civil_war
 		available = {
@@ -512,7 +512,7 @@ BETA_decisions_category = {
 				}
 				add_timed_idea = { idea = mvlv_aggressive_beta_Shock_Awe days = 2 }
 			}
-			###補給
+			###Supply
 			add_equipment_to_stockpile = {
 				type = laser_equipment
 				amount = 1000
@@ -549,7 +549,7 @@ BETA_decisions_category = {
 						}
 					}
 				}
-				#佐渡上陸侵攻
+				#Sado landing invasion
 				country_event = BETA.10
 			}
 		}
@@ -588,7 +588,7 @@ BETA_decisions_category = {
 		modifier = {
 		}
 		complete_effect = {
-			#占領状態更新
+			#Occupation status update
 			every_neighbor_country = {
 				limit = {
 					is_in_faction_with = UNI
@@ -617,14 +617,14 @@ BETA_decisions_category = {
 			}
 		}
 		remove_effect = {
-			#占領状態更新
+			#Occupation status update
 			every_neighbor_country = {
 				limit = {
 					is_in_faction_with = UNI
 				}
 				country_event = mvlv_generic.33
 			}
-			#通知
+			#Notification
 			every_neighbor_country = {
 				limit = {
 					is_in_faction_with = UNI
@@ -647,7 +647,7 @@ BETA_decisions_category = {
 	}
 
 	
-	##通常大規模クールダウン
+	##Normal major-offensive cooldown
 	BETA_aggressive_timeout_mission = {
 		activation = {
 			has_idea = mvlv_aggressive_beta
@@ -659,7 +659,7 @@ BETA_decisions_category = {
 		fire_only_once = no
 		days_mission_timeout = 35
 		timeout_effect = {
-			#必要ならイベント
+			#Event if needed
 			every_neighbor_country = {
 				limit = {
 					is_in_faction_with = UNI
@@ -678,7 +678,7 @@ BETA_decisions_category = {
 			set_country_flag = mvlv_aggressive_beta_cool_down_flag
 		}
 	}
-########裏難易度用クールダウン
+########Cooldown for the hidden difficulty
 	BETA_aggressive_timeout_mission_2 = {
 		activation = {
 			has_idea = mvlv_aggressive_beta
@@ -693,7 +693,7 @@ BETA_decisions_category = {
 		fire_only_once = no
 		days_mission_timeout = 35
 		timeout_effect = {
-			#必要ならイベント
+			#Event if needed
 			every_neighbor_country = {
 				limit = {
 					is_in_faction_with = UNI
@@ -1067,7 +1067,7 @@ BETA_decisions_category = {
 			base = 100
 		}
 	}
-	#0レベルの港が残るため暫定無効化
+	#Disabled for now because a level-0 port remains
 	# BETA_destroy_the_naval_base_decision = {
 		# icon = generic_construction
 		# allowed = {
@@ -1149,7 +1149,7 @@ BETA_decisions_category = {
 			# base = 0
 		# }
 	# }
-	#弾薬関連はまだ消してない
+	#Ammo-related parts not removed yet
 	BETA_destroy_the_building_decision = {
 		icon = generic_construction
 		allowed = {
@@ -1234,8 +1234,8 @@ BETA_decisions_category = {
 			base = 100
 		}
 	}
-	#on_acからこっちに変更
-	#ハイヴ人口も消し飛ぶけどテストでどうなるか確認
+	#Moved here from on_ac
+	#This also wipes out hive population; check in testing what happens
 	BETA_population_cleaning_decision = {
 		allowed = { always = yes }
 		available = {
@@ -1332,7 +1332,7 @@ BETA_decisions_category = {
 
 			capital_scope = {
 				create_unit = {
-					division = "name = \"Г標的\" division_template = \"超重光線級\" start_experience_factor = 0.5"
+					division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Class\" start_experience_factor = 0.5"
 					owner = PREV
 				}
 			}
@@ -1340,7 +1340,7 @@ BETA_decisions_category = {
 		ai_will_do = { base = 1000 }
 	}
 
-	#大規模POP
+	#Large-scale spawn
 	MVLV_A_Enhancement_BETA_5_decision = {
 		allowed = { always = yes }
 		available = {
@@ -1370,7 +1370,7 @@ BETA_decisions_category = {
 		ai_will_do = { base = 1000 }
 	}
 
-	#他所POP用
+	#For spawning elsewhere
 	BETA_stay_home_pop_mission_1 = {
 		activation = {
 			is_in_faction_with = BET
@@ -1470,11 +1470,11 @@ BETA_decisions_category = {
 			}
 		}
 	}
-#####Г移動
+#####Gamma relocation
 	BETA_stay_home_SHL_slide_decision = {
 		available = {
 			is_in_faction_with = BET
-			has_template = "超重光線級"
+			has_template = "Super Heavy Laser Class"
 			has_global_flag = MVLV_srf_first_pop_flag
 			NOT = { BETA_stay_home_trigger = yes }
 			NOT = {
@@ -1499,7 +1499,7 @@ BETA_decisions_category = {
 			set_temp_variable = { temp_count_var = 0 }
 			
 			delete_unit = {
-				division_template = "超重光線級"
+				division_template = "Super Heavy Laser Class"
 			}
 			if = {
 				limit = {
@@ -1507,7 +1507,7 @@ BETA_decisions_category = {
 				}
 				capital_scope = {
 					create_unit = {
-						division = "name = \"Г標的\" division_template = \"超重光線級\" start_experience_factor = 0.5"
+						division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Class\" start_experience_factor = 0.5"
 						owner = PREV
 					}
 				}
@@ -1540,7 +1540,7 @@ BETA_decisions_category = {
 							subtract_from_temp_variable = { temp_count_var = 1 }
 							capital_scope = {
 								create_unit = {
-									division = "name = \"Г標的\" division_template = \"超重光線級\" start_experience_factor = 0.5"
+									division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Class\" start_experience_factor = 0.5"
 									owner = PREV
 								}
 							}
@@ -1572,7 +1572,7 @@ BETA_decisions_category = {
 								subtract_from_temp_variable = { temp_count_var = 1 }
 								capital_scope = {
 									create_unit = {
-										division = "name = \"Г標的\" division_template = \"超重光線級\" start_experience_factor = 0.5"
+										division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Class\" start_experience_factor = 0.5"
 										owner = PREV
 									}
 								}
@@ -1702,7 +1702,7 @@ MVLV_A_in_faction_decisions_category = {
 					}
 				}
 				division_template = {
-					name = "超重光線級"
+					name = "Super Heavy Laser Class"
 					is_locked = yes
 					division_names_group = BET_SRF_01
 					regiments = {
@@ -1714,7 +1714,7 @@ MVLV_A_in_faction_decisions_category = {
 				}
 				capital_scope = {
 					create_unit = {
-						division = "name = \"Г標的\" division_template = \"超重光線級\" start_experience_factor = 0.5"
+						division = "name = \"Target Gamma\" division_template = \"Super Heavy Laser Class\" start_experience_factor = 0.5"
 						owner = PREV
 					}
 				}

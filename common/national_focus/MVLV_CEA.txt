@@ -453,7 +453,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 中美难民工人
+		# # id = Central American refugee workers
 		# id = CEA_RefugeeLabourers
 		# icon = GFX_goal_generic_production2
 		# x = 0
@@ -515,7 +515,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 紧急动员
+		# # id = Emergency mobilization
 		# id = CEA_EmergencyMobilization
 		# icon = GFX_goal_generic_production2
 		# x = -2
@@ -534,7 +534,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 购买退役战术机
+		# # id = Buy retired TSFs
 		# id = CEA_PurchaseRetiredTSF
 		# icon = GFX_goal_generic_production2
 		# x = 0
@@ -570,7 +570,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 吸收流亡卫士
+		# # id = Absorb exiled Eishi
 		# id = CEA_AbsorbExiledPilots
 		# icon = GFX_goal_generic_production2
 		# x = 2
@@ -601,7 +601,7 @@
 		# }
 	# }
 	# focus = {
-		# #id = 新卫士训练基地
+		# #id = New Eishi training base
 		# id = CEA_NewTSFPilotTrainingCentre
 		# icon = GFX_goal_generic_production2
 		# x = 0
@@ -612,13 +612,13 @@
 		# }
 		# available = {
 			# check_variable = {
-				# 卫士训练规模 > 100
+				# Eishi training scale > 100
 			# }
 		# }
 		# cost = 4
 		# completion_reward = {
 			# add_to_variable = {
-				# 卫士训练规模 = 200
+				# Eishi training scale = 200
 			# }
 		# }
 		# ai_will_do = {
@@ -626,7 +626,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 要求战术机生产许可
+		# # id = Request a TSF production license
 		# id = CEA_DemandTSFProductionLicense
 		# icon = GFX_goal_generic_production2
 		# x = 0
@@ -663,7 +663,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 接收科研机构转移
+		# # id = Receive relocated research institutes
 		# id = CEA_AcceptExternalResearchers
 		# icon = GFX_goal_generic_production2
 		# x = 0
@@ -681,7 +681,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 修筑防卫线
+		# # id = Build defensive lines
 		# id = CEA_ConstructDefenceLine
 		# icon = GFX_goal_generic_production2
 		# x = 4
@@ -798,7 +798,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 加固节点
+		# # id = Reinforce key nodes
 		# id = CEA_ReinforceStrategicStrongholds
 		# icon = GFX_goal_generic_production2
 		# x = 0
@@ -847,7 +847,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 紧急转化军工
+		# # id = Emergency conversion to military industry
 		# id = CEA_EmergencyCivilianFactoryConscription
 		# icon = GFX_goal_generic_production2
 		# x = 0
@@ -912,7 +912,7 @@
 		# }
 	# }
 	# focus = {
-		# # id = 三班倒
+		# # id = Three shifts
 		# id = CEA_AllInProduction
 		# icon = GFX_goal_generic_production2
 		# x = 0

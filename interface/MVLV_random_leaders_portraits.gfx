@@ -1,5 +1,5 @@
 spriteTypes = {	
-	#通用将领
+	#Generic generals
 	SpriteType = {
 		name = "GFX_generic_female_guard_portrait"
 		textureFile = "gfx/leaders/generic/generic_female_guard_pic.dds"

@@ -6,7 +6,7 @@
 #F1
 #1
 division_template = {
-	#兵士級師団
+	#Soldier Class Division
 	name = "Soldier class division"
 	is_locked = yes
 	division_names_group = BET_SOLDIER_01
@@ -25,7 +25,7 @@ division_template = {
 }
 
 division_template = {
-	#闘士級師団
+	#Warrior Class Division
 	name = "Warrior class division"
 	is_locked = yes
 	division_names_group = BET_WARRIOR_01
@@ -44,7 +44,7 @@ division_template = {
 }
 
 division_template = {
-	#戦車級師団
+	#Tank Class Division
 	name = "Tank class division"
 	is_locked = yes
 	division_names_group = BET_TANK_01
@@ -64,7 +64,7 @@ division_template = {
 }
 
 division_template = {
-	#要撃級師団
+	#Grappler Class Division
 	name = "Grappler class division"
 	is_locked = yes
 	division_names_group = BET_GRAPPLER_01
@@ -83,7 +83,7 @@ division_template = {
 }
 
 division_template = {
-#突撃級師団
+#Destroyer Class Division
 	name = "Destroyer class division"
 	is_locked = yes
 	division_names_group = BET_DESTROYER_01
@@ -102,7 +102,7 @@ division_template = {
 }
 
 division_template = {
-#要塞級師団
+#Fort Class Division
 	name = "Fort class division"
 	is_locked = yes
 	division_names_group = BET_FORT_01

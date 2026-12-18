@@ -7,7 +7,7 @@ state={
 		owner = H06
 		remove_core_of = H06
 
-		#BETA本国陥落用
+		#For the fall of the BETA homeland
 		add_claim_by = BET
 
 		add_core_of = CHI

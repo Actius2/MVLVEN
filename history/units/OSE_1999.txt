@@ -187,7 +187,7 @@
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "OSE"
 				creator = OSE
-				version_name = "F-18（オーストラリア）"
+				version_name = "F-18 (Australia)"
 			} 
 		}
 	}
@@ -199,7 +199,7 @@
 			MVLV_TSF_chassis_2_heavy = { 
 				owner = "OSE"
 				creator = OSE
-				version_name = "F-18（オーストラリア）"
+				version_name = "F-18 (Australia)"
 			} 
 		}
 	}
@@ -211,12 +211,12 @@
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "OSE"
 				creator = OSE
-				version_name = "F-4E（オーストラリア）"
+				version_name = "F-4E (Australia)"
 			} 
 		}
 	}
 	division = {
-		name = "海外派遣軍"
+		name = "Overseas Expeditionary Force"
 		location = 540
 		division_template = "TSF Division"
 		start_experience_factor = 0.2
@@ -224,7 +224,7 @@
 			MVLV_TSF_chassis_1_heavy = { 
 				owner = "OSE"
 				creator = OSE
-				version_name = "F-18（オーストラリア）"
+				version_name = "F-18 (Australia)"
 			} 
 		}
 	}
@@ -300,7 +300,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_1_heavy
 			creator = "OSE" 
-			version_name = "F-4E（オーストラリア）"
+			version_name = "F-4E (Australia)"
 		}
 		requested_factories = 2
 		progress = 0.1
@@ -310,7 +310,7 @@ instant_effect = {
 		equipment = {
 			type = MVLV_TSF_chassis_2_heavy
 			creator = "OSE" 
-			version_name = "F-18（オーストラリア）"
+			version_name = "F-18 (Australia)"
 		}
 		requested_factories = 4
 		progress = 0.1

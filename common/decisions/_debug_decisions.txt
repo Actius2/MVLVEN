@@ -55,14 +55,14 @@ debug_decisions = {
 			}
 		}
 		remove_effect = {
-			#占領状態更新
+			#Occupation status update
 			every_neighbor_country = {
 				limit = {
 					is_in_faction_with = UNI
 				}
 				country_event = mvlv_generic.33
 			}
-			#通知
+			#Notification
 			every_neighbor_country = {
 				limit = {
 					is_in_faction_with = UNI

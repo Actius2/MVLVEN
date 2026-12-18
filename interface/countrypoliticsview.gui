@@ -417,7 +417,7 @@ guiTypes = {
 #			position = { x = 482 y = 246 }
 #			quadTextureSprite = "GFX_subject_button"
 #		}
-		#NF表示
+		#NF display
 		containerWindowType = {
 			name = "active_goal"
 			position = { x = 168 y = 48 }

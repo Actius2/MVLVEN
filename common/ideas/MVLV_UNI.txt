@@ -86,7 +86,7 @@ ideas = {
 			research_bonus = {
 				MVLV_tsf_tech = 0.15
 			}
-			#traits = { fast_tank_manufacturer }##エラーはいてたぞ20210119
+			#traits = { fast_tank_manufacturer }##this was throwing errors 20210119
 			equipment_bonus = {
 				MVLV_TSF_chassis = {
 					maximum_speed = 0.15

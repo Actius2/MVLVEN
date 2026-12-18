@@ -24,8 +24,8 @@ focus_tree = {
 	# shared_focus = common_experience_of_BETA_war
 	# shared_focus = common_refugee_support_request
 	#####
-	#ソロ
-	#救世主ルート
+	#Solo
+	#Savior route
 	focus = {
 		id = SOA_The_Savior_is_Here
 		icon = GFX_focus_SWI_establish_pro_helvetia
@@ -300,7 +300,7 @@ focus_tree = {
 	}
 	
 	#####
-	#アメリカルート
+	#American route
 	focus = {
 		id = SOA_Living_within_the_treaty
 		icon = GFX_focus_ARG_the_american_push
@@ -550,7 +550,7 @@ focus_tree = {
 	}
 	
 	######
-	#独立ルート
+	#Independence route
 	focus = {
 		id = SOA_As_one_country
 		icon = GFX_focus_BRA_us_of_south_america
@@ -944,7 +944,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 紧急动员
+		# id = Emergency mobilization
 		id = SOA_EmergencyMobilization
 		icon = GFX_goal_generic_production2
 		x = -2
@@ -966,7 +966,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 购买退役战术机
+		# id = Buy retired TSFs
 		id = SOA_PurchaseRetiredTSF
 		icon = GFX_goal_generic_production2
 		x = 0
@@ -1009,7 +1009,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 吸收流亡卫士
+		# id = Absorb exiled Eishi
 		id = SOA_AbsorbExiledPilots
 		icon = GFX_goal_generic_production2
 		x = 2
@@ -1057,7 +1057,7 @@ focus_tree = {
 	}
 
 	focus = {
-		# id = 要求战术机生产许可
+		# id = Request a TSF production license
 		id = SOA_DemandTSFProductionLicense
 		icon = GFX_goal_generic_production2
 		x = 0
@@ -1079,7 +1079,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 接收科研机构转移
+		# id = Receive relocated research institutes
 		id = SOA_AcceptExternalResearchers
 		icon = GFX_goal_generic_production2
 		x = 0
@@ -1100,7 +1100,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 修筑防卫线
+		# id = Build defensive lines
 		id = SOA_ConstructDefenceLine
 		icon = GFX_goal_generic_production2
 		x = 4
@@ -1220,7 +1220,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 加固节点
+		# id = Reinforce key nodes
 		id = SOA_ReinforceStrategicStrongholds
 		icon = GFX_goal_generic_production2
 		x = 0
@@ -1269,7 +1269,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 紧急转化军工
+		# id = Emergency conversion to military industry
 		id = SOA_EmergencyCivilianFactoryConscription
 		icon = GFX_goal_generic_production2
 		x = 0
@@ -1334,7 +1334,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		# id = 三班倒
+		# id = Three shifts
 		id = SOA_AllInProduction
 		icon = GFX_goal_generic_production2
 		x = 0

@@ -1,7 +1,7 @@
 characters = {
 
 	CAN_Gegran = {
-#レア・ゲグラン
+#Léa Gegran
 		name = CAN_Gegran
 		
 		gender = female
@@ -35,7 +35,7 @@ characters = {
 	}
 	
 	CAN_Ellen = {
-#エレン・エイス
+#Ellen Eiss
 		name = CAN_Ellen
 		
 		gender = female
@@ -70,7 +70,7 @@ characters = {
 	}
 	
 	CAN_Josette = {
-#ジョセット
+#Josette
 		name = CAN_Josette
 		
 		gender = female
@@ -106,7 +106,7 @@ characters = {
 	}
 	
 	CAN_Derick = {
-#デリック・アイアンサイド
+#Derrick Ironside
 		name = CAN_Derick
 		
 		portraits = {
@@ -139,7 +139,7 @@ characters = {
 	}
 	
 	CAN_Burring = {
-#ジョージ・バーリング（ジナ・バーリング）
+#George Burling (Gina Burling)
 		name = CAN_Burring
 		
 		gender = female
@@ -177,7 +177,7 @@ characters = {
 	}
 	
 	CAN_Romeo = {
-#ロメオ・ダレール（ロメーヌ・ダレール）
+#Roméo Dallaire (Romaine Dallaire)
 		name = CAN_Romeo
 		
 		gender = female
@@ -216,7 +216,7 @@ characters = {
 	}
 	
 	CAN_komine = {
-#小峰・楓（こみね・かえで）
+#Komine Kaede
 		name = CAN_komine
 		
 		gender = female
@@ -251,7 +251,7 @@ characters = {
 	}
 	
 	CAN_Peggy = {
-#ペギー・シドニー・ウォルターズ
+#Peggy Sydney Walters
 		name = CAN_Peggy
 		
 		gender = female

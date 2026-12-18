@@ -1,6 +1,6 @@
 music_station = "Muv-luv"
 ###########################
-###サウンドトラック買って！####
+###Buy the soundtrack! ####
 ###Buy the soundtrack!#####
 ###########################
 music = {

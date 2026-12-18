@@ -1,4 +1,4 @@
-#由BETA占领 = {
+#occupied_by_BETA = {
 occupied_by_BETA = {
 	OR = {
 		is_owned_by = BET
@@ -30,7 +30,7 @@ occupied_by_BETA = {
 	}
 }
 
-#无人区 = {
+#no_mans_land = {
 no_human_land_trigger = {
 	has_dynamic_modifier = {
 		modifier = beta_no_pop_modifier

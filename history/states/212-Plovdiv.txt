@@ -13,7 +13,7 @@ state={
 		add_core_of = EEA
 
 
-		#マシュハド陥落用
+		#For the fall of Mashhad
 		add_core_of = H02
 
 		victory_points = {

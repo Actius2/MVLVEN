@@ -14,7 +14,7 @@ state={
 			owner = H04
 			remove_core_of = H04
 
-			#ミンスク陥落用
+			#For the fall of Minsk
 			add_claim_by = H05
 		}
 		owner = SOV

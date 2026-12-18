@@ -1,7 +1,7 @@
 characters = {
 
 	SOV_Latroi = {
-#フィカーツィア・ラトロワ
+#Fikatsia Latrova
 		name = SOV_Latroi
 		
 		gender = female
@@ -40,7 +40,7 @@ characters = {
 	}
 	
 	SOV_Vasilisa = {
-#ヴァシリーサ・ティモフェエヴナ・ヤゾフ（ドミトリー・ティモフェヴィッチ・ヤゾフ）
+#Vasilisa Timofeevna Yazov (Dmitry Timofeyevich Yazov)
 		name = SOV_Vasilisa
 		
 		gender = female
@@ -83,7 +83,7 @@ characters = {
 	}
 	
 	SOV_Viktoriya = {
-#ヴィクトーリヤ・ニコラエヴナ・ロボフ（ウラジーミル・ニコライェヴィチ・ロボフ）
+#Viktoriya Nikolaevna Lobov (Vladimir Nikolayevich Lobov)
 		name = SOV_Viktoriya
 		
 		gender = female
@@ -124,7 +124,7 @@ characters = {
 	}
 	
 	SOV_Litvinenko = {
-#リトヴィネンコ
+#Litvinenko
 		name = SOV_Litvinenko
 		
 		portraits = {
@@ -157,7 +157,7 @@ characters = {
 	}
 	
 	SOV_Crisca = {
-#クリスカ・ビャーチェノワ
+#Cryska Barchenowa
 		name = SOV_Crisca
 		
 		gender = female
@@ -191,7 +191,7 @@ characters = {
 	}
 	
 	SOV_Martica = {
-#マーティカ・ビャーチェノワ
+#Martika Barchenowa
 		name = SOV_Martica
 		
 		gender = female
@@ -223,7 +223,7 @@ characters = {
 	}
 	
 	SOV_Inia = {
-#イーニア・シェスチナ
+#Inia Sestina
 		name = SOV_Inia
 		
 		gender = female
@@ -259,7 +259,7 @@ characters = {
 	}
 	
 	SOV_Nastassya = {
-#ナスターシャ・イヴァノヴァ
+#Nastasha Ivanova
 		name = SOV_Nastassya
 		
 		gender = female
@@ -295,7 +295,7 @@ characters = {
 	}
 	
 	SOV_Tonya = {
-#トーニャ・ウペンスコナ
+#Tonya Uspenskova
 		name = SOV_Tonya
 		
 		gender = female
@@ -328,7 +328,7 @@ characters = {
 	}
 	
 	SOV_Gnessin = {
-#グネーシン
+#Gnesin
 		name = SOV_Gnessin
 		
 		portraits = {
@@ -360,7 +360,7 @@ characters = {
 	}
 	
 	SOV_Rogowski = {
-#ロゴフスキー
+#Rogovsky
 		name = SOV_Rogowski
 		
 		portraits = {
@@ -388,7 +388,7 @@ characters = {
 	}
 	
 	SOV_Belyaev = {
-#ベリャーエフ
+#Belyaev
 		name = SOV_Belyaev
 		
 		portraits = {
@@ -416,7 +416,7 @@ characters = {
 	}
 	
 	SOV_Sandark = {
-#イェージ・サンダーク
+#Jerzy Sandek
 		name = SOV_Sandark
 		
 		portraits = {
@@ -453,7 +453,7 @@ characters = {
 	
 	
 	SOV_Yuya = {
-#ユウヤ・ブリッジス（イベント）
+#Yuuya Bridges (event)
 		name = SOV_Yuya
 		
 		portraits = {
@@ -492,14 +492,14 @@ characters = {
 			legacy_id = -1
 			
 			#visible = {
-			#	has_character_flag = 勇哉叛逃
+			#	has_character_flag = Yuuya_defected
 			#}
 		}
 	}
 	
 	
 	SOV_Yelena = {
-#エレーナ・モロゾワ
+#Elena Morozova
 		name = SOV_Yelena
 		
 		gender = female
@@ -533,7 +533,7 @@ characters = {
 	}
 	
 	SOV_Bogdanov = {
-#アルセニー・ボグダーノフ
+#Arseny Bogdanov
 		name = SOV_Bogdanov
 		
 		gender = female

@@ -1,5 +1,5 @@
 ﻿MVLV_ARM_01 = {
-	name = "戦車師団"
+	name = "Tank Division"
 	can_use = {
 		always = yes
 	}
@@ -7,11 +7,11 @@
 		"medium_armor"
 		
 	}
-	fallback_name = "第%d戦車師団"
+	fallback_name = "%d Tank Division"
 }
 
 MVLV_ARM_02 = {
-	name = "戦車旅団"
+	name = "Tank Brigade"
 	can_use = {
 		always = yes
 	}
@@ -19,159 +19,159 @@ MVLV_ARM_02 = {
 		"medium_armor"
 		
 	}
-	fallback_name = "第%d戦車旅団"
+	fallback_name = "%d Tank Brigade"
 }
 
 MVLV_INF_01 = {
-	name = "歩兵師団"
+	name = "Infantry Division"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"infantry"
 	}
-	fallback_name = "第%d歩兵師団"
+	fallback_name = "%d Infantry Division"
 }
 
 MVLV_INF_02 = {
-	name = "歩兵旅団"
+	name = "Infantry Brigade"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"infantry"
 	}
-	fallback_name = "第%d歩兵旅団"
+	fallback_name = "%d Infantry Brigade"
 }
 ###
 MVLV_INF_03 = {
-	name = "步兵旅"
+	name = "Infantry Brigade"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"infantry"
 	}
-	fallback_name = "第%d步兵旅"
+	fallback_name = "%d Infantry Brigade"
 }
 
 MVLV_INF_04 = {
-	name = "轻装旅"
+	name = "Light Brigade"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"infantry"
 	}
-	fallback_name = "第%d轻装旅"
+	fallback_name = "%d Light Brigade"
 }
 ##
 MVLV_TSF_01 = {
-	name = "戦術機師団"
+	name = "TSF Division"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"MVLV_tsf_battalion"
 	}
-	fallback_name = "第%d戦術機師団"
+	fallback_name = "%d TSF Division"
 }
 
 MVLV_TSF_02 = {
-	name = "戦術機旅団"
+	name = "TSF Brigade"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"MVLV_tsf_battalion"
 	}
-	fallback_name = "第%d戦術機旅団"
+	fallback_name = "%d TSF Brigade"
 }
 
 MVLV_PAR_01 = {
-	name = "軌道降下兵団"
+	name = "Orbital Diver Corps"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"paratrooper"
 	}
-	fallback_name = "第%d軌道降下兵団"
+	fallback_name = "%d Orbital Diver Corps"
 }
 
 MVLV_TSA_01 = {
-	name = "戦術攻撃機師団"
+	name = "Tactical Attacker Division"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"MVLV_tsa_battalion"
 	}
-	fallback_name = "第%d戦術攻撃機師団"
+	fallback_name = "%d Tactical Attacker Division"
 }
 
 MVLV_TSA_02 = {
-	name = "戦術攻撃機旅団"
+	name = "Tactical Attacker Brigade"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"MVLV_tsa_battalion"
 	}
-	fallback_name = "第%d戦術攻撃機旅団"
+	fallback_name = "%d Tactical Attacker Brigade"
 }
 
 MVLV_ASA_01 = {
-	name = "強襲攻撃機師団"
+	name = "Assault Attacker Division"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"MVLV_tsa_battalion"
 	}
-	fallback_name = "第%d強襲攻撃機師団"
+	fallback_name = "%d Assault Attacker Division"
 }
 
 MVLV_ASA_02 = {
-	name = "強襲攻撃機旅団"
+	name = "Assault Attacker Brigade"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"MVLV_tsa_battalion"
 	}
-	fallback_name = "第%d強襲攻撃機旅団"
+	fallback_name = "%d Assault Attacker Brigade"
 }
 
 MVLV_GUNSHIP_01 = {
-	name = "強襲ヘリ師団"
+	name = "Assault Helicopter Division"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"light_armor"
 	}
-	fallback_name = "第%d強襲ヘリ師団"
+	fallback_name = "%d Assault Helicopter Division"
 }
 
 MVLV_JEG_01 = {
-	name = "斯衛師団"
+	name = "Imperial Royal Guard Division"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"mountaineers"
 	}
-	fallback_name = "第%d斯衛師団"
+	fallback_name = "%d Imperial Royal Guard Division"
 }
 
 MVLV_JEG_02 = {
-	name = "斯衛連隊"
+	name = "Imperial Royal Guard Regiment"
 	can_use = {
 		always = yes
 	}
 	division_types = {
 		"mountaineers"
 	}
-	fallback_name = "第%d斯衛連隊"
+	fallback_name = "%d Imperial Royal Guard Regiment"
 }

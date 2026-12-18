@@ -75,7 +75,7 @@ technologies = {
 			factor = 0
 		}
 	}
-	###航空ツリー###
+	###Air tree###
 	strategic_bomber1 = {
 		######
 		allow = {

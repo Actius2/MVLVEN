@@ -1,7 +1,7 @@
 ideas = {
 	hidden_ideas = {
 		#____________________________________________________________
-		#スタートアップ
+		#Startup
 		mvlv_start_up = {
 			allowed = {
 				always = no
@@ -20,7 +20,7 @@ ideas = {
 		}
 	}
 	country = {
-		##暫定用
+		##Temporary
 		test_food_ideas = {
 			allowed = {
 				always = no
@@ -29,7 +29,7 @@ ideas = {
 				country_resource_coal = 1000
 			}
 		}
-		###難易度系列
+		###Difficulty series
 		mvlv_difficulty_easy = {
 			allowed = {
 				always = no
@@ -271,7 +271,7 @@ ideas = {
 		}
 
 		#____________________________________________________________
-		#核の冬
+		#Nuclear winter
 		mvlv_nuclear_winter = {
 			allowed = {
 				always = no
@@ -284,7 +284,7 @@ ideas = {
 				production_factory_efficiency_gain_factor = -0.04
 			}
 		}
-		#プロミネンス計画
+		#Project Prominence
 		mvlv_prominence_problem = {
 			allowed = {
 				always = no
@@ -293,7 +293,7 @@ ideas = {
 				MVLV_tsf_tech = 0.15
 			}
 		}
-		#米州安全保障地域条約
+		#Americas Regional Security Treaty
 		mvlv_saast = {
 			allowed = {
 				always = no
@@ -374,7 +374,7 @@ ideas = {
 				license_tech_difference_speed = 0.1
 			}
 		}
-		#オルタネイティブ計画
+		#Alternative Plan
 		mvlv_altanative_0 = {
 			allowed = {
 				always = no
@@ -394,7 +394,7 @@ ideas = {
 				country_resource_rubber = 10
 			}
 		}
-		#オルタネイティブ計画
+		#Alternative Plan
 		mvlv_altanative_3 = {
 			allowed = {
 				always = no
@@ -406,7 +406,7 @@ ideas = {
 				country_resource_rubber = 10
 			}
 		}
-		#オルタネイティブ計画
+		#Alternative Plan
 		mvlv_altanative_4 = {
 			allowed = {
 				always = no
@@ -422,7 +422,7 @@ ideas = {
 				country_resource_rubber = 10
 			}
 		}
-		#オルタネイティブ計画
+		#Alternative Plan
 		mvlv_altanative_5 = {
 			allowed = {
 				always = no
@@ -434,7 +434,7 @@ ideas = {
 				country_resource_rubber = 10
 			}
 		}
-		#G弾の影響
+		#Effects of G-bombs
 		MVLV_idea_G_debuff = {
 			allowed = {
 				always = no
@@ -444,7 +444,7 @@ ideas = {
 				war_support_factor = -0.1
 			}
 		}
-		#縦深防御
+		#Defense in depth
 		# mvlv_defence_human = {
 		# 	allowed = {
 		# 		always = no
@@ -538,7 +538,7 @@ ideas = {
 				consumer_goods_expected_value = 0.1
 			}
 		}
-		#00ユニット
+		#00 Unit
 		MVLV_00_unit = {
 			allowed = {
 				always = no

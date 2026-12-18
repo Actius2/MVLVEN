@@ -110,7 +110,7 @@ ideas = {
 			}
 		}
 
-		#背水の陣
+		#Back to the wall
 		JAP_haishui = {
 			allowed = { always = no }
 			modifier = {
@@ -126,7 +126,7 @@ ideas = {
 			}
 		}
 		
-		#明星作戦
+		#Operation Lucifer
 		JAP_MS_plan = {
 			allowed = { always = no }
 			modifier = {
@@ -143,7 +143,7 @@ ideas = {
 				army_core_defence_factor = 0.3
 			}
 		}
-		#明星作戦
+		#Operation Lucifer
 		JAP_MS_plan_ai = {
 			allowed = { always = no }
 			modifier = {
@@ -162,7 +162,7 @@ ideas = {
 				ai_focus_defense_factor = -3
 			}
 		}
-		#熟練土木工
+		#Skilled civil engineers
 		JAP_idea_architecture_1 = {
 			allowed = { always = no }
 			modifier = {
@@ -178,7 +178,7 @@ ideas = {
 				production_speed_infrastructure_factor = 1
 			}
 		}
-		#移設された政府
+		#Relocated government
 		JAP_idea_makeshift_capital = {
 			allowed = { always = no }
 			modifier = {
@@ -186,7 +186,7 @@ ideas = {
 				political_power_gain = -0.10
 			}
 		}
-		#反対派の妨害
+		#Obstruction by the opposition
 		JAP_SOV_idea_sabotage = {
 			allowed = { always = no }
 			modifier = {
@@ -194,7 +194,7 @@ ideas = {
 				war_support_factor = -0.10
 			}
 		}
-		#牽制された政府
+		#Constrained government
 		JAP_idea_political_excessive0 = {
 			allowed = { always = no }
 			modifier = {
@@ -205,7 +205,7 @@ ideas = {
 			}
 		}
 		####JAP
-				#政治的内乱
+				#Political unrest
 		JAP_idea_political_excessive = {
 			allowed = { always = no }
 			modifier = {
@@ -247,7 +247,7 @@ ideas = {
 			}
 		}
 		
-		#東亜援助
+		#East Asian aid
 		JAP_GEU_idea_assistance = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
@@ -257,7 +257,7 @@ ideas = {
 				weekly_manpower = 500
 			}
 		}
-		#日本の援助
+		#Japanese aid
 		GEU_JAP_idea_assistance = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
@@ -426,7 +426,7 @@ ideas = {
 				political_power_factor = 0.25
 			}
 		}
-		#NATO日本分部
+		#NATO Japan branch
 		JAP_nato_japan_department = {
 			allowed = {
 				always = no

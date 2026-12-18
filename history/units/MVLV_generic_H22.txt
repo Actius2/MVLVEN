@@ -1,6 +1,6 @@
 ﻿
 division_template = {
-	name = "横浜ハイヴ攻略部隊"
+	name = "Yokohama Hive Assault Force"
 	regiments = {
 		MVLV_tsf_battalion= { x = 0 y = 0 }
 		MVLV_tsf_battalion= { x = 0 y = 1 }
@@ -17,9 +17,9 @@ division_template = {
 ##### OOB #####
 units = {
 	division = {
-		name = "横浜ハイヴ攻略部隊"
+		name = "Yokohama Hive Assault Force"
 		location = 13218
-		division_template = "横浜ハイヴ攻略部隊"
+		division_template = "Yokohama Hive Assault Force"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
@@ -30,36 +30,9 @@ units = {
 		}
 	}
 	division = {
-		name = "横浜ハイヴ攻略部隊"
+		name = "Yokohama Hive Assault Force"
 		location = 13218
-		division_template = "横浜ハイヴ攻略部隊"
-		start_experience_factor = 0.5
-		start_equipment_factor = 1.0
-		force_equipment_variants = { 
-			MVLV_TSF_chassis_2_heavy = { 
-				creator = SRD
-				version_name = "F-15E"
-			} 
-		}
-	}
-	##
-	division = {
-		name = "横浜ハイヴ攻略部隊"
-		location = 13218
-		division_template = "横浜ハイヴ攻略部隊"
-		start_experience_factor = 0.5
-		start_equipment_factor = 1.0
-		force_equipment_variants = { 
-			MVLV_TSF_chassis_2_heavy = { 
-				creator = SRD
-				version_name = "F-15E"
-			} 
-		}
-	}
-	division = {
-		name = "横浜ハイヴ攻略部隊"
-		location = 13218
-		division_template = "横浜ハイヴ攻略部隊"
+		division_template = "Yokohama Hive Assault Force"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
@@ -71,9 +44,9 @@ units = {
 	}
 	##
 	division = {
-		name = "横浜ハイヴ攻略部隊"
+		name = "Yokohama Hive Assault Force"
 		location = 13218
-		division_template = "横浜ハイヴ攻略部隊"
+		division_template = "Yokohama Hive Assault Force"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 
@@ -84,9 +57,36 @@ units = {
 		}
 	}
 	division = {
-		name = "横浜ハイヴ攻略部隊"
+		name = "Yokohama Hive Assault Force"
 		location = 13218
-		division_template = "横浜ハイヴ攻略部隊"
+		division_template = "Yokohama Hive Assault Force"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+		force_equipment_variants = { 
+			MVLV_TSF_chassis_2_heavy = { 
+				creator = SRD
+				version_name = "F-15E"
+			} 
+		}
+	}
+	##
+	division = {
+		name = "Yokohama Hive Assault Force"
+		location = 13218
+		division_template = "Yokohama Hive Assault Force"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+		force_equipment_variants = { 
+			MVLV_TSF_chassis_2_heavy = { 
+				creator = SRD
+				version_name = "F-15E"
+			} 
+		}
+	}
+	division = {
+		name = "Yokohama Hive Assault Force"
+		location = 13218
+		division_template = "Yokohama Hive Assault Force"
 		start_experience_factor = 0.5
 		start_equipment_factor = 1.0
 		force_equipment_variants = { 

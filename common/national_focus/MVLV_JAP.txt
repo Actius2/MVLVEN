@@ -18,10 +18,10 @@ focus_tree = {
 	shared_focus = common_experience_of_BETA_war
 	shared_focus = common_refugee_support_request
 ##country_event
-#デシジョンまだ
-#イベントまだ
+#Decision not done yet
+#Event not done yet
 	#####################################################################
-	#明星作戦
+	#Operation Lucifer
 	focus = {
 		id = mvlv_jap_nf1
 		icon = GFX_focus_spr_torchbearers_of_tomorrow
@@ -60,7 +60,7 @@ focus_tree = {
 			}
 		}
 	}
-	#復興計画
+	#Reconstruction plan
 	focus = {
 		id = mvlv_jap_nf2
 		icon = GFX_goal_continuous_non_factory_construct
@@ -81,7 +81,7 @@ focus_tree = {
 			}
 		}
 	}
-	#熟練土木工
+	#Skilled civil engineers
 	focus = {
 		id = mvlv_jap_nf3
 		icon = GFX_goal_generic_construct_infrastructure
@@ -100,7 +100,7 @@ focus_tree = {
 		}
 		
 	}
-	#秀でた鉄道技術
+	#Outstanding railway technology
 	focus = {
 		id = mvlv_jap_nf4
 		icon = GFX_goal_generic_construct_infrastructure
@@ -123,7 +123,7 @@ focus_tree = {
 		
 		
 	}
-	#専用機の最適化
+	#Optimizing custom units
 	focus = {
 		id = mvlv_jap_nf5
 		icon = GFX_focus_jap_manchurian_project
@@ -149,7 +149,7 @@ focus_tree = {
 			}
 		}
 	}
-	#XFJ計画
+	#Project XFJ
 	focus = {
 		id = mvlv_jap_nf6
 		icon = GFX_focus_attack_australia
@@ -179,7 +179,7 @@ focus_tree = {
 			}
 		}
 	}
-	#内政復興
+	#Domestic reconstruction
 	focus = {
 		id = mvlv_jap_nf7
 		icon = GFX_goal_generic_intelligence_exchange
@@ -204,7 +204,7 @@ focus_tree = {
 		}
 	}
 #####################
-	#日本戦略研究会
+	#Japan Strategic Research Society
 	focus = {
 		id = mvlv_jap_nf8
 		icon = GFX_focus_generic_japanese_imperial_glory
@@ -230,7 +230,7 @@ focus_tree = {
 		}
 		
 	}
-	#政治の再編
+	#Political reorganization
 	focus = {
 		id = mvlv_jap_nf9
 		icon = GFX_focus_eng_concessions_to_the_trade_unions
@@ -251,7 +251,7 @@ focus_tree = {
 			unlock_decision_category_tooltip = JAP_political_restructuring_category
 		}
 	}
-	#近衛の帝国
+	#Empire of the Imperial Guard
 	focus = {
 		id = mvlv_jap_nf10
 		icon = GFX_focus_jap_spiritual_mobilization
@@ -284,7 +284,7 @@ focus_tree = {
 				kill_country_leader = yes
 			}
 			create_country_leader = {
-				name = "斑鳩 崇継"
+				name = "Ikaruga Takatsugu"
 				desc = "POLITICS_JAP_denka_DESC"
 				picture = GFX_JAP_Kakka_pic
 				expire = "1965.1.1"
@@ -296,7 +296,7 @@ focus_tree = {
 			}		
 		}	
 	}
-	#将軍の復権
+	#Restoration of the Shogun
 	focus = {
 		id = mvlv_jap_nf11
 		icon = GFX_focus_man_claim_the_mandate_of_heaven
@@ -330,7 +330,7 @@ focus_tree = {
 		}	
 	}
 #################
-	#電磁砲試験
+	#Railgun test
 	focus = {
 		id = mvlv_jap_nf12
 		icon = GFX_goal_generic_army_artillery2
@@ -356,7 +356,7 @@ focus_tree = {
 		
 		}		
 	}
-	#日ソ相互協定
+	#Japan-Soviet mutual agreement
 	focus = {
 		id = mvlv_jap_nf13
 		icon = GFX_focus_generic_socialist_science
@@ -387,7 +387,7 @@ focus_tree = {
 		
 		
 	}
-	#欧州交流派遣
+	#European exchange deployment
 	focus = {
 		id = mvlv_jap_nf14
 		icon = GFX_focus_chi_british_cooperation
@@ -420,7 +420,7 @@ focus_tree = {
 		}
 
 	}
-	#西方の要塞化
+	#Fortify the west
 	focus = {
 		id = mvlv_jap_nf15
 		icon = GFX_goal_generic_construct_military
@@ -460,7 +460,7 @@ focus_tree = {
 		}
 		
 	}
-	#北方の要塞化
+	#Fortify the north
 	focus = {
 		id = mvlv_jap_nf16
 		icon = GFX_goal_generic_construct_military
@@ -500,7 +500,7 @@ focus_tree = {
 		}		
 		
 	}
-	#東亜援助
+	#East Asian aid
 	focus = {
 		id = mvlv_jap_nf17
 		icon = GFX_focus_mex_privatisation
@@ -532,7 +532,7 @@ focus_tree = {
 		}
 		
 	}
-	#大東亜ベルトの稼働
+	#Activate the Greater East Asia Belt
 	focus = {
 		id = mvlv_jap_nf17_b
 		icon = GFX_focus_mex_privatisation
@@ -637,7 +637,7 @@ focus_tree = {
 			}
 		}
 	}
-	#大東亜ベルト防衛ライン
+	#Greater East Asia Belt defense line
 	focus = {
 		id = mvlv_jap_nf17_a
 		icon = GFX_focus_mex_privatisation
@@ -686,7 +686,7 @@ focus_tree = {
 			}
 		}
 	}
-	#日欧技術協定
+	#Japan-Europe technology agreement
 	focus = {
 		id = mvlv_jap_nf18
 		icon = GFX_goal_tfv_strengthen_commonwealth_ties
@@ -724,7 +724,7 @@ focus_tree = {
 			JAP = { add_ideas = JAP_idea_research_eur }
 		}
 	}
-	#新生日本帝国
+	#A reborn Empire of Japan
 	focus = {
 		id = mvlv_jap_nf19
 		icon = GFX_focus_jap_pacific_guardian

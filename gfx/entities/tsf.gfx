@@ -1,7 +1,7 @@
 objectTypes = {
 
 
-#####突击炮
+#####Assault guns
 	pdxmesh = {
 		name = "Knife"
 		file = "gfx/models/units/tsf/Knife.mesh"
@@ -52,7 +52,7 @@ objectTypes = {
 		file = "gfx/models/units/tsf/Gun_Type87_RightHand.mesh"
 	}
 
-#####战术机
+#####TSFs
 	pdxmesh = {
 		name = "generic_tsf_mesh"
 		file = "gfx/models/units/tsf/generic_tsf.mesh"

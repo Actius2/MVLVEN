@@ -161,7 +161,7 @@ technology_folders = {
 	air_techs_folder = {
 		ledger = air
 	}
-	#非表示
+	#Hidden
 	naval_folder = {
 		available = {
 			not = {

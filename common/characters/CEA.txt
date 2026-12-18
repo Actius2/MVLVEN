@@ -2,7 +2,7 @@ characters = {
 
 
 	CEA_Gorter = {
-#タチアナ・デ・ホルテル
+#Tatiana de Holter
 		name = CEA_Gorter
 		
 		gender = female
@@ -58,7 +58,7 @@ characters = {
 	}
 	
 	CEA_atena = {
-#イオニアス・アテナ
+#Ionias Athena
 		name = CEA_atena
 		
 		gender = female
@@ -102,7 +102,7 @@ characters = {
 	}
 	
 	CEA_Lux = {
-#ビクトリアーノ・ラクスライン
+#Victoriano Laxline
 		name = CEA_Lux
 		
 		gender = female
@@ -144,7 +144,7 @@ characters = {
 	}
 	
 	CEA_Emmanuel = {
-#エマヌエル・ガウマン
+#Emanuel Gauman
 		name = CEA_Emmanuel
 		
 		gender = female
@@ -186,7 +186,7 @@ characters = {
 	}
 	
 	CEA_Mariano = {
-#マリアノ・デ・アルミホ
+#Mariano de Armijo
 		name = CEA_Mariano
 		
 		gender = female

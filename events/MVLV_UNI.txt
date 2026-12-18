@@ -1,28 +1,28 @@
 add_namespace = mvlv_uni
 #____________________________________________________________
-#用途
-#国連イベント
+#Purpose
+#UN events
 #
-#id:mvlv_uni.1 effect:国連NF->始動 A-01配属表示用
+#id:mvlv_uni.1 effect: UN NF -> Start, for showing the A-01 assignment
 #id:mvlv_uni.2 effect:
 #id:mvlv_uni.3 effect:
 #id:mvlv_uni.4 effect:
-#id:mvlv_uni.5 effect:国連NF->人類最後の抵抗 桜花作戦アイデアを付与
-#id:mvlv_uni.6 effect:人類最後の抵抗 桜花作戦アイデアを付与
-#id:mvlv_uni.7 effect:BET NF->機能を止めたオリジナルハイヴ 桜花作戦のデバフ付与、207将軍削除
-#id:mvlv_uni.8 effect:H26NF->超重光線級の配備 超重光線級配備通知（SOVAIバフ）
-#id:mvlv_uni.9 effect:国連NF->切り札 00ユニットアイデア付与
-#id:mvlv_uni.10 effect:BET NF->異なる世界 白銀武非存在通知
-#id:mvlv_uni.11 effect:国連NF->奇跡のOS XM3開発通知
-#id:mvlv_uni.12 effect:国連NF->奇跡のOS XM3提供分岐
-#id:mvlv_uni.13 effect:国連NF->儲け 安定度、装備追加
-#id:mvlv_uni.14-16 effect:ユーコン基地テロ事件
-#id:mvlv_uni.17-18 effect:国連特権
-#id:mvlv_uni.19,23 effect:桜花作戦
-#id:mvlv_uni.20-22 effect:甲21号作戦
+#id:mvlv_uni.5 effect: UN NF -> Humanity's last stand, grants the Operation Ouka idea
+#id:mvlv_uni.6 effect: Humanity's last stand, grants the Operation Ouka idea
+#id:mvlv_uni.7 effect: BET NF -> The Original Hive stops functioning, grants the Operation Ouka debuff, removes the 207 generals
+#id:mvlv_uni.8 effect: H26 NF -> Super heavy laser class deployment, deployment notification (SOV AI buff)
+#id:mvlv_uni.9 effect: UN NF -> Trump card, grants the 00 Unit idea
+#id:mvlv_uni.10 effect: BET NF -> A different world, notification that Shirogane Takeru doesn't exist
+#id:mvlv_uni.11 effect: UN NF -> The miracle OS, XM3 development notification
+#id:mvlv_uni.12 effect: UN NF -> The miracle OS, XM3 distribution branch
+#id:mvlv_uni.13 effect: UN NF -> Profits, stability and extra equipment
+#id:mvlv_uni.14-16 effect: Yukon Base terrorist incident
+#id:mvlv_uni.17-18 effect: UN privileges
+#id:mvlv_uni.19,23 effect: Operation Ouka
+#id:mvlv_uni.20-22 effect: Operation Kou-21
 #
 #____________________________________________________________
-#国連NF->始動 A-01配属表示用
+#UN NF -> Start, for showing the A-01 assignment
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.1
@@ -38,7 +38,7 @@ country_event = {
 	}
 }
 
-#国連NF->人類最後の抵抗 桜花作戦アイデアを付与
+#UN NF -> Humanity's last stand, grants the Operation Ouka idea
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.5
@@ -56,7 +56,7 @@ country_event = {
 	}
 }
 
-#BET NF->重大災害の防止策 桜花作戦のデバフ付与
+#BET NF -> Measures to prevent a major disaster, grants the Operation Ouka debuff
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.6
@@ -101,7 +101,7 @@ country_event = {
 	}
 }
 
-#BET NF->機能を止めたオリジナルハイヴ 桜花作戦のデバフ付与、207将軍削除
+#BET NF -> The Original Hive stops functioning, grants the Operation Ouka debuff, removes the 207 generals
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.7
@@ -197,7 +197,7 @@ country_event = {
 	}
 }
 
-#H26NF->超重光線級の配備 超重光線級配備通知イベント（SOVAIバフ）
+#H26 NF -> Super heavy laser class deployment, deployment notification event (SOV AI buff)
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.8
@@ -235,7 +235,7 @@ country_event = {
 	}
 }
 
-#国連NF->切り札 00ユニットアイデア付与
+#UN NF -> Trump card, grants the 00 Unit idea
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.9
@@ -248,7 +248,7 @@ country_event = {
 	}
 }
 
-#BET NF->異なる世界 白銀武非存在通知イベント
+#BET NF -> A different world, event notifying that Shirogane Takeru doesn't exist
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.10
@@ -261,7 +261,7 @@ country_event = {
 	}
 }
 
-#国連NF->奇跡のOS XM3開発通知イベント
+#UN NF -> The miracle OS, XM3 development notification event
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.11
@@ -274,7 +274,7 @@ country_event = {
 	}
 }
 
-#国連NF->奇跡のOS XM3提供分岐イベント
+#UN NF -> The miracle OS, XM3 distribution branch event
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.12
@@ -357,7 +357,7 @@ country_event = {
 	}
 }
 
-#国連NF->儲け 安定度、装備追加イベント
+#UN NF -> Profits, stability and extra equipment event
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.13
@@ -372,7 +372,7 @@ country_event = {
 	}
 }
 
-#ユーコン基地テロ事件
+#Yukon Base terrorist incident
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.14
@@ -522,7 +522,7 @@ country_event = {
 	}
 }
 
-#国連
+#UN
 #____________________________________________________________
 country_event = {
 	id = mvlv_uni.17
@@ -554,7 +554,7 @@ country_event = {
 	}
 }
 
-#桜花作戦--降下
+#Operation Ouka -- drop
 country_event = {
 	id = mvlv_uni.19
 	desc = mvlv_uni.19.d
@@ -586,7 +586,7 @@ country_event = {
 	}
 }
 
-#甲21号作戦
+#Operation Kou-21
 country_event = {
 	id = mvlv_uni.20
 	desc = mvlv_uni.20.d
@@ -620,7 +620,7 @@ country_event = {
 	}
 }
 
-##横浜基地襲撃
+##Attack on Yokohama Base
 country_event = {
 	id = mvlv_uni.21
 	desc = mvlv_uni.21.d
@@ -693,7 +693,7 @@ country_event = {
 	}
 }
 
-##横浜基地襲撃(甲21時間切れ)
+##Attack on Yokohama Base (Kou-21 timed out)
 country_event = {
 	id = mvlv_uni.22
 	desc = mvlv_uni.22.d
@@ -799,7 +799,7 @@ country_event = {
 		}
 	}
 }
-#始動-横浜動乱
+#Start - Yokohama unrest
 country_event = {
 	id = mvlv_uni.25
 	desc = mvlv_uni.25.d
@@ -833,7 +833,7 @@ country_event = {
 	}
 }
 
-#桜花作戦の可能性を通知（00ユニット後）
+#Notify that Operation Ouka is possible (after the 00 Unit)
 country_event = {
 	id = mvlv_uni.26
 	desc = mvlv_uni.26.d
@@ -858,7 +858,7 @@ country_event = {
 	}
 }
 
-#桜花作戦決行を通知
+#Notify that Operation Ouka is launching
 country_event = {
 	id = mvlv_uni.27
 	desc = mvlv_uni.27.d
@@ -933,7 +933,7 @@ country_event = {
 	}
 }
 
-##桜花作戦フェーズ1
+##Operation Ouka phase 1
 country_event = {
 	id = mvlv_uni.28
 	desc = mvlv_uni.28.d
@@ -988,7 +988,7 @@ country_event = {
 	}
 }
 
-##桜花作戦フェーズ2
+##Operation Ouka phase 2
 country_event = {
 	id = mvlv_uni.29
 	desc = mvlv_uni.29.d
@@ -1027,7 +1027,7 @@ country_event = {
 	}
 }
 
-##桜花作戦フェーズ3
+##Operation Ouka phase 3
 country_event = {
 	id = mvlv_uni.30
 	desc = mvlv_uni.30.d
@@ -1056,7 +1056,7 @@ country_event = {
 	}
 }
 
-#大規模攻勢の予兆
+#Signs of a major offensive
 country_event = {
 	id = mvlv_uni.32
 	desc = mvlv_uni.32.d
@@ -1068,7 +1068,7 @@ country_event = {
 	}
 }
 ####
-#横浜の接収
+#Seizing Yokohama
 country_event = {
 	id = mvlv_uni.33
 	desc = mvlv_uni.33.d
@@ -1101,7 +1101,7 @@ country_event = {
 	}
 }
 
-#大規模攻勢・地下侵攻関連
+#Major offensive, underground invasion related
 country_event = {
 	id = mvlv_uni.34
 	desc = mvlv_uni.34.d
@@ -1122,7 +1122,7 @@ country_event = {
 		name = mvlv_uni.35.a
 	}
 }
-#地下侵攻の通知
+#Underground invasion notification
 country_event = {
 	id = mvlv_uni.36
 	desc = mvlv_uni.36.d
@@ -1133,7 +1133,7 @@ country_event = {
 		name = mvlv_uni.36.a
 	}
 }
-#地下侵攻の通知
+#Underground invasion notification
 country_event = {
 	id = mvlv_uni.37
 	desc = mvlv_uni.37.d
@@ -1165,7 +1165,7 @@ country_event = {
 	}
 }
 #####
-#占領されたBETAの緊急動員
+#Emergency mobilization of occupied BETA
 country_event = {
 	id = mvlv_uni.40
 	desc = mvlv_uni.40.d
@@ -1176,7 +1176,7 @@ country_event = {
 		name = mvlv_uni.40.a
 	}
 }
-######ストーリー開始
+######Story start
 country_event = {
 	id = mvlv_uni.41
 	desc = mvlv_uni.41.d
@@ -1187,7 +1187,7 @@ country_event = {
 		name = mvlv_uni.41.a
 	}
 }
-######横浜基地動乱
+######Yokohama Base unrest
 country_event = {
 	id = mvlv_uni.42
 	desc = mvlv_uni.42.d
@@ -1198,7 +1198,7 @@ country_event = {
 		name = mvlv_uni.42.a
 	}
 }
-######横浜基地襲撃
+######Attack on Yokohama Base
 country_event = {
 	id = mvlv_uni.43
 	desc = mvlv_uni.43.d

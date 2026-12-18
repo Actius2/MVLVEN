@@ -11,7 +11,7 @@ state={
 			owner = H07
 			remove_core_of = H07
 
-			#クラスノヤルスク陥落用
+			#For the fall of Krasnoyarsk
 			add_claim_by = H15
 		}
 		owner = SOV

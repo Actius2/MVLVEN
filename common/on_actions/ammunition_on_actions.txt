@@ -8,7 +8,7 @@ on_actions = {
 				limit = {
 					is_in_faction_with = UNI
 				}
-			#### 日毎の消費
+			#### Daily consumption
 			add_to_variable = { ammunition_variable = 1000 }
 			set_variable = { ammunition_consumption = 0 }
 
@@ -82,7 +82,7 @@ on_actions = {
 			}
 
 
-			#### 月ごとの攻勢に使う消費弾薬　#####　新たに追加された部分　ディシジョンS11や制圧砲火に関係
+			#### Ammo consumed by monthly offensives  #####  newly added part, related to decision S11 and suppressive fire
 			set_variable = { month_ammo_need = artillery_consumption }
 			add_to_variable = { month_ammo_need = rocket_artillery_consumption }
 			multiply_variable = { month_ammo_need = 30 }
@@ -91,17 +91,17 @@ on_actions = {
 			#add_to_variable = { S11_month_ammo_need = S_tsf_consumption }
 			add_to_variable = { S11_month_ammo_need = paratrooper_consumption }
 			multiply_variable = { S11_month_ammo_need = 15 }
-			# #### 将軍不在時の消費
+			# #### Consumption when no general is present
 			# set_variable = { divisions_without_leadership = num_divisions }
 			# subtract_from_variable = { divisions_without_leadership = commanded_divisions }
 			# multiply_variable = { divisions_without_leadership = potential_consumption }
 			# multiply_variable = { divisions_without_leadership = 1 }
 
-			# #### 攻勢時の消費
+			# #### Consumption during offensives
 			# multiply_variable = { divisions_in_offensive_combat = potential_consumption }
 			# multiply_variable = { divisions_in_offensive_combat = 1.5 }
 
-			# #### 防御時の消費
+			# #### Consumption while defending
 			# multiply_variable = { divisions_in_defensive_combat = potential_consumption }
 			# multiply_variable = { divisions_in_defensive_combat = 0.75 }
 
@@ -122,10 +122,10 @@ on_actions = {
 
 
 
-			#### 日毎の増加
+			#### Daily increase
 			set_variable = { ammunition_daily = 0 }
 
-			#　基本増加
+			#  Base increase
 			set_variable = { modifier_gain = modifier@daily_ammunition_gain }
 			divide_variable = { modifier_gain = 1000 }
 			add_to_variable = { ammunition_daily = modifier_gain }
@@ -251,7 +251,7 @@ on_actions = {
 				limit = {
 					is_in_faction_with = UNI
 				}	
-			#### 日毎の消耗
+			#### Daily attrition
 
 			set_variable = { ammunition_consumption = 0 }
 
@@ -325,21 +325,21 @@ on_actions = {
 			}
 
 
-			#### 将軍不在時の消費
+			#### Consumption when no general is present
 			set_variable = { divisions_without_leadership = num_divisions }
 			subtract_from_variable = { divisions_without_leadership = commanded_divisions }
 			multiply_variable = { divisions_without_leadership = potential_consumption }
 			multiply_variable = { divisions_without_leadership = 0.1 }
 
-			#### 攻勢時の消費
+			#### Consumption during offensives
 			multiply_variable = { divisions_in_offensive_combat = potential_consumption }
 			multiply_variable = { divisions_in_offensive_combat = 1.5 }
 
-			#### 防御時の消費
+			#### Consumption while defending
 			multiply_variable = { divisions_in_defensive_combat = potential_consumption }
 			multiply_variable = { divisions_in_defensive_combat = 0.75 }
 
-			#### 月ごとの攻勢に使う消費弾薬　#####　新たに追加された部分　ディシジョンS11や制圧砲火に関係
+			#### Ammo consumed by monthly offensives  #####  newly added part, related to decision S11 and suppressive fire
 			set_variable = { month_ammo_need = artillery_consumption }
 			add_to_variable = { month_ammo_need = rocket_artillery_consumption }
 			multiply_variable = { month_ammo_need = 45 }
@@ -366,11 +366,11 @@ on_actions = {
 
 
 
-			#### 日毎の増加
+			#### Daily increase
 
 			set_variable = { ammunition_daily = 0 }
 
-			# 基本增加
+			# Base increase
 			set_variable = { modifier_gain = modifier@daily_ammunition_gain }
 			divide_variable = { modifier_gain = 1000 }
 			add_to_variable = { ammunition_daily = modifier_gain }
@@ -489,7 +489,7 @@ on_actions = {
 			}
 		}
 	}
-	########## 以下数値は弾薬システムに関係はしておらず、右イベントの総戦死者数のためにある模様　mvlv_generic.1000 - 1005
+	########## The values below have nothing to do with the ammo system; they appear to exist for the total death count in the event to the right  mvlv_generic.1000 - 1005
 	on_weekly = {
 		effect = {
 			every_country = {	

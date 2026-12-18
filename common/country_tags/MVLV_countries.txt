@@ -25,7 +25,7 @@ H23 = "countries/H23.txt"
 H24 = "countries/H24.txt"
 H25 = "countries/H25.txt"
 H26 = "countries/H26.txt"
-###countries、Historyを追加してからコメントを外してこのメッセージを消してください。
+###Uncomment this and delete this message after adding countries and History.
 H22 = "countries/H22.txt"
 M01 = "countries/M01.txt"
 

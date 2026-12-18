@@ -1,15 +1,15 @@
 ﻿add_namespace = mvlv_h21
 
 #____________________________________________________________
-#用途
-#佐渡島ハイヴ限定イベント
+#Purpose
+#Event limited to the Sado Island hive
 #
-#id:mvlv_h21.1 effect:佐渡島ハイヴの停滞アイデアを時限削除
+#id:mvlv_h21.1 effect: remove the Sado Island hive stagnation idea after a time limit
 #
 #____________________________________________________________
 
-#佐渡のデバフアイデアを削除する
-#日付以降で日本がプレイヤーであれば強制削除
+#Remove Sado's debuff idea
+#Force removal if Japan is a player after the date
 #____________________________________________________________
 country_event = {
 	id = mvlv_h21.1

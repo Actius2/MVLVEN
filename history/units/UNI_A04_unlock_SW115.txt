@@ -9,7 +9,7 @@
 ##### OOB #####
 units = {
 	division = {
-		name = "伊隅ヴァルキリーズ"
+		name = "Isumi Valkyries"
 		location = 13249
 		division_template = "A-04"
 		start_experience_factor = 1.0

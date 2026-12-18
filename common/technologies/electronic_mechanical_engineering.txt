@@ -431,7 +431,7 @@ technologies = {
 			naval_equipment
 		}
 	}
-	###ロケット技術www###
+	###Rocket technology lol###
 	experimental_rockets = {
 		# enable_equipments = {
 		# 	UNI_Manipulator_improvement

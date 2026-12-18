@@ -11,7 +11,7 @@ state={
 		add_core_of = SOV
 
 
-		#ミンスク陥落用
+		#For the fall of Minsk
 		add_claim_by = H05
 
 		

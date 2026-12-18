@@ -1,7 +1,7 @@
 equipments = {
-###priority小さいほど上に行く（大きいほど優先的に消費される）
-###visual_level大きいほど上に行く
-#特殊0,最優先0
+###Lower priority goes higher (higher values are consumed first)
+###Higher visual_level goes higher
+#Special 0, top priority 0
 #sov Su>1 Mig29>2 Mig31>3
 #usa F15>4 F14>5 F18/16>6
 #eur tor>7 Mir>8 JA>9
@@ -10,7 +10,7 @@ equipments = {
 #ose AXetc.>6
 #afr >14
 
-###戦術歩行戦闘機###
+###Tactical Surface Fighters###
 #F-4#
 	tsf_equipment = {
 		year = 1974
@@ -923,7 +923,7 @@ equipments = {
 		}
 	}
 
-	#F2月虹#	
+	#F2 Gekko#
 	tsf_equipment_F-2 = {
 		year = 2003
 
@@ -959,7 +959,7 @@ equipments = {
 	}
 
 	
-	#不知火#	
+	#Shiranui#
 	tsf_equipment_T94 = {
 		year = 1994
 
@@ -1028,7 +1028,7 @@ equipments = {
 		}
 	}
 	
-	#不知火・壱型丙#	
+	#Shiranui Type-1C#
 	tsf_equipment_T94H = {
 		year = 1998
 
@@ -1664,7 +1664,7 @@ equipments = {
 	}
 
 
-###ソ連機###	
+###Soviet units###
 	sov_equipment = {
 		year = 1970
 
@@ -1970,7 +1970,7 @@ equipments = {
 	}
 	#____________________________________________________________
 
-###強襲歩行攻撃機###	
+###Assault Surface Attackers###
 	asa_equipment = {
 		year = 1977
 
@@ -2063,7 +2063,7 @@ equipments = {
 	}
 	#____________________________________________________________
 
-###斯衛機###	
+###Imperial Royal Guard units###
 	jeg_equipment = {
 		year = 1970
 
@@ -2111,7 +2111,7 @@ equipments = {
 		}
 	}
 
-	#F-4JK瑞鶴#	
+	#F-4JK Zuikaku#
 	jeg_equipment_F-4JK = {
 		year = 1985
 
@@ -2321,7 +2321,7 @@ equipments = {
 	}
 	
 	
-###戦術歩行攻撃機###
+###Tactical Surface Attackers###
 	tsa_equipment = {
 		year = 1975
 

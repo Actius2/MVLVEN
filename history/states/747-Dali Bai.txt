@@ -11,7 +11,7 @@ state={
 			owner = H16
 			remove_core_of = H16
 
-			#マンダレー陥落用
+			#For the fall of Mandalay
 			add_claim_by = H17
 		}
 

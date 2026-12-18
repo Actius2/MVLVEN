@@ -9,7 +9,7 @@
 @d9 = 0.35
 @d10 = 0.3
 
-#リヨン
+#Lyon
 H12_offense_doctrine = {
 	enable = {
 		original_tag = H12

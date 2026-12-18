@@ -1,6 +1,6 @@
 
 technologies = {
-	#現代基礎産業
+	#Modern basic industry
 	basic_machine_tools = {
 		production_factory_max_efficiency_factor = 0.30
 		production_factory_efficiency_gain_factor = 0.1
@@ -214,7 +214,7 @@ technologies = {
 			industry
 		}
 	}
-	###############集中、大規模
+	###############Concentrated, large-scale
 	concentrated_industry = {
 		industrial_capacity_factory = 0.1
 		industrial_capacity_dockyard = 0.1
