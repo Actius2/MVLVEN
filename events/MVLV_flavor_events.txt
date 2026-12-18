@@ -1,0 +1,732 @@
+add_namespace = mvlv_flavor
+add_namespace = mvlv_flavor_news
+
+# EUR: The Bells of St Paul's
+country_event = {
+	id = mvlv_flavor.1
+	title = mvlv_flavor.1.t
+	desc = mvlv_flavor.1.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = EUR
+		has_completed_focus = EUR_RebuildLondon
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.1.a
+		add_stability = 0.03
+		add_war_support = 0.03
+	}
+}
+
+# EUR: Who Commands Europe?
+country_event = {
+	id = mvlv_flavor.2
+	title = mvlv_flavor.2.t
+	desc = mvlv_flavor.2.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = EUR
+		has_completed_focus = EUR_JointEuroCommand
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.2.a
+		ai_chance = { factor = 3 }
+		add_political_power = 75
+	}
+	option = {
+		name = mvlv_flavor.2.b
+		ai_chance = { factor = 1 }
+		add_stability = 0.05
+		add_political_power = -25
+	}
+	option = {
+		name = mvlv_flavor.2.c
+		ai_chance = { factor = 1 }
+		army_experience = 25
+	}
+}
+
+# EUR: An Unlisted Line Item
+country_event = {
+	id = mvlv_flavor.3
+	title = mvlv_flavor.3.t
+	desc = mvlv_flavor.3.d
+	picture = GFX_mvlv_un_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = EUR
+		has_completed_focus = EUR_ParticipateinAL4
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.3.a
+		ai_chance = { factor = 3 }
+		add_political_power = 50
+		add_stability = -0.02
+	}
+	option = {
+		name = mvlv_flavor.3.b
+		ai_chance = { factor = 1 }
+		add_political_power = -50
+		add_stability = 0.04
+	}
+}
+
+# EUR: The Price of Strength
+country_event = {
+	id = mvlv_flavor.4
+	title = mvlv_flavor.4.t
+	desc = mvlv_flavor.4.d
+	picture = GFX_mvlv_shirei
+	fire_only_once = yes
+	trigger = {
+		tag = EUR
+		has_completed_focus = EUR_DeployModifiedHuman
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.4.a
+		ai_chance = { factor = 3 }
+		army_experience = 30
+		add_stability = -0.04
+	}
+	option = {
+		name = mvlv_flavor.4.b
+		ai_chance = { factor = 1 }
+		army_experience = 10
+		add_stability = 0.02
+	}
+}
+
+# EUR: One Europe
+country_event = {
+	id = mvlv_flavor.5
+	title = mvlv_flavor.5.t
+	desc = mvlv_flavor.5.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = EUR
+		has_completed_focus = EUR_TheTrueEuropeanUnion
+	}
+	mean_time_to_happen = { days = 3 }
+	immediate = {
+		hidden_effect = {
+			every_country = { news_event = { id = mvlv_flavor_news.1 days = 1 } }
+		}
+	}
+	option = {
+		name = mvlv_flavor.5.a
+		add_political_power = 100
+		add_stability = 0.05
+	}
+}
+
+# EUR: Veterans of London
+country_event = {
+	id = mvlv_flavor.6
+	title = mvlv_flavor.6.t
+	desc = mvlv_flavor.6.d
+	picture = GFX_mvlv_shirei
+	fire_only_once = yes
+	trigger = {
+		tag = EUR
+		has_completed_focus = EUR_LessonsFromBattleofLondon
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.6.a
+		ai_chance = { factor = 3 }
+		army_experience = 20
+		add_political_power = -25
+	}
+	option = {
+		name = mvlv_flavor.6.b
+		ai_chance = { factor = 1 }
+		add_war_support = 0.04
+	}
+}
+
+# GEU: Refugees or Terrorists?
+country_event = {
+	id = mvlv_flavor.11
+	title = mvlv_flavor.11.t
+	desc = mvlv_flavor.11.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = GEU
+		has_completed_focus = geug_7
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.11.a
+		ai_chance = { factor = 3 }
+		add_stability = 0.03
+		add_war_support = -0.02
+	}
+	option = {
+		name = mvlv_flavor.11.b
+		ai_chance = { factor = 1 }
+		add_political_power = -40
+		add_stability = 0.05
+	}
+}
+
+# GEU: The Jakarta Accord
+country_event = {
+	id = mvlv_flavor.12
+	title = mvlv_flavor.12.t
+	desc = mvlv_flavor.12.d
+	picture = GFX_mvlv_un_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = GEU
+		has_completed_focus = geu_is_god
+	}
+	mean_time_to_happen = { days = 3 }
+	immediate = {
+		hidden_effect = {
+			every_country = { news_event = { id = mvlv_flavor_news.2 days = 1 } }
+		}
+	}
+	option = {
+		name = mvlv_flavor.12.a
+		add_political_power = 75
+		add_stability = 0.03
+	}
+}
+
+# GEU: The Jungle Highway
+country_event = {
+	id = mvlv_flavor.13
+	title = mvlv_flavor.13.t
+	desc = mvlv_flavor.13.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = GEU
+		has_completed_focus = geu_rep10
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.13.a
+		add_political_power = 25
+		army_experience = 10
+	}
+}
+
+# GEU: Back to India
+country_event = {
+	id = mvlv_flavor.14
+	title = mvlv_flavor.14.t
+	desc = mvlv_flavor.14.d
+	picture = GFX_mvlv_hive_capitulation
+	fire_only_once = yes
+	trigger = {
+		tag = GEU
+		has_completed_focus = geu_kaihatu13
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.14.a
+		add_war_support = 0.05
+	}
+}
+
+# OSE: The Factory of Humanity
+country_event = {
+	id = mvlv_flavor.21
+	title = mvlv_flavor.21.t
+	desc = mvlv_flavor.21.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = OSE
+		has_completed_focus = ose_eco
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.21.a
+		add_political_power = 50
+	}
+}
+
+# OSE: The Labour Camps
+country_event = {
+	id = mvlv_flavor.22
+	title = mvlv_flavor.22.t
+	desc = mvlv_flavor.22.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = OSE
+		has_completed_focus = ose_war3_1
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.22.a
+		ai_chance = { factor = 3 }
+		add_stability = -0.04
+		add_political_power = 25
+	}
+	option = {
+		name = mvlv_flavor.22.b
+		ai_chance = { factor = 1 }
+		add_political_power = -50
+		add_stability = 0.03
+	}
+}
+
+# OSE: A New Homeland
+country_event = {
+	id = mvlv_flavor.23
+	title = mvlv_flavor.23.t
+	desc = mvlv_flavor.23.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = OSE
+		has_completed_focus = ose_eco2_14
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.23.a
+		add_stability = 0.05
+		add_manpower = 20000
+	}
+}
+
+# OSE: Australian Wings
+country_event = {
+	id = mvlv_flavor.24
+	title = mvlv_flavor.24.t
+	desc = mvlv_flavor.24.d
+	picture = GFX_mvlv_xfj_project
+	fire_only_once = yes
+	trigger = {
+		tag = OSE
+		has_completed_focus = ose_war3_4
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.24.a
+		army_experience = 15
+	}
+}
+
+# SOV: Across the Strait
+country_event = {
+	id = mvlv_flavor.31
+	title = mvlv_flavor.31.t
+	desc = mvlv_flavor.31.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		has_completed_focus = SOV_move_industry_to_urals_rs
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.31.a
+		ai_chance = { factor = 3 }
+		add_war_support = 0.04
+	}
+	option = {
+		name = mvlv_flavor.31.b
+		ai_chance = { factor = 1 }
+		add_political_power = 50
+	}
+}
+
+# SOV: Facility 19
+country_event = {
+	id = mvlv_flavor.32
+	title = mvlv_flavor.32.t
+	desc = mvlv_flavor.32.d
+	picture = GFX_mvlv_shirei
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		has_completed_focus = SOV_tranformation_of_nature_rs
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.32.a
+		add_political_power = 50
+		add_stability = -0.02
+	}
+}
+
+# SOV: The Remnants of Alternative III
+country_event = {
+	id = mvlv_flavor.33
+	title = mvlv_flavor.33.t
+	desc = mvlv_flavor.33.d
+	picture = GFX_mvlv_shirei
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		has_completed_focus = SOV_rs19
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.33.a
+		ai_chance = { factor = 3 }
+		army_experience = 20
+		add_stability = -0.03
+	}
+	option = {
+		name = mvlv_flavor.33.b
+		ai_chance = { factor = 1 }
+		add_stability = 0.03
+		add_political_power = -25
+	}
+}
+
+# SOV: Towards the Motherland
+country_event = {
+	id = mvlv_flavor.34
+	title = mvlv_flavor.34.t
+	desc = mvlv_flavor.34.d
+	picture = GFX_mvlv_hive_capitulation
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		has_completed_focus = SOV_main
+	}
+	mean_time_to_happen = { days = 3 }
+	immediate = {
+		hidden_effect = {
+			every_country = { news_event = { id = mvlv_flavor_news.3 days = 1 } }
+		}
+	}
+	option = {
+		name = mvlv_flavor.34.a
+		add_war_support = 0.05
+		army_experience = 10
+	}
+}
+
+# SOA: Far from the Front
+country_event = {
+	id = mvlv_flavor.41
+	title = mvlv_flavor.41.t
+	desc = mvlv_flavor.41.d
+	picture = GFX_mvlv_un_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = SOA
+		has_completed_focus = SOA_The_Savior_is_Here
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.41.a
+		add_stability = 0.03
+	}
+}
+
+# SOA: Volunteers for the Front
+country_event = {
+	id = mvlv_flavor.42
+	title = mvlv_flavor.42.t
+	desc = mvlv_flavor.42.d
+	picture = GFX_mvlv_un_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = SOA
+		has_completed_focus = SOA_UN_Volunteer_Mission
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.42.a
+		army_experience = 20
+		add_manpower = -5000
+	}
+}
+
+# SOA: Our Own Path
+country_event = {
+	id = mvlv_flavor.43
+	title = mvlv_flavor.43.t
+	desc = mvlv_flavor.43.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = SOA
+		has_completed_focus = SOA_Ready_for_independence
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.43.a
+		add_political_power = 75
+		add_stability = 0.02
+	}
+}
+
+# SOA: Storm Over the Confederacy
+country_event = {
+	id = mvlv_flavor.44
+	title = mvlv_flavor.44.t
+	desc = mvlv_flavor.44.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = SOA
+		has_completed_focus = SOA_Unity
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.44.a
+		add_political_power = -50
+		add_war_support = 0.05
+	}
+}
+
+# EEA: The Alliance Reorganized
+country_event = {
+	id = mvlv_flavor.51
+	title = mvlv_flavor.51.t
+	desc = mvlv_flavor.51.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = EEA
+		has_completed_focus = EEA_P_1
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.51.a
+		ai_chance = { factor = 3 }
+		add_stability = 0.03
+		add_political_power = 25
+	}
+	option = {
+		name = mvlv_flavor.51.b
+		ai_chance = { factor = 1 }
+		army_experience = 15
+		add_stability = -0.02
+	}
+}
+
+# EEA: The Iron Girl
+country_event = {
+	id = mvlv_flavor.52
+	title = mvlv_flavor.52.t
+	desc = mvlv_flavor.52.d
+	picture = GFX_mvlv_xfj_project
+	fire_only_once = yes
+	trigger = {
+		tag = EEA
+		has_completed_focus = EEA_P_6_AA
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.52.a
+		ai_chance = { factor = 3 }
+		add_war_support = 0.05
+	}
+	option = {
+		name = mvlv_flavor.52.b
+		ai_chance = { factor = 1 }
+		army_experience = 15
+	}
+}
+
+# EEA: One Germany
+country_event = {
+	id = mvlv_flavor.53
+	title = mvlv_flavor.53.t
+	desc = mvlv_flavor.53.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = EEA
+		has_completed_focus = EEA_P_8_A
+	}
+	mean_time_to_happen = { days = 3 }
+	immediate = {
+		hidden_effect = {
+			every_country = { news_event = { id = mvlv_flavor_news.4 days = 1 } }
+		}
+	}
+	option = {
+		name = mvlv_flavor.53.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+# EEA: Under the Red Flag
+country_event = {
+	id = mvlv_flavor.54
+	title = mvlv_flavor.54.t
+	desc = mvlv_flavor.54.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = EEA
+		has_completed_focus = EEA_P_8_B
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.54.a
+		add_political_power = 50
+		add_stability = -0.02
+	}
+}
+
+# CAN: Coming Home
+country_event = {
+	id = mvlv_flavor.61
+	title = mvlv_flavor.61.t
+	desc = mvlv_flavor.61.d
+	picture = GFX_mvlv_start_good
+	fire_only_once = yes
+	trigger = {
+		tag = CAN
+		has_completed_focus = CAN_Bring_back_refugees
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.61.a
+		add_manpower = 15000
+		add_stability = 0.02
+	}
+}
+
+# CAN: The French-Canadian Union
+country_event = {
+	id = mvlv_flavor.62
+	title = mvlv_flavor.62.t
+	desc = mvlv_flavor.62.d
+	picture = GFX_mvlv_un_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = CAN
+		has_completed_focus = CAN_French_Canadian_Union
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.62.a
+		add_political_power = 50
+		add_stability = -0.02
+	}
+}
+
+# CAN: The Dead Lands
+country_event = {
+	id = mvlv_flavor.63
+	title = mvlv_flavor.63.t
+	desc = mvlv_flavor.63.d
+	picture = GFX_mvlv_shireibu
+	fire_only_once = yes
+	trigger = {
+		tag = CAN
+		has_completed_focus = CAN_Cleansed_land
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.63.a
+		add_war_support = 0.03
+	}
+}
+
+# CAN: Project Prominence
+country_event = {
+	id = mvlv_flavor.64
+	title = mvlv_flavor.64.t
+	desc = mvlv_flavor.64.d
+	picture = GFX_mvlv_xfj_project
+	fire_only_once = yes
+	trigger = {
+		tag = CAN
+		has_completed_focus = CAN_Participation_in_Project_Prominence
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = mvlv_flavor.64.a
+		army_experience = 20
+	}
+}
+
+country_event = {
+	id = mvlv_flavor.102
+	hidden = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_global_flag = mvlv_flavor_fourth_gen_flag }
+		NOT = { tag = SRD }
+		NOT = { tag = BET }
+		has_tech = MVLV_research_tsf_4_framework
+	}
+	mean_time_to_happen = { days = 2 }
+	immediate = {
+		set_global_flag = mvlv_flavor_fourth_gen_flag
+		every_country = { news_event = { id = mvlv_flavor_news.6 days = 1 } }
+	}
+}
+
+news_event = {
+	id = mvlv_flavor_news.1
+	title = mvlv_flavor_news.1.t
+	desc = mvlv_flavor_news.1.d
+	picture = GFX_mvlv_un_shireibu
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mvlv_flavor_news.1.a
+	}
+}
+
+news_event = {
+	id = mvlv_flavor_news.2
+	title = mvlv_flavor_news.2.t
+	desc = mvlv_flavor_news.2.d
+	picture = GFX_mvlv_un_shireibu
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mvlv_flavor_news.2.a
+	}
+}
+
+news_event = {
+	id = mvlv_flavor_news.3
+	title = mvlv_flavor_news.3.t
+	desc = mvlv_flavor_news.3.d
+	picture = GFX_mvlv_un_shireibu
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mvlv_flavor_news.3.a
+	}
+}
+
+news_event = {
+	id = mvlv_flavor_news.6
+	title = mvlv_flavor_news.6.t
+	desc = mvlv_flavor_news.6.d
+	picture = GFX_mvlv_un_shireibu
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mvlv_flavor_news.6.a
+	}
+}
+
+news_event = {
+	id = mvlv_flavor_news.4
+	title = mvlv_flavor_news.4.t
+	desc = mvlv_flavor_news.4.d
+	picture = GFX_mvlv_un_shireibu
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = mvlv_flavor_news.4.a
+	}
+}

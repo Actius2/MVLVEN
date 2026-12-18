@@ -1,0 +1,78 @@
+ideas = {
+	country = {
+		M01_guerrilla_cells = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+		M01_bait_the_beta = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				army_core_defence_factor = 0.15
+				army_defence_factor = 0.05
+			}
+		}
+		M01_restorationist_zeal = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				army_morale_factor = 0.2
+				conscription = 0.02
+				stability_factor = -0.1
+			}
+		}
+		M01_black_market = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				political_power_gain = -0.1
+				supply_consumption_factor = -0.15
+			}
+		}
+		M01_liberation_or_death = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				war_support_factor = 0.2
+			}
+		}
+		CEA_american_partnership = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+		CEA_independent_course = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.15
+			}
+		}
+		CEA_volunteers = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				experience_gain_army = 0.1
+				conscription = 0.01
+			}
+		}
+		CEA_arsenal_of_the_americas = {
+			allowed = { always = no }
+			picture = generic_morale_bonus
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+	}
+}
