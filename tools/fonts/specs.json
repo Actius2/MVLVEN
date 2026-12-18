@@ -1,0 +1,470 @@
+{
+ "Arial12": {
+  "face": "Regular",
+  "size": 14,
+  "lineHeight": 14,
+  "baseline": 11,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 269
+ },
+ "Arial_14": {
+  "face": "dummy",
+  "size": 14,
+  "lineHeight": 16,
+  "baseline": 13,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 363
+ },
+ "Arial_14b": {
+  "face": "dummy",
+  "size": 14,
+  "lineHeight": 16,
+  "baseline": 13,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 363
+ },
+ "Arial_14s": {
+  "face": "dummy",
+  "size": 14,
+  "lineHeight": 16,
+  "baseline": 14,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 363
+ },
+ "Arial_16": {
+  "face": "dummy",
+  "size": 16,
+  "lineHeight": 18,
+  "baseline": 15,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 396
+ },
+ "Arial_16s": {
+  "face": "dummy",
+  "size": 16,
+  "lineHeight": 18,
+  "baseline": 16,
+  "cap": 14,
+  "outline": 0,
+  "sample_width": 396
+ },
+ "Arial_20": {
+  "face": "dummy",
+  "size": 20,
+  "lineHeight": 23,
+  "baseline": 19,
+  "cap": 15,
+  "outline": 0,
+  "sample_width": 505
+ },
+ "Arial_20b": {
+  "face": "dummy",
+  "size": 20,
+  "lineHeight": 23,
+  "baseline": 19,
+  "cap": 15,
+  "outline": 0,
+  "sample_width": 505
+ },
+ "Arial_20s": {
+  "face": "dummy",
+  "size": 20,
+  "lineHeight": 23,
+  "baseline": 20,
+  "cap": 17,
+  "outline": 0,
+  "sample_width": 505
+ },
+ "Arial_26": {
+  "face": "dummy",
+  "size": 26,
+  "lineHeight": 30,
+  "baseline": 25,
+  "cap": 19,
+  "outline": 0,
+  "sample_width": 656
+ },
+ "Arial_26s": {
+  "face": "dummy",
+  "size": 26,
+  "lineHeight": 30,
+  "baseline": 26,
+  "cap": 21,
+  "outline": 0,
+  "sample_width": 656
+ },
+ "cg_16b": {
+  "face": "Bold",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 307
+ },
+ "cg_18b": {
+  "face": "Bold",
+  "size": 18,
+  "lineHeight": 18,
+  "baseline": 14,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 366
+ },
+ "garamond_12": {
+  "face": "Regular",
+  "size": 12,
+  "lineHeight": 12,
+  "baseline": 9,
+  "cap": 7,
+  "outline": 0,
+  "sample_width": 234
+ },
+ "garamond_14": {
+  "face": "Regular",
+  "size": 14,
+  "lineHeight": 14,
+  "baseline": 11,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 269
+ },
+ "garamond_14_bold": {
+  "face": "Bold",
+  "size": 14,
+  "lineHeight": 14,
+  "baseline": 11,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 275
+ },
+ "garamond_16": {
+  "face": "Regular",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 289
+ },
+ "garamond_16_bold": {
+  "face": "Bold",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 307
+ },
+ "garamond_24": {
+  "face": "Bold",
+  "size": 24,
+  "lineHeight": 24,
+  "baseline": 18,
+  "cap": 13,
+  "outline": 0,
+  "sample_width": 479
+ },
+ "hoi4_typewriter16": {
+  "face": "Regular",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 289
+ },
+ "hoi4_typewriter16_inverted": {
+  "face": "Regular",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 289
+ },
+ "hoi4_typewriter22": {
+  "face": "Regular",
+  "size": 22,
+  "lineHeight": 22,
+  "baseline": 17,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 431
+ },
+ "hoi_16mbs": {
+  "face": "Bold",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 307
+ },
+ "hoi_16tooltip3": {
+  "face": "Bold",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 307
+ },
+ "hoi_16typewriter": {
+  "face": "Regular",
+  "size": 16,
+  "lineHeight": 16,
+  "baseline": 12,
+  "cap": 8,
+  "outline": 0,
+  "sample_width": 289
+ },
+ "hoi_18": {
+  "face": "Bold",
+  "size": 18,
+  "lineHeight": 18,
+  "baseline": 14,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 366
+ },
+ "hoi_18mbs": {
+  "face": "Bold",
+  "size": 18,
+  "lineHeight": 18,
+  "baseline": 14,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 366
+ },
+ "hoi_20b": {
+  "face": "Bold",
+  "size": 20,
+  "lineHeight": 20,
+  "baseline": 15,
+  "cap": 11,
+  "outline": 0,
+  "sample_width": 387
+ },
+ "hoi_20bs": {
+  "face": "Medium",
+  "size": 20,
+  "lineHeight": 20,
+  "baseline": 15,
+  "cap": 10,
+  "outline": 2,
+  "sample_width": 385
+ },
+ "hoi_22tech": {
+  "face": "Bold",
+  "size": 22,
+  "lineHeight": 22,
+  "baseline": 17,
+  "cap": 12,
+  "outline": 1,
+  "sample_width": 432
+ },
+ "hoi_22typewriter": {
+  "face": "Regular",
+  "size": 22,
+  "lineHeight": 22,
+  "baseline": 17,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 431
+ },
+ "hoi_24header": {
+  "face": "Medium",
+  "size": 24,
+  "lineHeight": 24,
+  "baseline": 19,
+  "cap": 13,
+  "outline": 2,
+  "sample_width": 446
+ },
+ "hoi_26mbs": {
+  "face": "Bold",
+  "size": 26,
+  "lineHeight": 26,
+  "baseline": 20,
+  "cap": 14,
+  "outline": 2,
+  "sample_width": 525
+ },
+ "hoi_30header": {
+  "face": "Bold",
+  "size": 30,
+  "lineHeight": 30,
+  "baseline": 23,
+  "cap": 17,
+  "outline": 0,
+  "sample_width": 619
+ },
+ "hoi_33": {
+  "face": "Bold",
+  "size": 33,
+  "lineHeight": 33,
+  "baseline": 26,
+  "cap": 18,
+  "outline": 1,
+  "sample_width": 646
+ },
+ "hoi_36header": {
+  "face": "Regular",
+  "size": 36,
+  "lineHeight": 36,
+  "baseline": 28,
+  "cap": 19,
+  "outline": 0,
+  "sample_width": 686
+ },
+ "hoi_80": {
+  "face": "Bold",
+  "size": 48,
+  "lineHeight": 48,
+  "baseline": 37,
+  "cap": 25,
+  "outline": 0,
+  "sample_width": 956
+ },
+ "hoi_arrow_font": {
+  "face": "Bold",
+  "size": 40,
+  "lineHeight": 40,
+  "baseline": 31,
+  "cap": 22,
+  "outline": 0,
+  "sample_width": 818
+ },
+ "hoi_mapfont4": {
+  "face": "Heavy",
+  "size": 84,
+  "lineHeight": 84,
+  "baseline": 65,
+  "cap": 46,
+  "outline": 3,
+  "sample_width": 1714
+ },
+ "standard_18": {
+  "face": "Bold",
+  "size": 18,
+  "lineHeight": 18,
+  "baseline": 14,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 366
+ },
+ "standard_22": {
+  "face": "Regular",
+  "size": 22,
+  "lineHeight": 22,
+  "baseline": 17,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 431
+ },
+ "tahoma_20_bold": {
+  "face": "Bold",
+  "size": 20,
+  "lineHeight": 20,
+  "baseline": 15,
+  "cap": 11,
+  "outline": 0,
+  "sample_width": 387
+ },
+ "vic_18": {
+  "face": "Bold",
+  "size": 18,
+  "lineHeight": 18,
+  "baseline": 14,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 366
+ },
+ "vic_18_grey": {
+  "face": "Bold",
+  "size": 18,
+  "lineHeight": 18,
+  "baseline": 14,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 366
+ },
+ "vic_18s": {
+  "face": "Bold",
+  "size": 18,
+  "lineHeight": 18,
+  "baseline": 14,
+  "cap": 10,
+  "outline": 0,
+  "sample_width": 366
+ },
+ "vic_22": {
+  "face": "Regular",
+  "size": 22,
+  "lineHeight": 22,
+  "baseline": 17,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 431
+ },
+ "vic_22_bl": {
+  "face": "Regular",
+  "size": 22,
+  "lineHeight": 22,
+  "baseline": 17,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 431
+ },
+ "vic_22s": {
+  "face": "Regular",
+  "size": 22,
+  "lineHeight": 22,
+  "baseline": 17,
+  "cap": 12,
+  "outline": 0,
+  "sample_width": 431
+ },
+ "vic_29": {
+  "face": "Regular",
+  "size": 29,
+  "lineHeight": 29,
+  "baseline": 22,
+  "cap": 16,
+  "outline": 0,
+  "sample_width": 567
+ },
+ "vic_29s": {
+  "face": "Regular",
+  "size": 29,
+  "lineHeight": 29,
+  "baseline": 22,
+  "cap": 16,
+  "outline": 0,
+  "sample_width": 567
+ },
+ "vic_36": {
+  "face": "Regular",
+  "size": 36,
+  "lineHeight": 36,
+  "baseline": 28,
+  "cap": 19,
+  "outline": 0,
+  "sample_width": 686
+ },
+ "vic_36s": {
+  "face": "Regular",
+  "size": 36,
+  "lineHeight": 36,
+  "baseline": 28,
+  "cap": 19,
+  "outline": 0,
+  "sample_width": 686
+ }
+}

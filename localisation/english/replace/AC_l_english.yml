@@ -107,8 +107,8 @@
 
 
   AC_build_button_text:0 "[AC_GetBuildButtonText]"
-  AC_start_project:0 "Begin construction"
-  AC_cancel_project:0 "Cancel construction"
+  AC_start_project:0 "Begin Construction"
+  AC_cancel_project:0 "Cancel Construction"
   AC_build_button_tt:0 "§GThis button will start or cancel construction in the state.§!\n\n[AC_GetGUIValues]§LThere will be up to a 50% construction speed penalty based on the distance from the capital.§!\n\n§LMaximum of 5 simultaneous construction projects. The maximum number depends on the Construction Speed modifier (+1 for every 10%).\n\nIf there are no available building slots, if the owner of the state changes, or if you do not have permission to build, the construction project will be cancelled.\n\nIt takes one day for cancelled projects to become available again.§!"
   AC_gui_values:0 "§YPolitical Power Cost:§! [?Root.AC_project_political_power_cost^-1]\n§YConstruction Time:§! [?Root.AC_project_construction_duration^-1] days\n§YTotal Construction Time:§! [?Root.AC_project_total_construction_duration_display^-1] days\n§YConstruction Speed:§! [?Root.AC_project_construction_speed_display^-1]%\n\n"
 

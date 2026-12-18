@@ -7,20 +7,20 @@
  mio_header_tsf_special: "Emergency Design"
 
  generic_mio_trait_gun_fighter_tsf: "Emphasis on Firefights"
- generic_mio_trait_CQB_tsf: "Close-combat focused"
- generic_mio_trait_reliabity_upgrade: "Improved reliability"
- generic_mio_trait_ammo_package_upgrade: "Increased ammo capacity"
+ generic_mio_trait_CQB_tsf: "Close-Combat Focused"
+ generic_mio_trait_reliabity_upgrade: "Improved Reliability"
+ generic_mio_trait_ammo_package_upgrade: "Increased Ammo Capacity"
  generic_mio_trait_base_production_upgrade: "Improving Production Line Efficiency"
- generic_mio_trait_armour_upgrade: "Defense-focused"
+ generic_mio_trait_armour_upgrade: "Defense-Focused"
  generic_mio_trait_gun_upgrade: "Attack Focus"
- generic_mio_trait_production_upgrade: "Emphasis on productivity"
+ generic_mio_trait_production_upgrade: "Emphasis on Productivity"
  generic_mio_trait_armour_upgrade_2: "A Shield That Stops Everything"
  generic_mio_trait_gun_upgrade_2: "A Spear That Pierces Everything"
- generic_mio_trait_production_upgrade_2: "Quantitative strategy"
+ generic_mio_trait_production_upgrade_2: "Quantitative Strategy"
  generic_mio_trait_agility_upgrade: "Anti-BETA Combat Gear"
- generic_mio_trait_antihuman_upgrade: "Anti-personnel combat equipment"
+ generic_mio_trait_antihuman_upgrade: "Anti-Personnel Combat Equipment"
  generic_mio_trait_cutting_resource_production_upgrade: "New Materials"
- generic_mio_trait_resource_cutting: "Reduce costs"
+ generic_mio_trait_resource_cutting: "Reduce Costs"
 
  JAP_generic_tsf_design_organization: "Japanese Tactical Surface Fighter Design"
  JAP_hard_controle_tsf_system: "Experienced Soldier Settings"
@@ -29,10 +29,10 @@
  SOV_Efficient_Manufacturing: "Role-Based Tactical Surface Fighter Design"
 
  USA_generic_tsf_design_organization: "American Tactical Surface Fighter Design"
- USA_Advanced_Tactical_Equipment: "Latest tactical equipment"
+ USA_Advanced_Tactical_Equipment: "Latest Tactical Equipment"
 
  EUR_generic_tsf_design_organization: "European Tactical Surface Fighter Design"
- EUR_long_term_combat_capability: "Long-term combat ability"
+ EUR_long_term_combat_capability: "Long-Term Combat Ability"
 
  AFR_generic_tsf_design_organization: "Upgrade-Oriented Tactical Surface Fighter Design"
  AFR_Reinforcement_refurbishment_technology_1: "Upgrading First-Generation Tactical Surface Fighters"
@@ -40,4 +40,4 @@
  AFR_Reinforcement_refurbishment_technology_3: "Upgrading Third-Generation Tactical Surface Fighters"
 
  CHI_generic_tsf_design_organization: "Chinese Tactical Surface Fighter Design"
- CHI_close_combat_capability: "Enhanced close-combat capabilities"
+ CHI_close_combat_capability: "Enhanced Close-Combat Capabilities"

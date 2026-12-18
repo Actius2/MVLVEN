@@ -236,7 +236,7 @@
  EQ_MOD_SLOT_MVLV_TSF_arm_slot_TITLE_desc: "Arm Slot (explanation)"
  EQ_MOD_CAT_MVLV_TSF_sub_weapon_type_TITLE: "Additional Arm Armament"
  EQ_MOD_CAT_MVLV_TSF_sub_weapon_type_TITLE_desc: "Additional Arm Armament Type (explanation)"
- MVLV_TSF_chain_sword: "Electric blade"
+ MVLV_TSF_chain_sword: "Electric Blade"
  MVLV_TSF_chain_sword_desc: "Adds an electric blade, which is highly destructive in close combat but reduces maneuverability and reliability."
  MVLV_TSF_sub_sword: "Sub Storaged Sword"
  MVLV_TSF_sub_sword_desc: "Adds a retractable melee blade, a built-in weapon that proves its worth in close-quarters combat."
@@ -339,7 +339,7 @@
  
  EQ_MOD_CAT_MVLV_TSF_sp_custom_module_type_TITLE: "Specialized Custom Modules"
  EQ_MOD_CAT_MVLV_TSF_sp_custom_module_type_TITLE_desc: "Specialized Custom Modules Type (explanation)"
- MVLV_TSF_cruise_custom: "Cruise Specialized custom"
+ MVLV_TSF_cruise_custom: "Cruise Specialized Custom"
  MVLV_TSF_cruise_custom_desc: "Cruise Specialized custom (explanation)"
  MVLV_TSF_super_cruise_custom: "Ultra Cruise Specialized Custom"
  MVLV_TSF_super_cruise_custom_desc: "Ultra Cruise Specialized Custom (explanation)"

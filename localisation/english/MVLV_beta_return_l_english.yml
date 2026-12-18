@@ -1,11 +1,11 @@
 ﻿l_english:
- mvlv_return.1.t: "BETA return check"
+ mvlv_return.1.t: "BETA Return Check"
  mvlv_return.1.d: "Hidden event."
  mvlv_return.2.t: "Anomalous Lunar Activity"
  mvlv_return.2.d: "Observatories on every continent report the same thing: the BETA structures on the Moon, silent since the last hive fell, have come back to life. Orbital tracking stations are logging dozens of objects leaving lunar orbit on a course for Earth.\n\nWe won the war, but we never learned what the BETA are, how they think, or where their orders come from. With no Alternative plan to answer those questions, every victory we earned was a victory over the BETA that were already here.\n\nThe staff officers who still remember Kashgar have stopped sleeping."
  mvlv_return.2.a: "We beat them once. We will do it again."
  mvlv_return.2.b: "The reinforcements are coming."
- mvlv_return.3.t: "BETA landing"
+ mvlv_return.3.t: "BETA Landing"
  mvlv_return.3.d: "Hidden event."
  mvlv_return.4.t: "The BETA Have Returned"
  mvlv_return.4.d: "Landing units from orbit have struck former hive sites across the Eurasian continent. Before orbital defences could react, BETA swarms poured out of the impact craters and began building new hives on the ruins of the old ones.\n\nThe war that humanity thought it had finished is starting again, and this time the BETA have studied how we beat them."

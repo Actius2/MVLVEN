@@ -30,7 +30,7 @@
  ammunition_silo_plural: "Ammunition Depot"
  
  Supply_Drop_TOOLTIP: "Ammunition will be §R-100k§! and supply containers will be dropped in the area to resupply troops. \nPlease use this service wisely."
- Supply_Drop_area: "Supply container"
+ Supply_Drop_area: "Supply Container"
  # --- translated from the Japanese localisation ---
  alert_lack_of_power_delayed_header:0 "We hold £out_of_power_texticon $COAL|R$ food\nIndustry is currently getting $PERCENTAGE|.0H%$ of the food it needs, with the following effects:"
  food_production_plant:0 "Synthetic Food Plant"
@@ -60,8 +60,9 @@
  modern_oil_processing_desc:0 "It can now be processed into a wide variety of dishes. From synthetic steak to synthetic yakisoba, anything goes."
  LACK_OF_POWER_DESC:0 "Food shortage: $VAL|R%$"
  MODIFIER_OUT_OF_POWER_FACTOR:0 "Reduces penalties from food shortages"
- food_effects:0 "Food required"
+ food_effects:0 "Food Required"
  rationing_slot:0 "Food Situation"
+ rationing:0 "Rationing"
  stop_rationing:0 "Rationing Halted"
  stop_rationing_desc:0 "Our food production has collapsed. We can no longer feed the entire population, and the government has been forced to halt the rationing system."
  subsistence_rationing:0 "Subsistence Rationing"

@@ -1,8 +1,8 @@
 ﻿l_english:
- tactic_beta_underground_assault:0 "A strong attack from underground"
+ tactic_beta_underground_assault:0 "A Strong Attack from Underground"
  tactic_orbit_diver:0 "Orbital Dive"
- tactic_beta_hive_inner_combat:0 "Fighting inside the Hive"
- tactic_human_hive_inner_combat:0 "Fighting inside the Hive"
+ tactic_beta_hive_inner_combat:0 "Fighting Inside the Hive"
+ tactic_human_hive_inner_combat:0 "Fighting Inside the Hive"
  # --- translated from the Japanese localisation ---
  hive_war:0 "Combat Outside the Hive"
  hive_in_war:0 "Combat Inside the Hive"
