@@ -18,6 +18,6 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_idea_JAP_jeg_regent"
-		texturefile = "gfx/leaders/JAP/斑鸠崇继小图.dds"
+		texturefile = "gfx/leaders/JAP/JAP_Ikaruga_pic_small.dds"
 	}
 }
