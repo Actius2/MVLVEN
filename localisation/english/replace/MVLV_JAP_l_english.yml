@@ -192,7 +192,7 @@
  mvlv_jap.22.a: "A moment of silence for our heroes."
  
  
- JAP_political_restructuring_category: "Government restructuring"
+ JAP_political_restructuring_category: "Government Restructuring"
  JAP_political_restructuring_category_desc: ""
  JAP_political_restructuring_1: "Respond to Citizens' Demands"
  JAP_political_restructuring_1_desc: ""
@@ -202,7 +202,7 @@
  JAP_political_restructuring_3_desc: ""
  JAP_political_restructuring_4: "Steady Negotiations"
  JAP_political_restructuring_4_desc: ""
- JAP_political_restructuring_5: "Forcefully intervene"
+ JAP_political_restructuring_5: "Forcefully Intervene"
  JAP_political_restructuring_5_desc: ""
  # --- translated from the Japanese localisation ---
  JAP_idea_political_excessive0_desc:0 "Even an incompetent government cannot ignore the existence of the Strategic Studies Group."
