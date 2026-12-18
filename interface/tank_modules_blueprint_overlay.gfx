@@ -1,6 +1,6 @@
 spriteTypes = {	spriteType = {
-		name = "GFX_战术机设计器蓝图"
-		textureFile = "gfx/interface/equipmentdesigner/TSF/designer/战术机设计器蓝图.dds"
+		name = "GFX_tsf_designer_blueprint"
+		textureFile = "gfx/interface/equipmentdesigner/TSF/designer/tsf_designer_blueprint.dds"
 		legacy_lazy_load = no
 	}
 }

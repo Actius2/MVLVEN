@@ -313,20 +313,20 @@ default = {
 BET = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -334,20 +334,20 @@ BET = {
 H00 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -355,160 +355,160 @@ H00 = {
 H26 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
 H25 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
 H23 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
 H21 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
 H20 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
 H19 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
 H18 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
 H17 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -516,20 +516,20 @@ H17 = {
 H16 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -537,20 +537,20 @@ H16 = {
 H15 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -558,20 +558,20 @@ H15 = {
 H14 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -579,20 +579,20 @@ H14 = {
 H13 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -600,20 +600,20 @@ H13 = {
 H12 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -621,20 +621,20 @@ H12 = {
 H11 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -642,20 +642,20 @@ H11 = {
 H10 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -663,20 +663,20 @@ H10 = {
 H09 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -684,20 +684,20 @@ H09 = {
 H08 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -705,20 +705,20 @@ H08 = {
 H07 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -726,20 +726,20 @@ H07 = {
 H06 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -747,20 +747,20 @@ H06 = {
 H05 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -768,20 +768,20 @@ H05 = {
 H03 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -789,20 +789,20 @@ H03 = {
 H02 = {
 	army = {
 		male = {
-			"GFX_兵士级头像"
-			"GFX_光线级头像"
-			"GFX_战车级头像"
-			"GFX_突击级头像"
-			"GFX_斗士级头像"
-			"GFX_要击级头像"
-			"GFX_要塞级头像"
-			# "GFX_重光线级头像"`
+			"GFX_beta_soldier_portrait"
+			"GFX_beta_laser_portrait"
+			"GFX_beta_tank_portrait"
+			"GFX_beta_destroyer_portrait"
+			"GFX_beta_warrior_portrait"
+			"GFX_beta_grappler_portrait"
+			"GFX_beta_fort_portrait"
+			# "GFX_beta_heavy_laser_portrait"`
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_要塞级头像"
+			"GFX_beta_fort_portrait"
 		}
 	}
 }
@@ -810,1027 +810,1027 @@ H02 = {
 AFR = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 CAN = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 CEA = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 CHI = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 EEA = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 EUR = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 GEU = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 JAP = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 OSE = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 SOA = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 SOV = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 UNI = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }
 USA = {
 	army = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 	
 	navy = {
 		male = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 		female = {
-			"GFX_白毛1头像"
-			"GFX_白毛2头像"
-			"GFX_白毛3头像"
-			"GFX_白毛4头像"
-			"GFX_白毛5头像"
-			"GFX_黑毛1头像"
-			"GFX_黑毛2头像"
-			"GFX_黄毛1头像"
-			"GFX_黄毛2头像"
-			"GFX_黄毛3头像"
-			"GFX_黄毛4头像"
-			"GFX_蓝毛1头像"
-			"GFX_绿毛1头像"
-			"GFX_绿毛2头像"
-			"GFX_银毛1头像"
-			"GFX_银毛2头像"
+			"GFX_generic_white_hair_1_portrait"
+			"GFX_generic_white_hair_2_portrait"
+			"GFX_generic_white_hair_3_portrait"
+			"GFX_generic_white_hair_4_portrait"
+			"GFX_generic_white_hair_5_portrait"
+			"GFX_generic_black_hair_1_portrait"
+			"GFX_generic_black_hair_2_portrait"
+			"GFX_generic_blonde_hair_1_portrait"
+			"GFX_generic_blonde_hair_2_portrait"
+			"GFX_generic_blonde_hair_3_portrait"
+			"GFX_generic_blonde_hair_4_portrait"
+			"GFX_generic_blue_hair_1_portrait"
+			"GFX_generic_green_hair_1_portrait"
+			"GFX_generic_green_hair_2_portrait"
+			"GFX_generic_silver_hair_1_portrait"
+			"GFX_generic_silver_hair_2_portrait"
 		}
 	}
 }

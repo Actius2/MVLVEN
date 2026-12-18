@@ -1,6 +1,6 @@
 spriteTypes = {
 	SpriteType = {
-		name = "GFX_战术机原型"
+		name = "GFX_tsf_prototype"
 		texturefile = "gfx/interface/technologies/TSF/TSF_basic.dds"
 	}
 	SpriteType = {
