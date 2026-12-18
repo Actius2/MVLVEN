@@ -1,0 +1,11 @@
+﻿on_actions = {
+	# BETA return: a BETA country annexed outright (e.g. a hive taken by event) also counts
+	on_annex = {
+		effect = {
+			if = {
+				limit = { FROM = { mvlv_is_beta_tag = yes } }
+				mvlv_schedule_beta_return_check = yes
+			}
+		}
+	}
+}

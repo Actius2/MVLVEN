@@ -1,0 +1,44 @@
+﻿# BETA return (post-war): triggers
+# The BETA come back from orbit if humanity wins the war without ever pursuing the
+# Alternative plans (no Alternative III/IV/V focus completed, see mvlv_alternatives_pursued).
+
+mvlv_is_beta_tag = {
+	OR = {
+		tag = BET
+		tag = H00 tag = H02 tag = H03 tag = H04 tag = H05 tag = H06 tag = H07 tag = H08
+		tag = H09 tag = H10 tag = H11 tag = H12 tag = H13 tag = H14 tag = H15 tag = H16
+		tag = H17 tag = H18 tag = H19 tag = H20 tag = H21 tag = H22 tag = H23 tag = H24
+		tag = H25 tag = H26
+	}
+}
+
+# no BETA country is left on Earth
+mvlv_beta_extinct = {
+	NOT = { country_exists = BET }
+	NOT = { country_exists = H00 } NOT = { country_exists = H02 } NOT = { country_exists = H03 }
+	NOT = { country_exists = H04 } NOT = { country_exists = H05 } NOT = { country_exists = H06 }
+	NOT = { country_exists = H07 } NOT = { country_exists = H08 } NOT = { country_exists = H09 }
+	NOT = { country_exists = H10 } NOT = { country_exists = H11 } NOT = { country_exists = H12 }
+	NOT = { country_exists = H13 } NOT = { country_exists = H14 } NOT = { country_exists = H15 }
+	NOT = { country_exists = H16 } NOT = { country_exists = H17 } NOT = { country_exists = H18 }
+	NOT = { country_exists = H19 } NOT = { country_exists = H20 } NOT = { country_exists = H21 }
+	NOT = { country_exists = H22 } NOT = { country_exists = H23 } NOT = { country_exists = H24 }
+	NOT = { country_exists = H25 } NOT = { country_exists = H26 }
+}
+
+mvlv_beta_return_possible = {
+	mvlv_beta_extinct = yes
+	NOT = { has_global_flag = mvlv_alternatives_pursued }
+	NOT = { has_global_flag = mvlv_beta_returned }
+}
+
+# a former hive site the BETA can land on (hive capitals plus Kashgar; Sado is gone)
+mvlv_beta_landing_site = {
+	OR = {
+		state = 287 state = 812 state = 416 state = 407 state = 214 state = 206 state = 798
+		state = 799 state = 148 state = 675 state = 795 state = 43  state = 20  state = 796
+		state = 283 state = 800 state = 605 state = 640 state = 330 state = 657 state = 527
+		state = 792 state = 574 state = 516 state = 794 state = 797
+	}
+	NOT = { has_state_flag = mvlv_beta_landing }
+}

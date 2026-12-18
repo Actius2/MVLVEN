@@ -1,0 +1,102 @@
+﻿###########################
+# BETA return (post-war)
+# If humanity defeats every BETA country without ever pursuing the Alternative plans,
+# the BETA come back from orbit roughly a year later and land on former hive sites.
+#
+# mvlv_return.1  hidden: check after the war, schedules the omen
+# mvlv_return.2  news:   anomalous lunar activity (omen)
+# mvlv_return.3  hidden: the landing (spawn, war)
+# mvlv_return.4  news:   the BETA have returned
+###########################
+add_namespace = mvlv_return
+
+country_event = {
+	id = mvlv_return.1
+	title = mvlv_return.1.t
+	desc = mvlv_return.1.d
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		clr_global_flag = mvlv_beta_return_check_pending
+		if = {
+			limit = {
+				mvlv_beta_return_possible = yes
+				NOT = { has_global_flag = mvlv_beta_return_omen }
+			}
+			set_global_flag = mvlv_beta_return_omen
+			news_event = { id = mvlv_return.2 days = 300 random_days = 120 }
+		}
+	}
+}
+
+news_event = {
+	id = mvlv_return.2
+	title = mvlv_return.2.t
+	desc = mvlv_return.2.d
+	picture = GFX_mvlv_hive_uncapitulation
+	major = yes
+	is_triggered_only = yes
+
+	trigger = {
+		mvlv_beta_return_possible = yes
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_global_flag = mvlv_beta_return_landing_scheduled } }
+				set_global_flag = mvlv_beta_return_landing_scheduled
+				country_event = { id = mvlv_return.3 days = 90 random_days = 30 }
+			}
+		}
+	}
+
+	option = {
+		name = mvlv_return.2.a
+		trigger = { NOT = { mvlv_is_beta_tag = yes } }
+	}
+	option = {
+		name = mvlv_return.2.b
+		trigger = { mvlv_is_beta_tag = yes }
+	}
+}
+
+country_event = {
+	id = mvlv_return.3
+	title = mvlv_return.3.t
+	desc = mvlv_return.3.d
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { mvlv_beta_return_possible = yes }
+			mvlv_beta_return_landing = yes
+			news_event = { id = mvlv_return.4 days = 1 }
+		}
+		else = {
+			# Alternatives were taken up in the meantime: the threat passes quietly
+			clr_global_flag = mvlv_beta_return_omen
+			clr_global_flag = mvlv_beta_return_landing_scheduled
+		}
+	}
+}
+
+news_event = {
+	id = mvlv_return.4
+	title = mvlv_return.4.t
+	desc = mvlv_return.4.d
+	picture = GFX_mvlv_hive_uncapitulation
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = mvlv_return.4.a
+		trigger = { NOT = { tag = BET } }
+	}
+	option = {
+		name = mvlv_return.4.b
+		trigger = { tag = BET }
+	}
+}

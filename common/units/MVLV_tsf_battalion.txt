@@ -21,7 +21,7 @@ sub_units = {
 			MVLV_TSF_chassis = 12
 		}
 		manpower = 200
-		max_organisation = 0
+		max_organisation = 5
 		max_strength = 0
 		default_morale = 0
 		training_time = 60

@@ -70,8 +70,10 @@ high_level_warfare = {
             #enable_tactic = tactic_overwhelming_fire
 
             #連携ボーナス
-            coordination_bonus = 0.2
-            planning_speed = 0.1
+            coordination_bonus = 0.1
+            category_tanks = {
+                breakthrough = 0.10
+            }
 			enable_tactic = tactic_ab_hm_decoy
 			enable_tactic = tactic_iv_hm_decoy
             #後で変更する
@@ -95,6 +97,10 @@ high_level_warfare = {
             #enable_tactic = tactic_blitz
 
             planning_decay_rate_factor = -0.2
+            category_MVLV_tsf_family = {
+                soft_attack = 0.05
+                hard_attack = 0.05
+            }
             #後で変更する
             effect = {
                 if = {
@@ -400,7 +406,9 @@ trench_warfare = {
             #Tsf
             #land_reinforce_rate = 0.02
             #enable_tactic = tactic_breakthrough
-            max_planning = 0.1
+            category_MVLV_tsf_family = {
+                defense = 0.10
+            }
 
             #後で変更する
             effect = {

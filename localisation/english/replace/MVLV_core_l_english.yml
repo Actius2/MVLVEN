@@ -13,8 +13,8 @@
   country_resource_rubber: "G-Element"
   state_resource_cost_rubber: "G-Element Consumption"
   country_resource_cost_rubber: "G-Element Consumption"
-  sabotage_rubber: "Destruction of G-Element production"
-  rubber_desc: "Reality-defying materials created by the BETA, presumably to be sent back to their Creators. It has a variety of physical effects and is speculated to have at least 11 different types, which are used in the production of Laser and Heavy Laser classes."
+  sabotage_rubber: "Destruction of G-Element Production"
+  rubber_desc: "Reality-defying materials created by the BETA, presumably to be sent back to their creators. They have a variety of physical effects, there are thought to be at least 11 types, and they are used to produce the Laser and Heavy Laser classes."
 
   group_tsf_title: "Tactical Surface Fighter"
   modifier_army_sub_unit_category_MVLV_tsf_attack_factor: "TSF Attack"

@@ -1,0 +1,83 @@
+﻿# BETA return (post-war): effects. See MVLV_beta_return_triggers.txt and events/MVLV_beta_return.txt.
+
+# Called whenever the BETA side loses a war or a BETA country capitulates. Schedules one
+# check on a human nation; the check re-arms itself if BETA are not gone yet.
+mvlv_schedule_beta_return_check = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = mvlv_beta_return_check_pending }
+			NOT = { has_global_flag = mvlv_beta_returned }
+			NOT = { has_global_flag = mvlv_alternatives_pursued }
+		}
+		random_country = {
+			limit = {
+				exists = yes
+				NOT = { mvlv_is_beta_tag = yes }
+			}
+			set_global_flag = mvlv_beta_return_check_pending
+			country_event = { id = mvlv_return.1 days = 30 }
+		}
+	}
+}
+
+# Choose a landing site, mark it and give it a BETA core.
+mvlv_beta_pick_landing_site = {
+	random_state = {
+		limit = { mvlv_beta_landing_site = yes }
+		set_state_flag = mvlv_beta_landing
+		add_core_of = BET
+	}
+}
+
+# Spawn one BETA landing force in the current state scope.
+mvlv_beta_landing_force = {
+	create_unit = { division = "division_template = \"Tank class division\" start_experience_factor = 0.3" owner = BET count = 5 }
+	create_unit = { division = "division_template = \"Soldier class division\" start_experience_factor = 0.3" owner = BET count = 3 }
+	create_unit = { division = "division_template = \"Warrior class division\" start_experience_factor = 0.3" owner = BET count = 2 }
+	create_unit = { division = "division_template = \"Grappler class division\" start_experience_factor = 0.3" owner = BET count = 2 }
+	create_unit = { division = "division_template = \"Destroyer class division\" start_experience_factor = 0.3" owner = BET count = 1 }
+}
+
+# The landing itself: revive the BETA on four former hive sites and declare war on humanity.
+mvlv_beta_return_landing = {
+	set_global_flag = mvlv_beta_returned
+	# old BETA cores would otherwise hand the whole former BETA territory back at once
+	every_state = {
+		limit = { is_core_of = BET }
+		remove_core_of = BET
+	}
+	mvlv_beta_pick_landing_site = yes
+	mvlv_beta_pick_landing_site = yes
+	mvlv_beta_pick_landing_site = yes
+	mvlv_beta_pick_landing_site = yes
+	# the owner of the first site releases BET (bringing the tag back), the rest are handed over
+	random_state = {
+		limit = { has_state_flag = mvlv_beta_landing }
+		owner = { release = BET }
+	}
+	every_state = {
+		limit = {
+			has_state_flag = mvlv_beta_landing
+			NOT = { is_owned_by = BET }
+		}
+		BET = { transfer_state = PREV }
+	}
+	BET = {
+		load_oob = "MVLV_BETA_template"
+		set_politics = { ruling_party = fascism elections_allowed = no }
+		add_ideas = BET_end_game
+	}
+	every_state = {
+		limit = { has_state_flag = mvlv_beta_landing }
+		mvlv_beta_landing_force = yes
+		clr_state_flag = mvlv_beta_landing
+	}
+	every_country = {
+		limit = {
+			exists = yes
+			NOT = { mvlv_is_beta_tag = yes }
+			is_subject = no
+		}
+		BET = { declare_war_on = { target = PREV type = annex_everything } }
+	}
+}
