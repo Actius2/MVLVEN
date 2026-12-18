@@ -240,8 +240,8 @@ EEA = {
 	color_ui = rgb { 242 160 101 }
 }
 EUR = {
-	color = rgb { 52 64 92 }
-	color_ui = rgb { 112 130 172 }
+	color = rgb { 0 51 153 }
+	color_ui = rgb { 80 125 215 }
 }
 OSE = {
 	color = rgb { 118 98 150 }
