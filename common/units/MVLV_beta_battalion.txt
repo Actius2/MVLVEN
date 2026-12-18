@@ -233,7 +233,7 @@ sub_units = {
 		}
 	}
 	MVLV_beta_grappler = {
-		sprite = infantry
+		sprite = beta_grappler
 		map_icon_category = infantry
 		priority = 610
 		ai_priority = 210
@@ -305,7 +305,7 @@ sub_units = {
 		}
 	}
 	MVLV_beta_destroyer = {
-		sprite = infantry
+		sprite = beta_destroyer
 		map_icon_category = infantry
 		priority = 610
 		ai_priority = 210

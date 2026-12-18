@@ -97,3 +97,13 @@ entity = {
 	name = "MVLV_beta_destroyer_0_entity"
 	pdxmesh = "Beta_Destroyer_pdx"
 }
+########## Sprite entities ##########
+# The Grappler and Destroyer battalions use their own sprites so the game never
+# falls back to the human infantry model (division designer model picker, map).
+entity = { clone = "MVLV_beta_grappler_entity"	name = "beta_grappler_entity" }
+entity = { clone = "MVLV_beta_grappler_entity"	name = "beta_grappler_2_entity" }
+entity = { clone = "MVLV_beta_grappler_entity"	name = "beta_grappler_3_entity" }
+
+entity = { clone = "MVLV_beta_destroyer_entity"	name = "beta_destroyer_entity" }
+entity = { clone = "MVLV_beta_destroyer_entity"	name = "beta_destroyer_2_entity" }
+entity = { clone = "MVLV_beta_destroyer_entity"	name = "beta_destroyer_3_entity" }
