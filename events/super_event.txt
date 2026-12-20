@@ -19,7 +19,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_beta_attack
+				set_country_flag = mvlv_superevent_beta_attack
 			}
 		}
 		IF = {
@@ -30,7 +30,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h00_attack
+				set_country_flag = mvlv_superevent_h00_attack
 			}
 		}
 		IF = {
@@ -41,7 +41,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h02_attack
+				set_country_flag = mvlv_superevent_h02_attack
 			}
 		}
 		IF = {
@@ -52,7 +52,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h03_attack
+				set_country_flag = mvlv_superevent_h03_attack
 			}
 		}
 		IF = {
@@ -63,7 +63,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h04_attack
+				set_country_flag = mvlv_superevent_h04_attack
 			}
 		}
 		IF = {
@@ -74,7 +74,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h05_attack
+				set_country_flag = mvlv_superevent_h05_attack
 			}
 		}
 		IF = {
@@ -85,7 +85,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h06_attack
+				set_country_flag = mvlv_superevent_h06_attack
 			}
 		}
 		IF = {
@@ -96,7 +96,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h07_attack
+				set_country_flag = mvlv_superevent_h07_attack
 			}
 		}
 		IF = {
@@ -107,7 +107,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h08_attack
+				set_country_flag = mvlv_superevent_h08_attack
 			}
 		}
 		IF = {
@@ -118,7 +118,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h09_attack
+				set_country_flag = mvlv_superevent_h09_attack
 			}
 		}
 		IF = {
@@ -129,7 +129,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h10_attack
+				set_country_flag = mvlv_superevent_h10_attack
 			}
 		}
 		IF = {
@@ -140,7 +140,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h11_attack
+				set_country_flag = mvlv_superevent_h11_attack
 			}
 		}
 		IF = {
@@ -151,7 +151,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h12_attack
+				set_country_flag = mvlv_superevent_h12_attack
 			}
 		}
 		IF = {
@@ -162,7 +162,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h13_attack
+				set_country_flag = mvlv_superevent_h13_attack
 			}
 		}
 		IF = {
@@ -173,7 +173,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h14_attack
+				set_country_flag = mvlv_superevent_h14_attack
 			}
 		}
 		IF = {
@@ -184,7 +184,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h15_attack
+				set_country_flag = mvlv_superevent_h15_attack
 			}
 		}
 		IF = {
@@ -195,7 +195,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h16_attack
+				set_country_flag = mvlv_superevent_h16_attack
 			}
 		}
 		IF = {
@@ -206,7 +206,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h17_attack
+				set_country_flag = mvlv_superevent_h17_attack
 			}
 		}
 		IF = {
@@ -217,7 +217,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h18_attack
+				set_country_flag = mvlv_superevent_h18_attack
 			}
 		}
 		IF = {
@@ -228,7 +228,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h19_attack
+				set_country_flag = mvlv_superevent_h19_attack
 			}
 		}
 		IF = {
@@ -239,7 +239,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h20_attack
+				set_country_flag = mvlv_superevent_h20_attack
 			}
 		}
 		IF = {
@@ -250,7 +250,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h21_attack
+				set_country_flag = mvlv_superevent_h21_attack
 			}
 		}
 		IF = {
@@ -261,7 +261,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h22_attack
+				set_country_flag = mvlv_superevent_h22_attack
 			}
 		}
 		IF = {
@@ -272,7 +272,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h23_attack
+				set_country_flag = mvlv_superevent_h23_attack
 			}
 		}
 		IF = {
@@ -283,7 +283,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h24_attack
+				set_country_flag = mvlv_superevent_h24_attack
 			}
 		}
 		IF = {
@@ -294,7 +294,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h25_attack
+				set_country_flag = mvlv_superevent_h25_attack
 			}
 		}
 		IF = {
@@ -305,7 +305,7 @@ country_event = {
 				limit = {
 					always = yes
 				}
-				set_country_flag = big_event_custom_h26_attack
+				set_country_flag = mvlv_superevent_h26_attack
 			}
 		}
 	}
@@ -324,7 +324,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_london_fall
+			set_country_flag = mvlv_superevent_london_fall
 		}
 	}
 }
@@ -342,7 +342,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_cairo_fall
+			set_country_flag = mvlv_superevent_cairo_fall
 		}
 	}
 }
@@ -360,7 +360,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_taipei_fall
+			set_country_flag = mvlv_superevent_taipei_fall
 		}
 	}
 }
@@ -378,7 +378,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_tokyo_fall
+			set_country_flag = mvlv_superevent_tokyo_fall
 		}
 	}
 }
@@ -396,7 +396,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_North_America_fall
+			set_country_flag = mvlv_superevent_North_America_fall
 		}
 	}
 }
@@ -414,7 +414,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_Central_America_fall
+			set_country_flag = mvlv_superevent_Central_America_fall
 		}
 	}
 }
@@ -432,7 +432,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_South_America_fall
+			set_country_flag = mvlv_superevent_South_America_fall
 		}
 	}
 }
@@ -466,7 +466,7 @@ country_event = {
 			limit = {
 				always = yes
 			}
-			set_country_flag = big_event_custom_redshiftline_fall
+			set_country_flag = mvlv_superevent_redshiftline_fall
 		}
 	}
 }

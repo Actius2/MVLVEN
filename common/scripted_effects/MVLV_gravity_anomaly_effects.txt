@@ -1,0 +1,9 @@
+# Turns a state's gravity anomaly level into the values MVLV_gravity_anomaly_modifier reads.
+mvlv_update_gravity_anomaly = {
+	set_variable = { mvlv_ga_attrition = mvlv_ga_level }
+	multiply_variable = { mvlv_ga_attrition = 0.25 }
+	set_variable = { mvlv_ga_speed = mvlv_ga_level }
+	multiply_variable = { mvlv_ga_speed = -0.25 }
+	set_variable = { mvlv_ga_build = mvlv_ga_level }
+	multiply_variable = { mvlv_ga_build = -0.5 }
+}
