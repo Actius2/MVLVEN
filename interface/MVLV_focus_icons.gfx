@@ -57,6 +57,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_army_geu.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_mvlv_army_jap"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_army_jap.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_mvlv_army_ose"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_army_ose.dds"
 	}
@@ -257,6 +261,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_factory_geu.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_mvlv_factory_jap"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_factory_jap.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_mvlv_factory_ose"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_factory_ose.dds"
 	}
@@ -393,6 +401,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_hive_geu.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_mvlv_hive_jap"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_hive_jap.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_mvlv_hive_ose"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_hive_ose.dds"
 	}
@@ -527,6 +539,10 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_mvlv_navy_geu"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_navy_geu.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_mvlv_navy_jap"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_navy_jap.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_mvlv_navy_shared"

@@ -778,4 +778,213 @@ focus_tree = {
 			}
 		}	
 	}
+	#####################################################################
+	# Homeland Defense branch (added in MVLVEN)
+	#Reorganize the Imperial Army
+	focus = {
+		id = mvlv_jap_nf20
+		icon = GFX_focus_mvlv_army_jap
+		x = 9
+		y = 1
+		relative_position_id = mvlv_jap_nf1
+		prerequisite = { focus = mvlv_jap_nf1 }
+		cost = 5.00
+		ai_will_do = { base = 50 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 25
+			add_ideas = JAP_idea_army_reorganization
+		}
+	}
+	#Fubuki Training Program
+	focus = {
+		id = mvlv_jap_nf21
+		icon = GFX_focus_mvlv_army_jap
+		x = -1
+		y = 1
+		relative_position_id = mvlv_jap_nf20
+		prerequisite = { focus = mvlv_jap_nf20 }
+		cost = 5.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			army_experience = 15
+			add_tech_bonus = {
+				name = mvlv_jap_nf21
+				bonus = 1
+				uses = 2
+				technology = MVLV_research_tsf_2_light_framework
+				technology = MVLV_research_tsf_3_light_framework
+				technology = MVLV_research_OS_2
+				technology = MVLV_research_OS_3
+			}
+		}
+	}
+	#Sea of Japan Coastal Defense Line
+	focus = {
+		id = mvlv_jap_nf22
+		icon = GFX_focus_mvlv_fortification_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf20
+		prerequisite = { focus = mvlv_jap_nf20 }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_coastal = yes
+					is_core_of = ROOT
+					is_fully_controlled_by = ROOT
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = { all_provinces = yes limit_to_coastal = yes }
+				}
+			}
+		}
+	}
+	#Close-Combat Doctrine of the Imperial Army
+	focus = {
+		id = mvlv_jap_nf23
+		icon = GFX_focus_mvlv_tactics_jap
+		x = 0
+		y = 1
+		relative_position_id = mvlv_jap_nf21
+		prerequisite = { focus = mvlv_jap_nf21 }
+		cost = 7.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = mvlv_jap_nf23
+				bonus = 1
+				uses = 2
+				technology = MVLV_research_combat_sword
+				technology = MVLV_research_OS_close_1
+				technology = MVLV_research_OS_close_2
+				technology = MVLV_research_OS_close_3
+			}
+		}
+	}
+	#Imperial Navy Fire Support
+	focus = {
+		id = mvlv_jap_nf24
+		icon = GFX_focus_mvlv_navy_jap
+		x = 0
+		y = 1
+		relative_position_id = mvlv_jap_nf22
+		prerequisite = { focus = mvlv_jap_nf22 }
+		cost = 7.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		completion_reward = {
+			navy_experience = 25
+			add_ideas = JAP_idea_naval_fire_support
+		}
+	}
+	#Rebuild the Kansai Industrial Belt
+	focus = {
+		id = mvlv_jap_nf25
+		icon = GFX_focus_mvlv_factory_jap
+		x = -1
+		y = 1
+		relative_position_id = mvlv_jap_nf23
+		prerequisite = { focus = mvlv_jap_nf23 }
+		cost = 10.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+				}
+				prioritize = { 282 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	#Takemikazuchi Production Lines
+	focus = {
+		id = mvlv_jap_nf26
+		icon = GFX_focus_mvlv_factory_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf23
+		prerequisite = { focus = mvlv_jap_nf23 }
+		cost = 10.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = ROOT }
+				prioritize = { 282 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	#Student Pilot Conscription
+	focus = {
+		id = mvlv_jap_nf27
+		icon = GFX_focus_mvlv_tsf_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf24
+		prerequisite = { focus = mvlv_jap_nf24 }
+		cost = 5.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		completion_reward = {
+			add_manpower = 30000
+			add_ideas = JAP_idea_student_conscription
+		}
+	}
+	#Kou-21 Staging Area
+	focus = {
+		id = mvlv_jap_nf28
+		icon = GFX_focus_mvlv_hive_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf26
+		prerequisite = { focus = mvlv_jap_nf26 }
+		prerequisite = { focus = mvlv_jap_nf27 }
+		cost = 7.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 25
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = ROOT }
+			add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = ROOT }
+		}
+	}
+	#The Last Line of Humanity
+	focus = {
+		id = mvlv_jap_nf29
+		icon = GFX_focus_mvlv_fortification_jap
+		x = -1
+		y = 1
+		relative_position_id = mvlv_jap_nf28
+		prerequisite = { focus = mvlv_jap_nf25 }
+		prerequisite = { focus = mvlv_jap_nf28 }
+		cost = 10.00
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			add_war_support = 0.1
+			add_ideas = JAP_idea_homeland_resolve
+		}
+	}
 }
