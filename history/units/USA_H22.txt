@@ -1,6 +1,7 @@
 ﻿
 division_template = {
 	name = "Tactical Armor Division"
+	division_names_group = USA_TSF_01
 	regiments = {
 		MVLV_tsf_battalion= { x = 0 y = 0 }
 		MVLV_tsf_battalion= { x = 0 y = 1 }
