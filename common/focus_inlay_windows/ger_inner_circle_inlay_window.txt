@@ -1,3 +1,1 @@
-ger_inner_circle_inlay_window = {
-
-}
+# Intentionally empty: overrides a base-game file for a 1936 country that does not exist in MVLVEN.

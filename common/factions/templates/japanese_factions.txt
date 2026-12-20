@@ -6,7 +6,7 @@ faction_template_sakoku_ron_faction = {
 	goals = {
 
 		# Short Term 
-		faction_goal_war_on_communism
+		# not in MVLVEN: faction_goal_war_on_communism
 
 		# Medium Term 
 		faction_goal_industrial_expansion
@@ -37,18 +37,18 @@ faction_template_new_order_in_east_asia_faction = {
 		#faction_goal_war_on_communism # Would be autocompleted if done when at war with the PRC 
 
 		# Medium Term 
-		faction_goal_control_the_chinese_capitals
+		# not in MVLVEN: faction_goal_control_the_chinese_capitals
 
 		# Long Term 
-		faction_goal_align_china
+		# not in MVLVEN: faction_goal_align_china
 		
 		#faction_goal_war_on_communism_in_asia
 	}
 
 	default_rules = {
 		joining_rule_non_communist
-		joining_rule_east_asia_only
-		faction_peace_china_focus
+		# not in MVLVEN: joining_rule_east_asia_only
+		# not in MVLVEN: faction_peace_china_focus
 		change_leader_rule_industry
 	}
 
@@ -63,18 +63,18 @@ faction_template_JAP_sino_japanese_pact = {
 	goals = {
 
 		# Short Term 
-		faction_goal_war_on_communism 
+		# not in MVLVEN: faction_goal_war_on_communism 
 
 		# Medium Term 
 		faction_goal_industrial_expansion
 
 		# Long Term 
-		faction_goal_war_on_communism_in_asia
+		# not in MVLVEN: faction_goal_war_on_communism_in_asia
 	}
 
 	default_rules = {
 		joining_rule_non_communist
-		joining_rule_east_asia_only
+		# not in MVLVEN: joining_rule_east_asia_only
 		change_leader_rule_industry
 		dismissal_rule_offensive_war
 	}
@@ -95,11 +95,11 @@ faction_template_geacps_faction = {
 		# faction_goal_coastal_security
 
 		# Medium Term 
-		faction_goal_secure_the_oil_supply
+		# not in MVLVEN: faction_goal_secure_the_oil_supply
 
 		# Long Term 
-		faction_goal_align_china
-		faction_goal_war_on_communism_in_asia
+		# not in MVLVEN: faction_goal_align_china
+		# not in MVLVEN: faction_goal_war_on_communism_in_asia
 
 	}
 
@@ -125,10 +125,10 @@ faction_template_JAP_pan_asian_revolutuonary_front = {
 		# faction_goal_coastal_security
 
 		# Medium Term 
-		faction_goal_secure_the_oil_supply
+		# not in MVLVEN: faction_goal_secure_the_oil_supply
 
 		# Long Term 
-		faction_goal_align_china
+		# not in MVLVEN: faction_goal_align_china
 	}
 
 	default_rules = {
@@ -151,10 +151,10 @@ faction_template_JAP_alternative_communist_international = {
 		# faction_goal_coastal_security
 
 		# Medium Term 
-		faction_goal_indifference_is_a_threat
+		# not in MVLVEN: faction_goal_indifference_is_a_threat
 
 		# Long Term 
-		faction_goal_align_china
+		# not in MVLVEN: faction_goal_align_china
 		
 		#faction_goal_secure_the_oil_supply
 	}
@@ -179,10 +179,10 @@ faction_template_JAP_the_old_alliance = {
 		# None
 
 		# Medium Term 
-		faction_goal_the_arteries_of_trade
+		# not in MVLVEN: faction_goal_the_arteries_of_trade
 
 		# Long Term
-		faction_goal_rule_the_waves
+		# not in MVLVEN: faction_goal_rule_the_waves
 	}
 
 	default_rules = {
@@ -203,13 +203,13 @@ faction_template_JAP_west_pacific_treaty_organization = {
 	goals = {
 
 		# Short Term 
-		faction_goal_coastal_security
+		# not in MVLVEN: faction_goal_coastal_security
 
 		# Medium Term 
 		faction_goal_industrial_expansion
 
 		# Long Term
-		faction_goal_rule_the_waves
+		# not in MVLVEN: faction_goal_rule_the_waves
 		#faction_goal_align_china
 		
 	}
