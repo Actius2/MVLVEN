@@ -3,6 +3,7 @@ country_event = {
 	id = mvlv_geu.1
 	desc = mvlv_geu.1.d
 	title = mvlv_geu.1.t
+	picture = GFX_mvlv_ev_g_bomb
 	is_triggered_only = yes
 	option = {
 		name = mvlv_geu.1.a

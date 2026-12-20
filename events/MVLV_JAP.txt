@@ -33,6 +33,7 @@ country_event = {
 	id = mvlv_jap.3
 	desc = mvlv_jap.3.d
 	title = mvlv_jap.3.t
+	picture = GFX_mvlv_ev_war_factory
 	#picture = 
 	is_triggered_only = yes
 	option = {
@@ -70,6 +71,7 @@ country_event = {
 	id = mvlv_jap.4
 	desc = mvlv_jap.4.d
 	title = mvlv_jap.4.t
+	picture = GFX_mvlv_ev_hive_front
 	#picture = 
 	is_triggered_only = yes
 	option = {
@@ -81,6 +83,7 @@ country_event = {
 	id = mvlv_jap.5
 	desc = mvlv_jap.5.d
 	title = mvlv_jap.5.t
+	picture = GFX_mvlv_ev_hive_front
 	is_triggered_only = yes
 	option = {
 		name = mvlv_jap.5.a
@@ -109,6 +112,7 @@ country_event = {
 	id = mvlv_jap.7
 	desc = mvlv_jap.7.d
 	title = mvlv_jap.7.t
+	picture = GFX_mvlv_ev_tsf_sortie
 	
 	is_triggered_only = yes
 
@@ -122,6 +126,7 @@ country_event = {
 	id = mvlv_jap.8
 	desc = mvlv_jap.8.d
 	title = mvlv_jap.8.t
+	picture = GFX_mvlv_ev_war_factory
 	
 	is_triggered_only = yes
 	immediate = {
@@ -187,6 +192,7 @@ country_event = {
 	id = mvlv_jap.9
 	desc = mvlv_jap.9.d
 	title = mvlv_jap.9.t
+	picture = GFX_mvlv_ev_hangar
 	
 	is_triggered_only = yes
 
@@ -233,6 +239,7 @@ country_event = {
 	id = mvlv_jap.10
 	desc = mvlv_jap.10.d
 	title = mvlv_jap.10.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -246,6 +253,7 @@ country_event = {
 	id = mvlv_jap.11
 	desc = mvlv_jap.11.d
 	title = mvlv_jap.11.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -279,6 +287,7 @@ country_event = {
 	id = mvlv_jap.12
 	desc = mvlv_jap.12.d
 	title = mvlv_jap.12.t
+	picture = GFX_mvlv_ev_g_bomb
 	
 	is_triggered_only = yes
 
@@ -349,6 +358,7 @@ country_event = {
 	id = mvlv_jap.13
 	desc = mvlv_jap.13.d
 	title = mvlv_jap.13.t
+	picture = GFX_mvlv_ev_g_bomb
 	
 	is_triggered_only = yes
 
@@ -361,6 +371,7 @@ country_event = {
 	id = mvlv_jap.14
 	desc = mvlv_jap.14.d
 	title = mvlv_jap.14.t
+	picture = GFX_mvlv_ev_ruined_city
 	
 	is_triggered_only = yes
 
@@ -399,6 +410,7 @@ country_event = {
 		}
 	}
 	title = mvlv_jap.15.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -421,6 +433,7 @@ country_event = {
 	id = mvlv_jap.16
 	desc = mvlv_jap.16.d
 	title = mvlv_jap.16.t
+	picture = GFX_mvlv_ev_council
 	is_triggered_only = yes
 	option = {
 		name = mvlv_jap.16.a
@@ -466,6 +479,7 @@ country_event = {
 		}
 	}
 	title = mvlv_jap.17.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -496,6 +510,7 @@ country_event = {
 	id = mvlv_jap.18
 	desc = mvlv_jap.18.d
 	title = mvlv_jap.18.t
+	picture = GFX_mvlv_ev_council
 	is_triggered_only = yes
 	option = {
 		name = mvlv_jap.18.a
@@ -537,6 +552,7 @@ country_event = {
 	id = mvlv_jap.19
 	desc = mvlv_jap.19.d
 	title = mvlv_jap.19.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -551,6 +567,7 @@ country_event = {
 	id = mvlv_jap.20
 	desc = mvlv_jap.20.d
 	title = mvlv_jap.20.t
+	picture = GFX_mvlv_ev_hangar
 	
 	is_triggered_only = yes
 
@@ -584,6 +601,7 @@ country_event = {
 		}
 	}
 	title = mvlv_jap.21.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -607,6 +625,7 @@ country_event = {
 	id = mvlv_jap.22
 	desc = mvlv_jap.22.d
 	title = mvlv_jap.22.t
+	picture = GFX_mvlv_ev_hive_front
 	
 	is_triggered_only = yes
 	
@@ -700,6 +719,7 @@ country_event = {
 	id = mvlv_jap.26
 	desc = mvlv_jap.26.d
 	title = mvlv_jap.26.t
+	picture = GFX_mvlv_ev_g_bomb
 	#picture = GFX_mvlv_h20
 	is_triggered_only = yes
 	option = {

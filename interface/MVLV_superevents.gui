@@ -48,8 +48,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -104,8 +104,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -160,8 +160,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -216,8 +216,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -272,8 +272,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -328,8 +328,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -384,8 +384,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -440,8 +440,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -496,8 +496,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -552,8 +552,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -608,8 +608,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -664,8 +664,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -720,8 +720,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -776,8 +776,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -832,8 +832,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -888,8 +888,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -944,8 +944,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1000,8 +1000,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1056,8 +1056,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1112,8 +1112,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1168,8 +1168,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1224,8 +1224,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1280,8 +1280,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1336,8 +1336,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1392,8 +1392,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1448,8 +1448,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1504,8 +1504,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "beta_attack_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1560,8 +1560,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "london_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1616,8 +1616,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "cairo_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1672,8 +1672,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "taipei_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1728,8 +1728,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "tokyo_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1784,8 +1784,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "North_America_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1840,8 +1840,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "Central_America_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1896,8 +1896,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "South_America_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
@@ -1952,8 +1952,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "close"
-			position = { x = 180 y = 498 }
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = { x = 240 y = 498 }
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "redshiftline_fall_a"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"

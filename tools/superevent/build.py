@@ -6,7 +6,7 @@ Writes
   common/scripted_guis/MVLV_superevents.txt   shows a window while its country flag is set
 
 An event shows a super event by setting `mvlv_superevent_<id>` on the countries that should see it.
-The window's button clears the flag. Pictures are drawn by tools/art/superevent_art.py and sounds by
+The window's button clears the flag. Pictures are drawn by tools/art/scenes.py, window chrome by tools/art/ui_art.py, and sounds by
 tools/superevent/sounds.py. Run from the repo root: python tools/superevent/build.py
 """
 
@@ -74,8 +74,8 @@ def window(eid, title, desc, button, pic, sound):
 		}}
 		buttonType = {{
 			name = "close"
-			position = {{ x = {(W - 300) // 2} y = {H - 62} }}
-			quadTextureSprite = "GFX_mvlv_superevent_button"
+			position = {{ x = {(W - 180) // 2} y = {H - 62} }}
+			spriteType = "GFX_mvlv_superevent_button"
 			buttonText = "{button}"
 			buttonFont = "hoi_20bs"
 			shortcut = "ESCAPE"
