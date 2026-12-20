@@ -17,7 +17,7 @@ focus_tree = {
 	# Strengthen the strait defenses
 	focus = {
 		id = CHI_idea_00
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_fortification_chi
 		x = 8
 		y = 0
 		cost = 5
@@ -40,7 +40,7 @@ focus_tree = {
 	# To reclaim the homeland
 	focus = {
 		id = CHI_idea_01
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_focus_mvlv_reconstruction_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_00
@@ -61,7 +61,7 @@ focus_tree = {
 	# Reorganize research institutes
 	focus = {
 		id = CHI_idea_01_Ex1
-		icon = GFX_focus_research
+		icon = GFX_focus_mvlv_research_chi
 		x = 3
 		y = 1
 		relative_position_id = CHI_idea_00
@@ -78,7 +78,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_02
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_mvlv_tactics_chi
 		x = -1
 		y = 1
 		relative_position_id = CHI_idea_01
@@ -107,7 +107,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_03
-		icon = GFX_focus_prc_remove_chiang_kai_shek
+		icon = GFX_focus_mvlv_economy_chi
 		x = 2
 		y = 1
 		relative_position_id = CHI_idea_01
@@ -124,7 +124,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_04
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_mvlv_tactics_chi
 		x = 0
 		y = 2
 		relative_position_id = CHI_idea_02
@@ -153,7 +153,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_05
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_diplomacy_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_03
@@ -170,7 +170,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_01_Ex2
-		icon = GFX_goal_generic_construction
+		icon = GFX_focus_mvlv_research_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_04
@@ -205,7 +205,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_01_Ex3
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_focus_mvlv_economy_chi
 		x = 1
 		y = 1
 		relative_position_id = CHI_idea_05
@@ -222,7 +222,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_06
-		icon = GFX_focus_usa_focus_on_asia
+		icon = GFX_focus_mvlv_liberation_chi
 		x = 0
 		y = 3
 		relative_position_id = CHI_idea_05
@@ -256,7 +256,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_01_Ex4
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_focus_mvlv_economy_chi
 		x = 5
 		y = 1
 		relative_position_id = CHI_idea_01_Ex2
@@ -279,7 +279,7 @@ focus_tree = {
 	#Political tree
 	focus = {
 		id = CHI_idea_11
-		icon = GFX_goal_generic_neutrality_focus
+		icon = GFX_focus_mvlv_fortification_chi
 		x = 15
 		y = 0
 		cost = 5
@@ -294,7 +294,7 @@ focus_tree = {
 	#Political tree: democratization route
 	focus = {
 		id = CHI_idea_12_R1
-		icon = GFX_focus_generic_china1
+		icon = GFX_focus_mvlv_liberation_chi
 		x = -2
 		y = 1
 		relative_position_id = CHI_idea_11
@@ -329,7 +329,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_R2
-		icon = GFX_goal_continuous_boost_freedom
+		icon = GFX_focus_mvlv_generic_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_R1
@@ -349,7 +349,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_R3
-		icon = GFX_focus_generic_the_giant_wakes
+		icon = GFX_focus_mvlv_diplomacy_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_R2
@@ -366,7 +366,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_R4
-		icon = GFX_focus_chi_mission_to_the_us
+		icon = GFX_focus_mvlv_research_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_R3
@@ -385,7 +385,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_R5
-		icon = GFX_focus_chi_whampoa_military_academy
+		icon = GFX_focus_mvlv_hive_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_R4
@@ -405,7 +405,7 @@ focus_tree = {
 	#Political tree: unification route
 	focus = {
 		id = CHI_idea_12_S1
-		icon = GFX_focus_prc_social_democracy
+		icon = GFX_focus_mvlv_command_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_11
@@ -428,7 +428,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_S2
-		icon = GFX_focus_hol_abandon_the_gold_standard
+		icon = GFX_focus_mvlv_tactics_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_S1
@@ -450,7 +450,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_S3
-		icon = GFX_goal_generic_improve_relations
+		icon = GFX_focus_mvlv_command_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_S2
@@ -481,7 +481,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_S4
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_focus_mvlv_hive_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_S3
@@ -517,7 +517,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_S5
-		icon = GFX_focus_chi_united_front
+		icon = GFX_focus_mvlv_army_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_S4
@@ -545,7 +545,7 @@ focus_tree = {
 	#Political tree: communist route
 	focus = {
 		id = CHI_idea_12_L1
-		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		icon = GFX_focus_mvlv_hive_chi
 		x = 2
 		y = 1
 		relative_position_id = CHI_idea_11
@@ -583,7 +583,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_L2
-		icon = GFX_focus_prc_proclaim_the_peoples_republic
+		icon = GFX_focus_mvlv_command_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_L1
@@ -602,7 +602,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_L3
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_focus_mvlv_liberation_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_L2
@@ -638,7 +638,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_L4
-		icon = GFX_focus_prc_maoism
+		icon = GFX_focus_mvlv_tactics_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_L3
@@ -655,7 +655,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_12_L5
-		icon = GFX_goal_generic_attack_allies
+		icon = GFX_focus_mvlv_hive_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_12_L4
@@ -674,7 +674,7 @@ focus_tree = {
 	#________________________________________________________
 	focus = {
 		id = CHI_idea_13
-		icon = GFX_goal_generic_air_production
+		icon = GFX_focus_mvlv_reconstruction_chi
 		x = 4
 		y = 1
 		relative_position_id = CHI_idea_06
@@ -777,7 +777,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_14
-		icon = GFX_goal_generic_air_production
+		icon = GFX_focus_mvlv_reconstruction_chi
 		x = 6
 		y = 1
 		relative_position_id = CHI_idea_06
@@ -816,7 +816,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_15_A
-		icon = GFX_focus_chi_legislative_yuan
+		icon = GFX_focus_mvlv_liberation_chi
 		x = 0
 		y = 1
 		relative_position_id = CHI_idea_13
@@ -859,7 +859,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CHI_idea_15_B
-		icon = GFX_focus_chi_examination_yuan
+		icon = GFX_focus_mvlv_economy_chi
 		x = 2
 		y = 1
 		relative_position_id = CHI_idea_13
@@ -903,7 +903,7 @@ focus_tree = {
 	#Reassess diplomatic relations and anti-BETA strategy#
 	focus = {
 		id = CHI_ReviewDiploandWarStrat
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_hive_chi
 		x = 2
 		y = 0
 		cost = 5
@@ -917,7 +917,7 @@ focus_tree = {
 	#Invest in Australian refugee factories#
 	focus = {
 		id = CHI_InvestAUSRefugeeFactory
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_refugee_chi
 		relative_position_id = CHI_ReviewDiploandWarStrat
 		x = -1
 		y = 1
@@ -942,7 +942,7 @@ focus_tree = {
 	#Invest in South American refugee factories#
 	focus = {
 		id = CHI_InvestSouthAmericaFactory
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_refugee_chi
 		relative_position_id = CHI_ReviewDiploandWarStrat
 		x = 1
 		y = 1
@@ -963,7 +963,7 @@ focus_tree = {
 	#Military cooperation with Japan#
 	focus = {
 		id = CHI_MilitaryCoopWithJapan
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_army_chi
 		relative_position_id = CHI_InvestSouthAmericaFactory
 		x = 0
 		y = 1
@@ -986,7 +986,7 @@ focus_tree = {
 	#Send military advisers to the GEA#
 	focus = {
 		id = CHI_SendGEUAdvisors
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_army_chi
 		relative_position_id = CHI_InvestAUSRefugeeFactory
 		x = 0
 		y = 1
@@ -1007,7 +1007,7 @@ focus_tree = {
 	#Seek Soviet technical cooperation#
 	focus = {
 		id = CHI_UFC_USSR_TechCoop
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_chi
 		relative_position_id = CHI_SendGEUAdvisors
 		x = 0
 		y = 1
@@ -1029,7 +1029,7 @@ focus_tree = {
 	#Learn Eastern European maintenance techniques#
 	focus = {
 		id = CHI_LearnFromEEA
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_factory_chi
 		relative_position_id = CHI_UFC_USSR_TechCoop
 		x = 0
 		y = 1
@@ -1051,7 +1051,7 @@ focus_tree = {
 	#Thunder on both sides of the strait#
 	focus = {
 		id = CHI_ResultOfExternalTechAid
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_island_chi
 		relative_position_id = CHI_LearnFromEEA
 		x = 1
 		y = 1
@@ -1072,7 +1072,7 @@ focus_tree = {
 	#Ask the United States for aid#
 	focus = {
 		id = CHI_DemandAidFromUS
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_chi
 		relative_position_id = CHI_MilitaryCoopWithJapan
 		x = 0
 		y = 1
@@ -1098,7 +1098,7 @@ focus_tree = {
 	#Bring in American TSF manufacturers#
 	focus = {
 		id = CHI_AbsorbUSTSFTech
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_chi
 		relative_position_id = CHI_DemandAidFromUS
 		x = 0
 		y = 1

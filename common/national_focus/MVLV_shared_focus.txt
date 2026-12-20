@@ -1,7 +1,7 @@
 ###Welcome to the generic tree ###
 shared_focus = {
 	id = common_refugee_tech_sharing
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_factory_shared
 	x = 33
 	y = 0
 	cancel_if_invalid = yes
@@ -21,7 +21,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_civilian_preparing
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_generic_shared
 	x = 0
 	y = 1
 	relative_position_id = common_refugee_tech_sharing
@@ -47,7 +47,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_national_reconstruction_plan
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_rail_shared
 	x = 0
 	y = 1
 	relative_position_id = common_civilian_preparing
@@ -86,7 +86,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_adopt_powered_suits
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_tsf_shared
 	x = 2
 	y = 0
 	relative_position_id = common_refugee_tech_sharing
@@ -107,7 +107,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_construct_tsf_factory
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_army_shared
 	x = 0
 	y = 1
 	relative_position_id = common_adopt_powered_suits
@@ -133,7 +133,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_boost_supply_capacity
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_navy_shared
 	x = 0
 	y = 1
 	relative_position_id = common_construct_tsf_factory
@@ -159,7 +159,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_a_step_for_tomorrow
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_research_shared
 	x = 1
 	y = 1
 	relative_position_id = common_national_reconstruction_plan
@@ -179,7 +179,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_war_of_men_with_no_gun
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_factory_shared
 	x = -1
 	y = 1
 	relative_position_id = common_a_step_for_tomorrow
@@ -210,7 +210,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_preparing_massive_counterattack
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_factory_shared
 	x = 1
 	y = 1
 	relative_position_id = common_a_step_for_tomorrow
@@ -243,7 +243,7 @@ shared_focus = {
 #Research tree
 shared_focus = {
 	id = common_experience_of_BETA_war
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_hive_shared
 	x = 2
 	y = 0
 	offset = {
@@ -265,7 +265,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_develop_counter_BETA_tactics
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_hive_shared
 	x = 0
 	y = 1
 	relative_position_id = common_experience_of_BETA_war
@@ -292,7 +292,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_establish_supply_line
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_air_shared
 	x = 0
 	y = 1
 	relative_position_id = common_develop_counter_BETA_tactics
@@ -316,7 +316,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_use_battle_experience_in_research
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_research_shared
 	x = 0
 	y = 1
 	relative_position_id = common_establish_supply_line
@@ -337,7 +337,7 @@ shared_focus = {
 #Political tree
 shared_focus = {
 	id = common_refugee_support_request
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_politics_shared
 	x = 3
 	y = 0
 	relative_position_id = common_experience_of_BETA_war
@@ -353,7 +353,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_refugee_job_mediation
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_un_shared
 	x = -1
 	y = 1
 	relative_position_id = common_refugee_support_request
@@ -386,7 +386,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_resource_exploit_in_backyard_countries
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_politics_shared
 	x = 0
 	y = 1
 	relative_position_id = common_refugee_job_mediation
@@ -405,7 +405,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_support_tsf_production
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_construction_shared
 	x = 0
 	y = 1
 	relative_position_id = common_resource_exploit_in_backyard_countries
@@ -429,7 +429,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_mobilize_refugee
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_army_shared
 	x = 1
 	y = 1
 	relative_position_id = common_refugee_support_request
@@ -462,7 +462,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_refugee_conscription
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_propaganda_shared
 	x = 0
 	y = 1
 	relative_position_id = common_mobilize_refugee
@@ -481,7 +481,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_support_UNI_forces
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_construction_shared
 	x = 0
 	y = 1
 	relative_position_id = common_refugee_conscription
@@ -505,7 +505,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_provide_XM3
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_tsf_shared
 	x = 2
 	y = 1
 	relative_position_id = common_support_UNI_forces
@@ -529,7 +529,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_self_determination
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_un_shared
 	x = -2
 	y = 1
 	relative_position_id = common_support_UNI_forces
@@ -643,7 +643,7 @@ shared_focus = {
 
 shared_focus = {
 	id = common_cooperation_agreement
-	icon = GFX_goal_generic_national_unity
+	icon = GFX_focus_mvlv_un_shared
 	x = -4
 	y = 1
 	relative_position_id = common_support_UNI_forces

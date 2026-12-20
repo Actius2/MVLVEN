@@ -15,7 +15,7 @@ focus_tree = {
 	reset_on_civilwar = no
 	focus = {
 		id = geug_1
-		icon = GFX_goal_generic_major_war
+		icon = GFX_focus_mvlv_fortification_geu
 		available = {
 		}
 		#will_lead_to_war_with = IRQ
@@ -32,7 +32,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geug_3
-		icon = GFX_goal_generic_major_war
+		icon = GFX_focus_mvlv_refugee_geu
 		available = {
 			has_stability > 0.65
 		}
@@ -55,7 +55,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geug_4
-		icon = GFX_goal_rhineland
+		icon = GFX_focus_mvlv_factory_geu
 		prerequisite = {
 			focus = geug_3
 		}
@@ -134,7 +134,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geug_5
-		icon = GFX_focus_research
+		icon = GFX_focus_mvlv_hive_geu
 		prerequisite = {
 			focus = geug_3
 		}
@@ -155,7 +155,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geug_6
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_navy_geu
 		prerequisite = {
 			focus = geug_4
 		}
@@ -183,7 +183,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geug_7
-		icon = GFX_focus_generic_little_entente
+		icon = GFX_focus_mvlv_refugee_geu
 		prerequisite = {
 			focus = geug_5
 		}
@@ -203,7 +203,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geug_8
-		icon = GFX_focus_generic_japanese_imperial_glory
+		icon = GFX_focus_mvlv_hive_geu
 		prerequisite = {
 			focus = geug_5
 		}
@@ -239,7 +239,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geug_9
-		icon = GFX_focus_research
+		icon = GFX_focus_mvlv_research_geu
 		prerequisite = {
 			focus = geug_8
 			focus = geug_7
@@ -259,7 +259,7 @@ focus_tree = {
 	########################################################################################################		
 	focus = {
 		id = geu_join
-		icon = GFX_goal_generic_neutrality_focus
+		icon = GFX_focus_mvlv_diplomacy_geu
 		mutually_exclusive = {
 			focus = geu_is_god
 		}
@@ -279,7 +279,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep1
-		icon = GFX_focus_jap_spiritual_mobilization
+		icon = GFX_focus_mvlv_diplomacy_geu
 		prerequisite = {
 			focus = geu_join
 		}
@@ -306,7 +306,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep2
-		icon = GFX_goal_generic_production
+		icon = GFX_focus_mvlv_diplomacy_geu
 		prerequisite = {
 			focus = geu_rep1
 		}
@@ -404,7 +404,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep3
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_economy_geu
 		prerequisite = {
 			focus = geu_rep1
 		}
@@ -423,7 +423,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep4
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_focus_mvlv_economy_geu
 		prerequisite = {
 			focus = geu_rep2
 		}
@@ -453,7 +453,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep5
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_focus_mvlv_diplomacy_geu
 		prerequisite = {
 			focus = geu_rep4
 		}
@@ -487,7 +487,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep6
-		icon = GFX_goal_generic_oil_refinery
+		icon = GFX_focus_mvlv_resources_geu
 		prerequisite = {
 			focus = geu_rep5
 		}
@@ -508,7 +508,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep7
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_mvlv_tsf_geu
 		prerequisite = {
 			focus = geu_rep5
 		}
@@ -544,7 +544,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep8
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_focus_mvlv_research_geu
 		prerequisite = {
 			focus = geu_rep6
 		}
@@ -563,7 +563,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep9
-		icon = GFX_focus_RAJ_indian_gurkhas
+		icon = GFX_focus_mvlv_army_geu
 		prerequisite = {
 			focus = geu_rep8
 		}
@@ -585,7 +585,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep10
-		icon = GFX_focus_RAJ_two_nation_theory
+		icon = GFX_focus_mvlv_rail_geu
 		prerequisite = {
 			focus = geu_rep7
 		}
@@ -631,7 +631,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep11
-		icon = GFX_focus_generic_paratrooper
+		icon = GFX_focus_mvlv_orbital_geu
 		prerequisite = {
 			focus = geu_rep10
 		}
@@ -678,7 +678,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_rep12
-		icon = GFX_focus_generic_anti_fascist_diplomacy
+		icon = GFX_focus_mvlv_un_geu
 		prerequisite = {
 			focus = geu_rep10
 		}
@@ -708,7 +708,7 @@ focus_tree = {
 		x = 28
 		y = 0
 		cost = 10
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_mvlv_propaganda_geu
 		ai_will_do = {
 			factor = 25
 		}
@@ -720,7 +720,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go1
-		icon = GFX_focus_generic_japanese_imperial_glory
+		icon = GFX_focus_mvlv_un_geu
 		prerequisite = {
 			focus = geu_is_god
 		}
@@ -745,7 +745,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go2
-		icon = GFX_focus_generic_rubber
+		icon = GFX_focus_mvlv_economy_geu
 		prerequisite = {
 			focus = geu_go1
 		}
@@ -762,7 +762,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go3
-		icon = GFX_focus_generic_provoke_border_clashes
+		icon = GFX_focus_mvlv_fortification_geu
 		prerequisite = {
 			focus = geu_go1
 		}
@@ -787,7 +787,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go4
-		icon = GFX_focus_generic_support_the_left_right
+		icon = GFX_focus_mvlv_intelligence_geu
 		prerequisite = {
 			focus = geu_go3
 		}
@@ -810,7 +810,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go5
-		icon = GFX_focus_rocketry
+		icon = GFX_focus_mvlv_laser_geu
 		prerequisite = {
 			focus = geu_go4
 		}
@@ -827,7 +827,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go6
-		icon = GFX_goal_continuous_reduce_training_time
+		icon = GFX_focus_mvlv_army_geu
 		prerequisite = {
 			focus = geu_go4
 		}
@@ -853,7 +853,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go7
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_focus_mvlv_un_geu
 		prerequisite = {
 			focus = geu_go5
 		}
@@ -875,7 +875,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go8
-		icon = GFX_focus_generic_concessions
+		icon = GFX_focus_mvlv_propaganda_geu
 		prerequisite = {
 			focus = geu_go7
 		}
@@ -894,7 +894,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go9
-		icon = GFX_goal_demand_sudetenland
+		icon = GFX_focus_mvlv_expansion_geu
 		prerequisite = {
 			focus = geu_go6
 		}
@@ -941,7 +941,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go10
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_focus_mvlv_artillery_geu
 		prerequisite = {
 			focus = geu_go9
 		}
@@ -958,7 +958,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go11
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_focus_mvlv_economy_geu
 		prerequisite = {
 			focus = geu_go10
 			focus = geu_go8
@@ -976,7 +976,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go12
-		icon = GFX_goal_generic_consumer_goods
+		icon = GFX_focus_mvlv_command_geu
 		prerequisite = {
 			focus = geu_go11
 		}
@@ -996,7 +996,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go13
-		icon = GFX_goal_anschluss
+		icon = GFX_focus_mvlv_research_geu
 		prerequisite = {
 			focus = geu_go12
 		}
@@ -1015,7 +1015,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go14
-		icon = GFX_focus_hol_the_foundations_of_defense
+		icon = GFX_focus_mvlv_un_geu
 		prerequisite = {
 			focus = geu_go12
 		}
@@ -1037,7 +1037,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_go15
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_expansion_geu
 		prerequisite = {
 			focus = geu_go12
 		}
@@ -1057,7 +1057,7 @@ focus_tree = {
 	###########################################################################
 	focus = {
 		id = geu_ghard1
-		icon = GFX_focus_generic_coastal_fort
+		icon = GFX_focus_mvlv_hive_geu
 		prerequisite = {
 			focus = geu_rep3
 			focus = geu_go2
@@ -1095,7 +1095,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_ghard2
-		icon = GFX_focus_generic_the_giant_wakes
+		icon = GFX_focus_mvlv_army_geu
 		prerequisite = {
 			focus = geu_ghard1
 		}
@@ -1177,7 +1177,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_ghard3
-		icon = GFX_focus_generic_support_the_left_right
+		icon = GFX_focus_mvlv_tsf_geu
 		prerequisite = {
 			focus = geu_ghard1
 		}
@@ -1216,7 +1216,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_ghard4
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_focus_mvlv_economy_geu
 		prerequisite = {
 			focus = geu_ghard2
 		}
@@ -1313,7 +1313,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_ghard5
-		icon = GFX_focus_generic_army_tanks2
+		icon = GFX_focus_mvlv_army_geu
 		prerequisite = {
 			focus = geu_ghard4
 		}
@@ -1345,7 +1345,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_ghard8
-		icon = GFX_goal_tripartite_pact
+		icon = GFX_focus_mvlv_research_geu
 		prerequisite = {
 			focus = geu_ghard3
 		}
@@ -1364,7 +1364,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_ghard9		# 
-		icon = GFX_goal_tripartite_pact
+		icon = GFX_focus_mvlv_propaganda_geu
 		prerequisite = {
 			focus = geu_ghard3
 		}
@@ -1382,7 +1382,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_ghard10
-		icon = GFX_goal_generic_secret_weapon
+		icon = GFX_focus_mvlv_tactics_geu
 		prerequisite = {
 			focus = geu_ghard9
 			focus = geu_ghard8
@@ -1401,7 +1401,7 @@ focus_tree = {
 	######################################################################
 	focus = {
 		id = geu_kaihatu1
-		icon = GFX_goal_continuous_repairments
+		icon = GFX_focus_mvlv_radar_geu
 		x = 40
 		y = 0
 		cost = 5
@@ -1420,7 +1420,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu2
-		icon = GFX_goal_continuous_def_against_influence
+		icon = GFX_focus_mvlv_propaganda_geu
 		prerequisite = {
 			focus = geu_kaihatu1
 		}
@@ -1438,7 +1438,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu3
-		icon = GFX_goal_continuous_research
+		icon = GFX_focus_mvlv_expansion_geu
 		prerequisite = {
 			focus = geu_kaihatu2
 		}
@@ -1465,7 +1465,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu4
-		icon = GFX_goal_generic_air_production
+		icon = GFX_focus_mvlv_fortification_geu
 		prerequisite = {
 			focus = geu_kaihatu2
 		}
@@ -1493,7 +1493,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu5
-		icon = GFX_focus_generic_tungsten
+		icon = GFX_focus_mvlv_resources_geu
 		prerequisite = {
 			focus = geu_kaihatu3
 		}
@@ -1521,7 +1521,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu6
-		icon = GFX_focus_generic_steel
+		icon = GFX_focus_mvlv_resources_geu
 		prerequisite = {
 			focus = geu_kaihatu3
 		}
@@ -1549,7 +1549,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu7		# 
-		icon = GFX_goal_generic_production2
+		icon = GFX_focus_mvlv_army_geu
 		prerequisite = {
 			focus = geu_kaihatu4
 		}
@@ -1579,7 +1579,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu8
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_focus_mvlv_tsf_geu
 		prerequisite = {
 			focus = geu_kaihatu4
 		}
@@ -1601,7 +1601,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu9
-		icon = GFX_goal_generic_construction
+		icon = GFX_focus_mvlv_construction_geu
 		prerequisite = {
 			focus = geu_kaihatu1
 		}
@@ -1629,7 +1629,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu10
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_focus_mvlv_research_geu
 		prerequisite = {
 			focus = geu_kaihatu9
 		}
@@ -1661,7 +1661,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu11
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_mvlv_research_geu
 		prerequisite = {
 			focus = geu_kaihatu9
 		}
@@ -1693,7 +1693,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu12
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_mvlv_radar_geu
 		prerequisite = {
 			focus = geu_kaihatu10
 			focus = geu_kaihatu11
@@ -1718,7 +1718,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu13
-		icon = GFX_goal_generic_consumer_goods
+		icon = GFX_focus_mvlv_reconstruction_geu
 		prerequisite = {
 			focus = geu_kaihatu12
 		}
@@ -1751,7 +1751,7 @@ focus_tree = {
 	}
 	focus = {
 		id = geu_kaihatu14
-		icon = GFX_goal_generic_construct_civilian
+		icon = GFX_focus_mvlv_reconstruction_geu
 		prerequisite = {
 			focus = geu_kaihatu12
 		}

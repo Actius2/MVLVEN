@@ -18,7 +18,7 @@ focus_tree = {
 	#Arctic absolute defense zone
 	focus = {
 		id = EEA_I_1
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_fortification_eea
 		x = 3
 		y = 0
 		
@@ -45,7 +45,7 @@ focus_tree = {
 	#Add research slots
 	focus = {
 		id = EEA_I_2
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_focus_mvlv_research_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_I_1
@@ -74,7 +74,7 @@ focus_tree = {
 	#Plan to industrialize the Arctic front
 	focus = {
 		id = EEA_I_3
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_mvlv_factory_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_I_2
@@ -132,7 +132,7 @@ focus_tree = {
 	#Expand the production system
 	focus = {
 		id = EEA_I_4
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_focus_mvlv_factory_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_I_3
@@ -190,7 +190,7 @@ focus_tree = {
 	#Support for military production
 	focus = {
 		id = EEA_I_5
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_focus_mvlv_factory_eea
 		x = -2
 		y = 1
 		relative_position_id = EEA_I_4
@@ -227,7 +227,7 @@ focus_tree = {
 	#Ask the UN for cooperation
 	focus = {
 		id = EEA_I_6
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_focus_mvlv_un_eea
 		x = 2
 		y = 1
 		relative_position_id = EEA_I_4
@@ -248,7 +248,7 @@ focus_tree = {
 	#Deals with the West
 	focus = {
 		id = EEA_I_7
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_mvlv_diplomacy_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_I_4
@@ -295,7 +295,7 @@ focus_tree = {
 	#Reorganize the alliance
 	focus = {
 		id = EEA_P_1
-		icon = GFX_focus_generic_strike_at_democracy1
+		icon = GFX_focus_mvlv_diplomacy_eea
 		x = 11
 		y = 0
 		
@@ -312,7 +312,7 @@ focus_tree = {
 	#Steps toward East-West unification
 	focus = {
 		id = EEA_P_2_A
-		icon = GFX_focus_usa_guarantee_the_american_dream
+		icon = GFX_focus_mvlv_diplomacy_eea
 		x = -2
 		y = 1
 		relative_position_id = EEA_P_1
@@ -335,7 +335,7 @@ focus_tree = {
 	#Sharing military knowledge
 	focus = {
 		id = EEA_P_3_A
-		icon = GFX_focus_ger_oppose_hitler
+		icon = GFX_focus_mvlv_army_eea
 		x = -2
 		y = 1
 		relative_position_id = EEA_P_2_A
@@ -364,7 +364,7 @@ focus_tree = {
 	#Standardize Eastern and Western equipment
 	focus = {
 		id = EEA_P_4_A
-		icon = GFX_focus_RAJ_indian_gentlemen_offcers
+		icon = GFX_focus_mvlv_independence_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_2_A
@@ -407,7 +407,7 @@ focus_tree = {
 	#Research agreement
 	focus = {
 		id = EEA_P_5_A
-		icon = GFX_focus_research
+		icon = GFX_focus_mvlv_research_eea
 		x = 2
 		y = 1
 		relative_position_id = EEA_P_2_A
@@ -433,7 +433,7 @@ focus_tree = {
 	#The Iron Maiden
 	focus = {
 		id = EEA_P_6_AA
-		icon = GFX_focus_BEL_maritime_phoenix
+		icon = GFX_focus_mvlv_generic_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_4_A
@@ -515,7 +515,7 @@ focus_tree = {
 	#Beacon
 	focus = {
 		id = EEA_P_6_A
-		icon = GFX_focus_spr_torchbearers_of_tomorrow
+		icon = GFX_focus_mvlv_generic_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_6_AA
@@ -551,7 +551,7 @@ focus_tree = {
 	#Fulfillment
 	focus = {
 		id = EEA_P_7_A
-		icon = GFX_focus_rom_parties_end
+		icon = GFX_focus_mvlv_generic_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_6_A
@@ -583,7 +583,7 @@ focus_tree = {
 	#One Germany
 	focus = {
 		id = EEA_P_8_A
-		icon = GFX_focus_ger_revive_kaiserreich
+		icon = GFX_focus_mvlv_generic_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_7_A
@@ -621,7 +621,7 @@ focus_tree = {
 	#Rapprochement with the Soviet Union
 	focus = {
 		id = EEA_P_2_B
-		icon = GFX_goal_tfv_burn_the_royal_portraits
+		icon = GFX_focus_mvlv_fortification_eea
 		x = 2
 		y = 1
 		relative_position_id = EEA_P_1
@@ -650,7 +650,7 @@ focus_tree = {
 	#Industrial support
 	focus = {
 		id = EEA_P_2_BB
-		icon = GFX_goal_generic_air_production
+		icon = GFX_focus_mvlv_factory_eea
 		
 		x = 0
 		y = 1
@@ -691,7 +691,7 @@ focus_tree = {
 	#An equal relationship
 	focus = {
 		id = EEA_P_3_B
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_focus_mvlv_diplomacy_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_2_BB
@@ -715,7 +715,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_P_4_B
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_focus_mvlv_army_eea
 		x = -2
 		y = 1
 		relative_position_id = EEA_P_3_B
@@ -745,7 +745,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_P_5_B
-		icon = GFX_focus_generic_combined_arms
+		icon = GFX_focus_mvlv_tactics_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_3_B
@@ -783,7 +783,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_P_6_B
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_focus_mvlv_factory_eea
 		x = 2
 		y = 1
 		relative_position_id = EEA_P_3_B
@@ -819,7 +819,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_P_7_B
-		icon = GFX_goal_generic_air_production
+		icon = GFX_focus_mvlv_tsf_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_5_B
@@ -841,7 +841,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_P_8_B
-		icon = GFX_focus_generic_diplomatic_treaty
+		icon = GFX_focus_mvlv_hive_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_P_7_B
@@ -864,7 +864,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_P_9
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_focus_mvlv_reconstruction_eea
 		x = 1
 		y = 1
 		relative_position_id = EEA_P_8_A
@@ -912,7 +912,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_1
-		icon = GFX_goal_support_fourth_int
+		icon = GFX_focus_mvlv_hive_eea
 		x = 19
 		y = 0
 		
@@ -928,7 +928,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_2
-		icon = GFX_goal_generic_production
+		icon = GFX_focus_mvlv_army_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_M_1
@@ -963,7 +963,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_3_A
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_focus_mvlv_generic_eea
 		x = -2
 		y = 1
 		relative_position_id = EEA_M_2
@@ -996,7 +996,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_4_A
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_focus_mvlv_generic_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_M_3_A
@@ -1019,7 +1019,7 @@ focus_tree = {
 
 	focus = {
 		id = EEA_M_5_A
-		icon = GFX_goal_generic_air_fighter
+		icon = GFX_focus_mvlv_generic_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_M_4_A
@@ -1048,7 +1048,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_3_B
-		icon = GFX_focus_generic_provoke_border_clashes
+		icon = GFX_focus_mvlv_generic_eea
 		x = 2
 		y = 1
 		relative_position_id = EEA_M_2
@@ -1080,7 +1080,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_4_B
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_generic_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_M_3_B
@@ -1100,7 +1100,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_5_B
-		icon = GFX_goal_continuous_reduce_training_time
+		icon = GFX_focus_mvlv_factory_eea
 		x = 0
 		y = 1
 		relative_position_id = EEA_M_4_B
@@ -1128,7 +1128,7 @@ focus_tree = {
 	
 	focus = {
 		id = EEA_M_6
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_focus_mvlv_un_eea
 		x = 2
 		y = 1
 		relative_position_id = EEA_M_5_A
@@ -1165,7 +1165,7 @@ focus_tree = {
 	# Take back command
 	focus = {
 		id = EEA_M_7
-		icon = GFX_focus_por_workers_of_iberia
+		icon = GFX_focus_mvlv_command_eea
 		x = -1
 		y = 1
 		relative_position_id = EEA_P_8_B

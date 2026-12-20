@@ -22,7 +22,7 @@ focus_tree = {
 	focus = {
 #Homeland defense
 		id = ose_first
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_focus_mvlv_refugee_ose
 		available = {
 		}
 		x = 18
@@ -42,7 +42,7 @@ focus_tree = {
 	focus = {
 #Humanity's factory
 		id = ose_eco
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_mvlv_factory_ose
 		prerequisite = {
 			focus = ose_first
 		}
@@ -113,7 +113,7 @@ focus_tree = {
 	focus = {
 #Re-employment
 		id = ose_eco2_1
-		icon = GFX_focus_secret_rearmament
+		icon = GFX_focus_mvlv_food_ose
 		prerequisite = {
 			focus = ose_eco
 		}
@@ -131,7 +131,7 @@ focus_tree = {
 	focus = {
 #Tactics institute
 		id = ose_eco2_2
-		icon = GFX_goal_rhineland
+		icon = GFX_focus_mvlv_research_ose
 		prerequisite = {
 			focus = ose_eco2_1
 		}
@@ -172,7 +172,7 @@ focus_tree = {
 	focus = {
 #Project AAX
 		id = ose_eco2_3
-		icon = GFX_goal_generic_amphibious_assault
+		icon = GFX_focus_mvlv_hive_ose
 		prerequisite = {
 			focus = ose_eco2_1
 		}
@@ -226,7 +226,7 @@ focus_tree = {
 	focus = {
 #Great factory conversion
 		id = ose_eco2_4
-		icon = GFX_goal_continuous_boost_freedom
+		icon = GFX_focus_mvlv_factory_ose
 		prerequisite = {
 			focus = ose_eco2_1
 		}
@@ -333,7 +333,7 @@ focus_tree = {
 	focus = {
 #Great military factory
 		id = ose_eco2_5
-		icon = GFX_focus_SWE_landsverk
+		icon = GFX_focus_mvlv_factory_ose
 		prerequisite = {
 			focus = ose_eco2_2
 			focus = ose_eco2_3
@@ -393,7 +393,7 @@ focus_tree = {
 	focus = {
 #Great civilian factory
 		id = ose_eco2_6
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_mvlv_factory_ose
 		prerequisite = {
 			focus = ose_eco2_2
 			focus = ose_eco2_3
@@ -455,7 +455,7 @@ focus_tree = {
 	focus = {
 #Great transport network -> great ammunition factory
 		id = ose_eco2_7
-		icon = GFX_goal_generic_occupy_start_war
+		icon = GFX_focus_mvlv_factory_ose
 		prerequisite = {
 			focus = ose_eco2_2
 			focus = ose_eco2_3
@@ -562,7 +562,7 @@ focus_tree = {
 	focus = {
 #UN expeditionary force
 		id = ose_eco2_8
-		icon = GFX_focus_prc_infiltration
+		icon = GFX_focus_mvlv_army_ose
 		prerequisite = {
 			focus = ose_eco2_7
 		}
@@ -605,7 +605,7 @@ focus_tree = {
 	focus = {
 #Rely on the UN
 		id = ose_eco2_9
-		icon = GFX_focus_wonderweapons
+		icon = GFX_focus_mvlv_un_ose
 		prerequisite = {
 			focus = ose_eco2_7
 		}
@@ -638,7 +638,7 @@ focus_tree = {
 	focus = {
 #Austerity living
 		id = ose_eco2_10
-		icon = GFX_goal_generic_consumer_goods
+		icon = GFX_focus_mvlv_liberation_ose
 		prerequisite = {
 			focus = ose_eco2_7
 		}
@@ -669,7 +669,7 @@ focus_tree = {
 	focus = {
 #Naturalizing refugees
 		id = ose_eco2_11
-		icon = GFX_focus_ger_reichskommisariats
+		icon = GFX_focus_mvlv_refugee_ose
 		prerequisite = {
 			focus = ose_eco2_9
 		}
@@ -696,7 +696,7 @@ focus_tree = {
 	focus = {
 #Conscription of former refugees
 		id = ose_eco2_12
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_focus_mvlv_refugee_ose
 		prerequisite = {
 			focus = ose_eco2_11
 		}
@@ -715,7 +715,7 @@ focus_tree = {
 	focus = {
 #Benefit payments
 		id = ose_eco2_13
-		icon = GFX_goal_generic_neutrality_focus
+		icon = GFX_focus_mvlv_liberation_ose
 		prerequisite = {
 			focus = ose_eco2_11
 		}
@@ -738,7 +738,7 @@ focus_tree = {
 	focus = {
 #A new homeland
 		id = ose_eco2_14
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_mvlv_refugee_ose
 		prerequisite = {
 			focus = ose_eco2_13
 			focus = ose_eco2_12
@@ -761,7 +761,7 @@ focus_tree = {
 #This route breaks the comprehensive evaluation exercise flag here (the UN can skip the comprehensive evaluation NF).
 #In addition, the refugee front's active units barely take part = far less damage than in canon (reconstruction is still needed). Reconstruction can also be taken, in the sense of Princess Yui's return flag.
 		id = ose_war
-		icon = GFX_goal_generic_political_pressure
+		icon = GFX_focus_mvlv_research_ose
 		prerequisite = {
 			focus = ose_first
 		}
@@ -788,7 +788,7 @@ focus_tree = {
 	focus = {
 #Semi-forced labor law
 		id = ose_war3_1
-		icon = GFX_focus_CZE_german_puppet
+		icon = GFX_focus_mvlv_research_ose
 		prerequisite = {
 			focus = ose_war
 		}
@@ -809,7 +809,7 @@ focus_tree = {
 	focus = {
 #Focus on artillery -> the right person in the right place
 		id = ose_war3_2
-		icon = GFX_focus_generic_infiltration
+		icon = GFX_focus_mvlv_liberation_ose
 		prerequisite = {
 			focus = ose_war3_1
 		}
@@ -836,7 +836,7 @@ focus_tree = {
 	focus = {
 #Tactics institute -> forced conscription of exiled Eishi
 		id = ose_war3_3
-		icon = GFX_focus_SOV_penal_battalions
+		icon = GFX_focus_mvlv_tsf_ose
 		prerequisite = {
 			focus = ose_war3_1
 		}
@@ -866,7 +866,7 @@ focus_tree = {
 	focus = {
 #Focus on TSFs
 		id = ose_war3_4
-		icon = GFX_goal_generic_navy_doctrines_tactics
+		icon = GFX_focus_mvlv_tsf_ose
 		prerequisite = {
 			focus = ose_war3_1
 		}
@@ -896,7 +896,7 @@ focus_tree = {
 	focus = {
 #Focus on tanks
 		id = ose_war3_5
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_mvlv_armor_ose
 		prerequisite = {
 			focus = ose_war3_2
 		}
@@ -927,7 +927,7 @@ focus_tree = {
 	focus = {
 #AL shell factory
 		id = ose_war3_6
-		icon = GFX_goal_generic_air_fighter
+		icon = GFX_focus_mvlv_artillery_ose
 		prerequisite = {
 			focus = ose_war3_2
 		}
@@ -979,7 +979,7 @@ focus_tree = {
 	focus = {
 #Focus on the navy -> leaking prototype TSFs
 		id = ose_war3_7
-		icon = GFX_goal_generic_amphibious_assault
+		icon = GFX_focus_mvlv_tsf_ose
 		prerequisite = {
 			focus = ose_war3_2
 			focus = ose_war3_3
@@ -1042,7 +1042,7 @@ focus_tree = {
 	focus = {
 #Making good use of refugees -> founding new research institutes
 		id = ose_war3_8
-		icon = GFX_focus_research2
+		icon = GFX_focus_mvlv_research_ose
 		prerequisite = {
 			focus = ose_war3_6
 		}
@@ -1065,7 +1065,7 @@ focus_tree = {
 	focus = {
 #Refugee tank factory
 		id = ose_war3_9
-		icon = GFX_focus_generic_combined_arms
+		icon = GFX_focus_mvlv_armor_ose
 		prerequisite = {
 			focus = ose_war3_6
 		}
@@ -1091,7 +1091,7 @@ focus_tree = {
 	focus = {
 #Refugee TSF factory
 		id = ose_war3_10
-		icon = GFX_focus_generic_army_tanks2
+		icon = GFX_focus_mvlv_tsf_ose
 		prerequisite = {
 			focus = ose_war3_6
 		}
@@ -1118,7 +1118,7 @@ focus_tree = {
 	focus = {
 #A long-held wish fulfilled
 		id = ose_war3_11A
-		icon = GFX_focus_usa_guarantee_the_american_dream
+		icon = GFX_focus_mvlv_liberation_ose
 		prerequisite = {
 			focus = ose_war3_9
 			focus = ose_war3_10
@@ -1168,7 +1168,7 @@ focus_tree = {
 	focus = {
 #Fruits of innovation -> for the world
 		id = ose_war3_11
-		icon = GFX_focus_SOV_merge_plants
+		icon = GFX_focus_mvlv_un_ose
 		prerequisite = {
 			focus = ose_war3_11A
 		}
@@ -1196,7 +1196,7 @@ focus_tree = {
 	focus = {
 #The time draws near
 		id = ose_ghard1
-		icon = GFX_goal_generic_propaganda
+		icon = GFX_focus_mvlv_fortification_ose
 		available = {
 			NOT = {
 				AND = {
@@ -1233,7 +1233,7 @@ focus_tree = {
 	focus = {
 #Emergency call-up
 		id = ose_ghard2
-		icon = GFX_focus_SOV_mobilization_plan
+		icon = GFX_focus_mvlv_army_ose
 		prerequisite = {
 			focus = ose_ghard1
 		}
@@ -1256,7 +1256,7 @@ focus_tree = {
 	focus = {
 #Emergency factory seizure
 		id = ose_ghard3
-		icon = GFX_focus_DEN_no_regulations
+		icon = GFX_focus_mvlv_factory_ose
 		prerequisite = {
 			focus = ose_ghard1
 		}
@@ -1325,7 +1325,7 @@ focus_tree = {
 	focus = {
 #Stop the landing
 		id = ose_ghard4
-		icon = GFX_goal_generic_fortify_city
+		icon = GFX_focus_mvlv_hive_ose
 		prerequisite = {
 			focus = ose_ghard2
 		}
@@ -1371,7 +1371,7 @@ focus_tree = {
 	focus = {
 #UN emergency support
 		id = ose_ghard5
-		icon = GFX_focus_BRA_the_polaca
+		icon = GFX_focus_mvlv_un_ose
 		prerequisite = {
 			focus = ose_ghard3
 		}
@@ -1411,7 +1411,7 @@ focus_tree = {
 	focus = {
 #Three-shift system
 		id = OSE_AllInProduction
-		icon = GFX_focus_generic_modernize_industry
+		icon = GFX_focus_mvlv_fortification_ose
 		x = 0
 		y = 1
 		relative_position_id = ose_ghard5
@@ -1431,7 +1431,7 @@ focus_tree = {
 	focus = {
 # Buy retired TSFs
 		id = OSE_PurchaseRetiredTSF
-		icon = GFX_focus_NOR_rikstanken
+		icon = GFX_focus_mvlv_tsf_ose
 		
 		x = 0
 		y = 1
@@ -1467,7 +1467,7 @@ focus_tree = {
 	focus = {
 #Demand a TSF manufacturing license
 		id = OSE_DemandTSFProductionLicense
-		icon = GFX_goal_generic_production2
+		icon = GFX_focus_mvlv_tsf_ose
 		x = 0
 		y = 1
 		relative_position_id = OSE_PurchaseRetiredTSF

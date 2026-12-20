@@ -24,7 +24,7 @@ focus_tree = {
 	#Operation Lucifer
 	focus = {
 		id = mvlv_jap_nf1
-		icon = GFX_focus_spr_torchbearers_of_tomorrow
+		icon = GFX_focus_mvlv_liberation_jap
 		x = 25
 		y = 0
 		cost = 1.00
@@ -63,7 +63,7 @@ focus_tree = {
 	#Reconstruction plan
 	focus = {
 		id = mvlv_jap_nf2
-		icon = GFX_goal_continuous_non_factory_construct
+		icon = GFX_focus_mvlv_reconstruction_jap
 		x = -2
 		y = 1
 		relative_position_id = mvlv_jap_nf1
@@ -84,7 +84,7 @@ focus_tree = {
 	#Skilled civil engineers
 	focus = {
 		id = mvlv_jap_nf3
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_mvlv_research_jap
 		x = -4
 		y = 1
 		relative_position_id = mvlv_jap_nf2
@@ -103,7 +103,7 @@ focus_tree = {
 	#Outstanding railway technology
 	focus = {
 		id = mvlv_jap_nf4
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_mvlv_research_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf3
@@ -126,7 +126,7 @@ focus_tree = {
 	#Optimizing custom units
 	focus = {
 		id = mvlv_jap_nf5
-		icon = GFX_focus_jap_manchurian_project
+		icon = GFX_focus_mvlv_generic_jap
 		x = 2
 		y = 1
 		relative_position_id = mvlv_jap_nf1
@@ -152,7 +152,7 @@ focus_tree = {
 	#Project XFJ
 	focus = {
 		id = mvlv_jap_nf6
-		icon = GFX_focus_attack_australia
+		icon = GFX_focus_mvlv_tsf_jap
 		x = 6
 		y = 1
 		relative_position_id = mvlv_jap_nf2
@@ -182,7 +182,7 @@ focus_tree = {
 	#Domestic reconstruction
 	focus = {
 		id = mvlv_jap_nf7
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_focus_mvlv_reconstruction_jap
 		x = 2
 		y = 2
 		relative_position_id = mvlv_jap_nf2
@@ -207,7 +207,7 @@ focus_tree = {
 	#Japan Strategic Research Society
 	focus = {
 		id = mvlv_jap_nf8
-		icon = GFX_focus_generic_japanese_imperial_glory
+		icon = GFX_focus_mvlv_tactics_jap
 		x = -1
 		y = 2
 		relative_position_id = mvlv_jap_nf7
@@ -233,7 +233,7 @@ focus_tree = {
 	#Political reorganization
 	focus = {
 		id = mvlv_jap_nf9
-		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		icon = GFX_focus_mvlv_politics_jap
 		x = 1
 		y = 2
 		relative_position_id = mvlv_jap_nf7
@@ -254,7 +254,7 @@ focus_tree = {
 	#Empire of the Imperial Guard
 	focus = {
 		id = mvlv_jap_nf10
-		icon = GFX_focus_jap_spiritual_mobilization
+		icon = GFX_focus_mvlv_fortification_jap
 		x = 0
 		y = 2
 		relative_position_id = mvlv_jap_nf8
@@ -299,7 +299,7 @@ focus_tree = {
 	#Restoration of the Shogun
 	focus = {
 		id = mvlv_jap_nf11
-		icon = GFX_focus_man_claim_the_mandate_of_heaven
+		icon = GFX_focus_mvlv_reconstruction_jap
 		x = 0
 		y = 2
 		relative_position_id = mvlv_jap_nf9
@@ -333,7 +333,7 @@ focus_tree = {
 	#Railgun test
 	focus = {
 		id = mvlv_jap_nf12
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_focus_mvlv_artillery_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf6
@@ -359,7 +359,7 @@ focus_tree = {
 	#Japan-Soviet mutual agreement
 	focus = {
 		id = mvlv_jap_nf13
-		icon = GFX_focus_generic_socialist_science
+		icon = GFX_focus_mvlv_diplomacy_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf12
@@ -390,7 +390,7 @@ focus_tree = {
 	#European exchange deployment
 	focus = {
 		id = mvlv_jap_nf14
-		icon = GFX_focus_chi_british_cooperation
+		icon = GFX_focus_mvlv_generic_jap
 		x = -4
 		y = 1
 		relative_position_id = mvlv_jap_nf7
@@ -423,7 +423,7 @@ focus_tree = {
 	#Fortify the west
 	focus = {
 		id = mvlv_jap_nf15
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_fortification_jap
 		x = -2
 		y = 1
 		relative_position_id = mvlv_jap_nf7
@@ -463,7 +463,7 @@ focus_tree = {
 	#Fortify the north
 	focus = {
 		id = mvlv_jap_nf16
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_fortification_jap
 		x = 2
 		y = 1
 		relative_position_id = mvlv_jap_nf7
@@ -503,7 +503,7 @@ focus_tree = {
 	#East Asian aid
 	focus = {
 		id = mvlv_jap_nf17
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_diplomacy_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf4
@@ -535,7 +535,7 @@ focus_tree = {
 	#Activate the Greater East Asia Belt
 	focus = {
 		id = mvlv_jap_nf17_b
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_generic_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf17
@@ -640,7 +640,7 @@ focus_tree = {
 	#Greater East Asia Belt defense line
 	focus = {
 		id = mvlv_jap_nf17_a
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_fortification_jap
 		x = -2
 		y = 1
 		relative_position_id = mvlv_jap_nf17
@@ -689,7 +689,7 @@ focus_tree = {
 	#Japan-Europe technology agreement
 	focus = {
 		id = mvlv_jap_nf18
-		icon = GFX_goal_tfv_strengthen_commonwealth_ties
+		icon = GFX_focus_mvlv_research_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf14
@@ -727,7 +727,7 @@ focus_tree = {
 	#A reborn Empire of Japan
 	focus = {
 		id = mvlv_jap_nf19
-		icon = GFX_focus_jap_pacific_guardian
+		icon = GFX_focus_mvlv_generic_jap
 		x = 1
 		y = 1
 		relative_position_id = mvlv_jap_nf10

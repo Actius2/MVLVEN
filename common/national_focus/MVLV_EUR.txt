@@ -11,7 +11,7 @@ focus_tree = {
 	focus = {
 		# Strengthen the strait defense line
 		id = EUR_FortifyChannelDefence
-		icon = GFX_goal_generic_fortify_city
+		icon = GFX_focus_mvlv_fortification_eur
 		cost = 1
 		x = 10
 		y = 0
@@ -28,7 +28,7 @@ focus_tree = {
 	focus = {
 		# Rebuild London
 		id = EUR_RebuildLondon
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_mvlv_reconstruction_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_FortifyChannelDefence
@@ -56,7 +56,7 @@ focus_tree = {
 	focus = {
 		# Fortify Sicily
 		id = EUR_ReinforceSicily
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_fortification_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_RebuildLondon
@@ -80,7 +80,7 @@ focus_tree = {
 	focus = {
 		# EU Command
 		id = EUR_JointEuroCommand
-		icon = GFX_goal_generic_dangerous_deal
+		icon = GFX_focus_mvlv_command_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_ReinforceSicily
@@ -99,7 +99,7 @@ focus_tree = {
 	focus = {
 		# Trade with the African Union
 		id = EUR_aDealMadewithAfrica
-		icon = GFX_goal_generic_production2
+		icon = GFX_focus_mvlv_generic_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_JointEuroCommand
@@ -127,7 +127,7 @@ focus_tree = {
 	focus = {
 		# Intelligence exchange
 		id = EUR_exchangeIntel
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_focus_mvlv_intelligence_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_aDealMadewithAfrica
@@ -149,7 +149,7 @@ focus_tree = {
 	}
 	focus = {
 		id = EUR_NorthAfricaArmyGroup
-		icon = GFX_goal_demand_sudetenland
+		icon = GFX_focus_mvlv_army_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_exchangeIntel
@@ -210,7 +210,7 @@ focus_tree = {
 	focus = {
 		# Cooperation with the UN
 		id = EUR_CoopWithUN
-		icon = GFX_goal_generic_scientific_exchange
+		icon = GFX_focus_mvlv_un_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_JointEuroCommand
@@ -227,7 +227,7 @@ focus_tree = {
 	focus = {
 		# Voluntarily increase cost sharing
 		id = EUR_IncreaseOurShare
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_mvlv_diplomacy_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_CoopWithUN
@@ -248,7 +248,7 @@ focus_tree = {
 	focus = {
 		# Secretly take part in AL4
 		id = EUR_ParticipateinAL4
-		icon = GFX_focus_research
+		icon = GFX_focus_mvlv_alternative_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_IncreaseOurShare
@@ -266,7 +266,7 @@ focus_tree = {
 	focus = {
 		# Draw closer to Eastern Europe
 		id = EUR_IntimateEEA
-		icon = GFX_goal_generic_war_with_comintern
+		icon = GFX_focus_mvlv_diplomacy_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_JointEuroCommand
@@ -295,7 +295,7 @@ focus_tree = {
 	focus = {
 		# Provide aid
 		id = EUR_OfferAid
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_focus_mvlv_diplomacy_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_IntimateEEA
@@ -319,7 +319,7 @@ focus_tree = {
 	focus = {
 		# Provide European TSFs
 		id = EUR_OfferEuroMadeTSF
-		icon = GFX_goal_generic_construct_civilian
+		icon = GFX_focus_mvlv_tsf_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_OfferAid
@@ -358,7 +358,7 @@ focus_tree = {
 	focus = {
 		# Increase consumer goods quotas
 		id = EUR_IncreaseConsumableGoods
-		icon = GFX_goal_generic_consumer_goods
+		icon = GFX_focus_mvlv_economy_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_OfferEuroMadeTSF
@@ -379,7 +379,7 @@ focus_tree = {
 	focus = {
 		# Tactical exchange
 		id = EUR_ExchangeTactics
-		icon = GFX_goal_generic_military_deal
+		icon = GFX_focus_mvlv_tactics_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_IncreaseConsumableGoods
@@ -405,7 +405,7 @@ focus_tree = {
 	focus = {
 		# Political influence
 		id = EUR_PoliticalAffection
-		icon = GFX_goal_generic_improve_relations
+		icon = GFX_focus_mvlv_politics_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_ExchangeTactics
@@ -432,7 +432,7 @@ focus_tree = {
 	focus = {
 		# Reconcile ideological differences
 		id = EUR_ReconcilingIdeologyDifference
-		icon = GFX_goal_tripartite_pact
+		icon = GFX_focus_mvlv_generic_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_PoliticalAffection
@@ -456,7 +456,7 @@ focus_tree = {
 	focus = {
 		# A true European union
 		id = EUR_TheTrueEuropeanUnion
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_focus_mvlv_liberation_eur
 		available = {
 			OR = {
 				EEA = {
@@ -489,7 +489,7 @@ focus_tree = {
 	focus = {
 		# Distance from Eastern Europe
 		id = EUR_AlienateEEA
-		icon = GFX_goal_anti_comintern_pact
+		icon = GFX_focus_mvlv_refugee_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_JointEuroCommand
@@ -510,7 +510,7 @@ focus_tree = {
 	focus = {
 		# Limited help
 		id = EUR_LimitedAid
-		icon = GFX_goal_generic_neutrality_focus
+		icon = GFX_focus_mvlv_diplomacy_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_AlienateEEA
@@ -534,7 +534,7 @@ focus_tree = {
 	focus = {
 		# Move closer to the United States
 		id = EUR_IntimateUSA
-		icon = GFX_goal_anschluss
+		icon = GFX_focus_mvlv_diplomacy_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_LimitedAid
@@ -551,7 +551,7 @@ focus_tree = {
 	focus = {
 		# Combat data trade
 		id = EUR_ExchangeCombatData
-		icon = GFX_goal_molotov_ribbentrop_pact
+		icon = GFX_focus_mvlv_artillery_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_IntimateUSA
@@ -584,7 +584,7 @@ focus_tree = {
 	focus = {
 		# American aid
 		id = EUR_AidFromUS
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_focus_mvlv_diplomacy_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_ExchangeCombatData
@@ -605,7 +605,7 @@ focus_tree = {
 	focus = {
 		# Expand orbital forces
 		id = EUR_ExpandOrbitalDivers
-		icon = GFX_goal_generic_air_doctrine
+		icon = GFX_focus_mvlv_orbital_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_AidFromUS
@@ -624,7 +624,7 @@ focus_tree = {
 	focus = {
 		# Aid Canada
 		id = EUR_AidCanada
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_LimitedAid
@@ -648,7 +648,7 @@ focus_tree = {
 	focus = {
 		# Invest in industry in the Canadian leased territory
 		id = EUR_CanadaIndustrialInvestment
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_mvlv_refugee_eur
 		cost = 10
 		prerequisite = {
 			focus = EUR_AidCanada
@@ -670,7 +670,7 @@ focus_tree = {
 	focus = {
 		# Lessons from the defense of London
 		id = EUR_LessonsFromBattleofLondon
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_focus_mvlv_fortification_eur
 		cost = 5
 		x = 23
 		y = 0
@@ -684,7 +684,7 @@ focus_tree = {
 	focus = {
 		# Reflect on the continental campaign
 		id = EUR_ReflectOnBattleofEurope
-		icon = GFX_goal_generic_major_war
+		icon = GFX_focus_mvlv_liberation_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_LessonsFromBattleofLondon
@@ -709,7 +709,7 @@ focus_tree = {
 	focus = {
 		# Bring in the A-10 production line
 		id = EUR_ImportA10ProductionLine
-		icon = GFX_goal_generic_production
+		icon = GFX_focus_mvlv_factory_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_ReflectOnBattleofEurope
@@ -729,7 +729,7 @@ focus_tree = {
 	focus = {
 		# Invest in the A-12 project
 		id = EUR_InvestInA12Development
-		icon = GFX_goal_generic_navy_doctrines_tactics
+		icon = GFX_focus_mvlv_economy_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_ImportA10ProductionLine
@@ -753,7 +753,7 @@ focus_tree = {
 	focus = {
 		# Spread Cerberus tactics
 		id = EUR_PromoteJA44Tactic
-		icon = GFX_goal_generic_special_forces
+		icon = GFX_focus_mvlv_tactics_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_ReflectOnBattleofEurope
@@ -770,7 +770,7 @@ focus_tree = {
 	focus = {
 		# New knight training
 		id = EUR_TheNewGenKnights
-		icon = GFX_goal_generic_secret_weapon
+		icon = GFX_focus_mvlv_army_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_PromoteJA44Tactic
@@ -787,7 +787,7 @@ focus_tree = {
 	focus = {
 		# Support cannon improvements
 		id = EUR_ImproveMk57Cannon
-		icon = GFX_goal_generic_army_artillery
+		icon = GFX_focus_mvlv_artillery_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_TheNewGenKnights
@@ -804,7 +804,7 @@ focus_tree = {
 	focus = {
 		# Deploy augmented humans in trial battles
 		id = EUR_DeployModifiedHuman
-		icon = GFX_goal_generic_special_forces
+		icon = GFX_focus_mvlv_research_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_ReflectOnBattleofEurope
@@ -824,7 +824,7 @@ focus_tree = {
 	focus = {
 		# Advanced battlefield medicine
 		id = EUR_AdvancedFieldMedicalTreatment
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_focus_mvlv_medicine_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_DeployModifiedHuman
@@ -841,7 +841,7 @@ focus_tree = {
 	focus = {
 		# Limited use of human augmentation technology
 		id = EUR_LimitedUsageOfHumanModification
-		icon = GFX_goal_generic_territory_or_war
+		icon = GFX_focus_mvlv_research_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_AdvancedFieldMedicalTreatment
@@ -858,7 +858,7 @@ focus_tree = {
 	focus = {
 		# Military exchange with Japan
 		id = EUR_MilitaryCooperationWithJapan
-		icon = GFX_goal_generic_military_deal
+		icon = GFX_focus_mvlv_army_eur
 		cost = 5
 		prerequisite = {
 			focus = EUR_ReflectOnBattleofEurope
