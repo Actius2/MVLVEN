@@ -3,10 +3,6 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_modifiers_radiation_state_modifier_X"
-		textureFile = "gfx/interface/state_modifiers/mvlv_strait_blast.dds"
-	}
-	spriteType = {
-		name = "GFX_modifiers_mvlv_gravity_anomaly"
-		textureFile = "gfx/interface/state_modifiers/mvlv_gravity_anomaly.dds"
+		textureFile = "gfx/interface/state_modifiers/modifiers_radiation_state_modifier.dds"
 	}
 }

@@ -29,10 +29,10 @@
 #	category = air
 #	category = country
 #}
-mvlv_gravity_anomaly_level = {
+radiation_level_modificator = {
 	color_type = bad
 	value_type = number
-	precision = 2
+	precision = 4
 	postfix = none
 	category = state
 }
