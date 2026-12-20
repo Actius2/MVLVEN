@@ -229,27 +229,6 @@ STORY = [
      [("Release them. Let our people remember.", "add_war_support = 0.04"),
       ("They are military secrets.", "add_political_power = 25")]),
 
-    # BETA side
-    (41, ["tag = BET", "date > 1999.9.1"], "hive_horizon",
-     "Directive Unchanged",
-     "Resource extraction across the Eurasian landmass continues. Carbon-based disturbances persist along the edges of the mining zone. They are classed as a natural hazard and are being handled the way all hazards are: by sending more units.",
-     [("Continue extraction.", "")]),
-    (42, ["tag = BET", "date > 2000.6.1"], "hive_horizon",
-     "Priority: Computation",
-     "Analysis of destroyed units shows that most disturbances come from structures with high computing capacity. Their removal has been given higher priority. No other change to the directive is needed.",
-     [("Prioritise computation nodes.", "")]),
-    (43, ["tag = BET", "has_global_flag = mvlv_canon_any_hive_lost"], "hive_horizon",
-     "Node Severed",
-     "A mining facility has stopped answering. Its reaction core has been removed by the carbon-based disturbance. This has never happened before. The loss has been reported to the superior hive and a replacement has been scheduled.",
-     [("Report to the superior.", "")]),
-    (44, ["tag = BET", "country_exists = UNI", "UNI = { has_completed_focus = UNI_00_unit }"], "hive_horizon",
-     "The Yokohama Signal",
-     "A data stream of unusual structure is being received from the facility at Yokohama. It describes the disturbance in great detail, as if it were an organised system. The Original Hive is processing it.",
-     [("Process the data.", "")]),
-    (45, ["tag = BET", "has_global_flag = MVLV_ouka_end_flag"], "hive_horizon",
-     "Answer from Above",
-     "The Original Hive at Kashgar has fallen silent. Surface units on Earth are without coordination. A signal from the Moon has been received. The superior hive has acknowledged the loss and will issue new orders in time.",
-     [("Await new orders.", "")]),
 ]
 
 # ---------------------------------------------------------------------------
