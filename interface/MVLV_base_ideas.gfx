@@ -1,0 +1,178 @@
+# MVLVEN's additions to the base game's ideas.gfx. The base-game file itself is no longer
+# overridden, so every sprite added by later patches keeps loading.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_joseph_goebbels"
+		texturefile = "gfx/interface/ideas/idea_joseph_goebbels.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_rudolf_hess"
+		texturefile = "gfx/interface/ideas/idea_rudolf_hess.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_heinrich_himmler"
+		texturefile = "gfx/interface/ideas/idea_heinrich_himmler.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_george_vi"
+		texturefile = "gfx/interface/ideas/idea_george_vi.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_victor_emmanuel"
+		texturefile = "gfx/interface/ideas/idea_victor_emmanuel.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_alfredo_guzzoni"
+		texturefile = "gfx/interface/ideas/idea_alfredo_guzzoni.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_alexander_yegorov"
+		texturefile = "gfx/interface/ideas/idea_alexander_yegorov.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_vasily_blucher"
+		texturefile = "gfx/interface/ideas/idea_vasily_blucher.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_Rheinmetall_AG"
+		texturefile = "gfx/interface/ideas/RM.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_Eurofighter"
+		texturefile = "gfx/interface/ideas/EF.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_saag"
+		texturefile = "gfx/interface/ideas/SG.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_Paravia_Industrial"
+		texturefile = "gfx/interface/ideas/Panavia.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_Dassault"
+		texturefile = "gfx/interface/ideas/DA.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_chi_h_h_kung"
+		texturefile = "gfx/interface/ideas/idea_generic_political_advisor_asia_1.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_chi_chiang_ching_kuo"
+		texturefile = "gfx/interface/ideas/idea_generic_political_advisor_asia_2.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_chi_chen_yi"
+		texturefile = "gfx/interface/ideas/idea_generic_political_advisor_asia_3.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_CHI_gao_zihang"
+		texturefile = "gfx/interface/ideas/idea_generic_army_asia_3.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_political_advisor_south_america_1.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_political_advisor_south_america_2.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_political_advisor_south_america_3.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_army_south_america_3.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_army_south_america_1.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_navy_south_america_1.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_navy_south_america_3.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_air_south_america_2.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_army_art_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_army_south_america_2.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_army_log_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_army_south_america_3.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_navy_south_america_2.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_air_south_america_1.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_army_south_america_1.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_navy_south_america_1.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_air_south_america_3.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_south_american_2d"
+		texturefile = "gfx/interface/ideas/idea_generic_air_south_america_2.dds"
+		}
+
+	spriteType = {
+		name = "GFX_idea_hol_wilhelmina"
+		texturefile = "gfx/interface/ideas/idea_hol_wilhelmina.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_idea_italy_mario_roatta"
+		texturefile = "gfx/interface/ideas/idea_italy_mario_roatta.dds"
+		}
+}

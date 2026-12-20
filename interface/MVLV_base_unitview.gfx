@@ -1,0 +1,15 @@
+# MVLVEN's additions to the base game's unitview.gfx. The base-game file itself is no longer
+# overridden, so every sprite added by later patches keeps loading.
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_unit_level_v"
+		texturefile = "gfx/interface/unit_level_v.dds"
+		noOfFrames = 5
+		}
+
+	SpriteType = {
+		name = "GFX_unit_level_air"
+		texturefile = "gfx/interface/unit_level_air.dds"
+		noOfFrames = 5
+		}
+}

@@ -1,0 +1,18 @@
+# MVLVEN's additions to the base game's decisions.gfx. The base-game file itself is no longer
+# overridden, so every sprite added by later patches keeps loading.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_decision_MEX_decision_remove_cristero_flag_democratic"
+		texturefile = "gfx/interface/decisions/decision_change_flag_mex_revert.dds"
+		}
+
+	spriteType = {
+		name = "GFX_decision_MEX_decision_remove_cristero_flag_fascism"
+		texturefile = "gfx/interface/decisions/decision_change_flag_mex_revert_2.dds"
+		}
+
+	spriteType = {
+		name = "GFX_decision_MEX_decision_abolish_mexican_empire"
+		texturefile = "gfx/interface/decisions/decision_change_flag_mex_revert_3.dds"
+		}
+}

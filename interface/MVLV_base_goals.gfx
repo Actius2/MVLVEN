@@ -1,0 +1,23 @@
+# MVLVEN's additions to the base game's goals.gfx. The base-game file itself is no longer
+# overridden, so every sprite added by later patches keeps loading.
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_continuous_land_production"
+		texturefile = "gfx/interface/goals/goal_continuous_land_production.dds"			
+		}
+
+	SpriteType = { 
+		name = "GFX_focus_jap_cast_the_die_2"
+		texturefile = "gfx/interface/goals/focus_jap_cast_the_die_2.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_focus_DLC_la_resistance"
+		texturefile = "gfx/interface/goals/focus_DLC_la_resistance.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_focus_DLC_man_the_guns"
+		texturefile = "gfx/interface/goals/focus_DLC_man_the_guns.dds"
+		}
+}

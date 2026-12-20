@@ -1,0 +1,48 @@
+# MVLVEN's additions to the base game's equipment.gfx. The base-game file itself is no longer
+# overridden, so every sprite added by later patches keeps loading.
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_JAP_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/Arty/Art_1_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Arty/Art_2_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_artillery_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Arty/Art_3_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_rocket_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/Arty/Rocket_Art_1_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Arty/Rocket_Art_2_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_gw_tank_equipment_medium"
+		texturefile = "gfx/interface/technologies/JAP_basic_main_tank.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CHI_gw_tank_equipment_medium"
+		texturefile = "gfx/interface/technologies/chi_gwtank.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CHI_medium_tank_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/chi_imp_medium_tank.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CHI_light_tank_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/chi_basic_light_tank.dds"
+		}
+}
