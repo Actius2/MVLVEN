@@ -89,7 +89,7 @@ sub_units = {
 		}
 	}
 	MVLV_beta_warrior = {
-		sprite = infantry
+		sprite = beta_warrior
 		map_icon_category = infantry
 		priority = 610
 		ai_priority = 210
@@ -381,7 +381,7 @@ sub_units = {
 		}
 	}
 	MVLV_beta_srf = {
-		sprite = infantry
+		sprite = beta_fort_laser
 		map_icon_category = infantry
 		priority = 710
 		ai_priority = 2000
@@ -452,7 +452,7 @@ sub_units = {
 		}
 	}
 	MVLV_beta_fort = {
-		sprite = infantry
+		sprite = beta_fort
 		map_icon_category = infantry
 		priority = 610
 		ai_priority = 210

@@ -107,3 +107,23 @@ entity = { clone = "MVLV_beta_grappler_entity"	name = "beta_grappler_3_entity" }
 entity = { clone = "MVLV_beta_destroyer_entity"	name = "beta_destroyer_entity" }
 entity = { clone = "MVLV_beta_destroyer_entity"	name = "beta_destroyer_2_entity" }
 entity = { clone = "MVLV_beta_destroyer_entity"	name = "beta_destroyer_3_entity" }
+
+# Tank class: its sprite had no entity, so the map showed a human soldier.
+entity = { clone = "MVLV_beta_tank_entity"	name = "equuspedis_entity" }
+entity = { clone = "MVLV_beta_tank_entity"	name = "equuspedis_2_entity" }
+entity = { clone = "MVLV_beta_tank_entity"	name = "equuspedis_3_entity" }
+
+# Warrior class: the small BETA model.
+entity = { name = "beta_warrior_entity"	pdxmesh = "BetaVenator_mesh"	scale = 0.6 }
+entity = { name = "beta_warrior_2_entity"	pdxmesh = "BetaVenator_mesh"	scale = 0.6 }
+entity = { name = "beta_warrior_3_entity"	pdxmesh = "BetaVenator_mesh"	scale = 0.6 }
+
+# Fort class: a large BETA model instead of a human soldier.
+entity = { clone = "MVLV_beta_grappler_entity"	name = "beta_fort_entity"	scale = 0.8 }
+entity = { clone = "MVLV_beta_grappler_entity"	name = "beta_fort_2_entity"	scale = 0.8 }
+entity = { clone = "MVLV_beta_grappler_entity"	name = "beta_fort_3_entity"	scale = 0.8 }
+
+# Fort Laser class: the laser BETA model, scaled up.
+entity = { name = "beta_fort_laser_entity"	pdxmesh = "BetaLux_mesh"	scale = 0.8 }
+entity = { name = "beta_fort_laser_2_entity"	pdxmesh = "BetaLux_mesh"	scale = 0.8 }
+entity = { name = "beta_fort_laser_3_entity"	pdxmesh = "BetaLux_mesh"	scale = 0.8 }
