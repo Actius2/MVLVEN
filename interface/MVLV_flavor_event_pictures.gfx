@@ -1,0 +1,66 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_mvlv_scene_ruined_city"
+		texturefile = "gfx/event_pictures/mvlv_scene_ruined_city.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_ruined_city"
+		texturefile = "gfx/event_pictures/mvlv_news_ruined_city.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_scene_hangar"
+		texturefile = "gfx/event_pictures/mvlv_scene_hangar.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_hangar"
+		texturefile = "gfx/event_pictures/mvlv_news_hangar.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_scene_refugee_camp"
+		texturefile = "gfx/event_pictures/mvlv_scene_refugee_camp.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_refugee_camp"
+		texturefile = "gfx/event_pictures/mvlv_news_refugee_camp.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_scene_hive_horizon"
+		texturefile = "gfx/event_pictures/mvlv_scene_hive_horizon.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_hive_horizon"
+		texturefile = "gfx/event_pictures/mvlv_news_hive_horizon.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_scene_war_room"
+		texturefile = "gfx/event_pictures/mvlv_scene_war_room.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_war_room"
+		texturefile = "gfx/event_pictures/mvlv_news_war_room.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_scene_treaty_hall"
+		texturefile = "gfx/event_pictures/mvlv_scene_treaty_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_treaty_hall"
+		texturefile = "gfx/event_pictures/mvlv_news_treaty_hall.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_scene_factory_night"
+		texturefile = "gfx/event_pictures/mvlv_scene_factory_night.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_factory_night"
+		texturefile = "gfx/event_pictures/mvlv_news_factory_night.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_scene_arctic_front"
+		texturefile = "gfx/event_pictures/mvlv_scene_arctic_front.dds"
+	}
+	spriteType = {
+		name = "GFX_mvlv_news_arctic_front"
+		texturefile = "gfx/event_pictures/mvlv_news_arctic_front.dds"
+	}
+}
