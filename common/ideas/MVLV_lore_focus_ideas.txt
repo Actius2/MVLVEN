@@ -1,0 +1,75 @@
+# National spirits from the lore branches of the major nations' focus trees (added in MVLVEN).
+ideas = {
+	country = {
+		SOV_idea_far_east_line = {
+			picture = SOV_defend_the_last
+			allowed = { always = no }
+			modifier = {
+				army_defence_factor = 0.05
+				max_dig_in = 2
+			}
+		}
+		SOV_idea_akula_supply = {
+			picture = SOV_steel_storm
+			allowed = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.05
+				attrition = -0.05
+			}
+		}
+		SOV_idea_evensk_offensive = {
+			picture = SOV_total_war
+			allowed = { always = no }
+			modifier = {
+				army_attack_factor = 0.07
+				breakthrough_factor = 0.05
+			}
+		}
+		USA_idea_aggressors = {
+			picture = USA_Informatization_army_construction
+			allowed = { always = no }
+			modifier = {
+				experience_gain_army_factor = 0.10
+				army_org_factor = 0.03
+			}
+		}
+		USA_idea_g_element_research = {
+			picture = USA_dawn_plan_start1
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		USA_idea_alt5_doctrine = {
+			picture = USA_dawn_plan_over
+			allowed = { always = no }
+			modifier = {
+				army_attack_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+		EUR_idea_culling_operations = {
+			picture = EUR_new_knight_training
+			allowed = { always = no }
+			modifier = {
+				experience_gain_army_factor = 0.10
+				army_attack_factor = 0.03
+			}
+		}
+		EUR_idea_franco_german_brigade = {
+			picture = EUR_joint_euro_command
+			allowed = { always = no }
+			modifier = {
+				army_org_factor = 0.05
+			}
+		}
+		EUR_idea_return_to_continent = {
+			picture = EUR_the_true_european_union
+			allowed = { always = no }
+			modifier = {
+				army_attack_factor = 0.05
+				breakthrough_factor = 0.05
+			}
+		}
+	}
+}

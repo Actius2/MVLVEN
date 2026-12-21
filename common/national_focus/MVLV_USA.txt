@@ -187,7 +187,7 @@ focus_tree = {
 	#F-15 modification program
 	focus = {
 		id = USA_EagleModiProject
-		icon = GFX_focus_mvlv_liberation_usa
+		icon = GFX_focus_mvlv_tsf_usa
 		prerequisite = {
 			focus = USA_GeneralPurposeTSFDev
 		}
@@ -2188,5 +2188,180 @@ focus_tree = {
 			
 		  }
 	   }
+	}
+	#####################################################################
+	# Strategic Command branch (added in MVLVEN)
+	#U.S. Strategic Command
+	focus = {
+		id = USA_lore_strategic_command
+		icon = GFX_focus_mvlv_tactics_usa
+		x = 33
+		y = 0
+		cost = 5.00
+		ai_will_do = { base = 50 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_political_power = 100
+			army_experience = 20
+		}
+	}
+	#The ATSF Program
+	focus = {
+		id = USA_lore_atsf
+		icon = GFX_focus_mvlv_tsf_usa
+		x = -2
+		y = 1
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_strategic_command }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = USA_lore_atsf
+				bonus = 1
+				uses = 1
+				technology = MVLV_research_tsf_3_maneuver_framework
+				technology = MVLV_research_engine_maneuver_2
+				technology = MVLV_research_engine_maneuver_3
+			}
+		}
+	}
+	#Nellis Aggressor Squadrons
+	focus = {
+		id = USA_lore_nellis
+		icon = GFX_focus_mvlv_hive_usa
+		x = 0
+		y = 1
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_strategic_command }
+		cost = 5.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_ideas = USA_idea_aggressors
+		}
+	}
+	#G-Element Research
+	focus = {
+		id = USA_lore_g_element
+		icon = GFX_focus_mvlv_gravity_usa
+		x = 2
+		y = 1
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_strategic_command }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_political_power = 50
+			add_ideas = USA_idea_g_element_research
+		}
+	}
+	#F-22A Raptor
+	focus = {
+		id = USA_lore_raptor
+		icon = GFX_focus_mvlv_tsf_usa
+		x = -3
+		y = 2
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_atsf }
+		mutually_exclusive = { focus = USA_lore_black_widow }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = USA_lore_raptor
+				bonus = 1
+				uses = 2
+				technology = MVLV_research_head_aerial_3
+				technology = MVLV_research_deta_link_3
+				technology = MVLV_research_add_sensor_3
+			}
+		}
+	}
+	#YF-23 Black Widow II
+	focus = {
+		id = USA_lore_black_widow
+		icon = GFX_focus_mvlv_hive_usa
+		x = -1
+		y = 2
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_atsf }
+		mutually_exclusive = { focus = USA_lore_raptor }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = USA_lore_black_widow
+				bonus = 1
+				uses = 2
+				technology = MVLV_research_OS_close_3
+				technology = MVLV_research_combat_sword
+				technology = MVLV_research_engine_maneuver_3
+			}
+		}
+	}
+	#Revive the HI-MAERF Project
+	focus = {
+		id = USA_lore_hi_maerf
+		icon = GFX_focus_mvlv_reconstruction_usa
+		x = 1
+		y = 2
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_g_element }
+		mutually_exclusive = { focus = USA_lore_xg70_transfer }
+		cost = 10.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = USA_lore_hi_maerf
+				bonus = 1
+				uses = 1
+				technology = MVLV_research_railgun_2
+				technology = MVLV_research_railgun_3
+				technology = MVLV_research_special_structure_4
+			}
+		}
+	}
+	#Hand the XG-70 to Yokohama
+	focus = {
+		id = USA_lore_xg70_transfer
+		icon = GFX_focus_mvlv_alternative_usa
+		x = 3
+		y = 2
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_g_element }
+		mutually_exclusive = { focus = USA_lore_hi_maerf }
+		cost = 5.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+			if = {
+				limit = { country_exists = UNI }
+				UNI = { add_political_power = 100 }
+			}
+		}
+	}
+	#The Alternative V Doctrine
+	focus = {
+		id = USA_lore_alt5
+		icon = GFX_focus_mvlv_alternative_usa
+		x = 0
+		y = 3
+		relative_position_id = USA_lore_strategic_command
+		prerequisite = { focus = USA_lore_raptor focus = USA_lore_black_widow }
+		prerequisite = { focus = USA_lore_nellis }
+		prerequisite = { focus = USA_lore_hi_maerf focus = USA_lore_xg70_transfer }
+		cost = 10.00
+		ai_will_do = { base = 40 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_ideas = USA_idea_alt5_doctrine
+		}
 	}
 }

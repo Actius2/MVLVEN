@@ -126,7 +126,7 @@ focus_tree = {
 	#Optimizing custom units
 	focus = {
 		id = mvlv_jap_nf5
-		icon = GFX_focus_mvlv_generic_jap
+		icon = GFX_focus_mvlv_tsf_jap
 		x = 2
 		y = 1
 		relative_position_id = mvlv_jap_nf1
@@ -390,7 +390,7 @@ focus_tree = {
 	#European exchange deployment
 	focus = {
 		id = mvlv_jap_nf14
-		icon = GFX_focus_mvlv_generic_jap
+		icon = GFX_focus_mvlv_liberation_jap
 		x = -4
 		y = 1
 		relative_position_id = mvlv_jap_nf7
@@ -535,7 +535,7 @@ focus_tree = {
 	#Activate the Greater East Asia Belt
 	focus = {
 		id = mvlv_jap_nf17_b
-		icon = GFX_focus_mvlv_generic_jap
+		icon = GFX_focus_mvlv_factory_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf17
@@ -727,7 +727,7 @@ focus_tree = {
 	#A reborn Empire of Japan
 	focus = {
 		id = mvlv_jap_nf19
-		icon = GFX_focus_mvlv_generic_jap
+		icon = GFX_focus_mvlv_hive_jap
 		x = 1
 		y = 1
 		relative_position_id = mvlv_jap_nf10

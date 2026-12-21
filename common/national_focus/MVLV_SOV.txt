@@ -205,7 +205,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_production_effort_rs
-		icon = GFX_focus_mvlv_factory_sov
+		icon = GFX_focus_mvlv_army_sov
 		prerequisite = { focus = SOV_finish_five_year_plan_rs }
 		x = 1
 		y = 1
@@ -233,8 +233,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_extra_tech_slot_early_rs
-		icon = GFX_focus_mvlv_research_sov
-		text = extra_tech_slot
+		icon = GFX_focus_mvlv_refugee_sov
 		prerequisite = { focus = SOV_production_effort_rs }
 		prerequisite = { focus = SOV_collectivist_propaganda_rs }
 		x = 0
@@ -340,7 +339,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_stalin_constitution_rs
-		icon = GFX_focus_mvlv_politics_sov
+		icon = GFX_focus_mvlv_command_sov
 		x = 6
 		y = 0
 		cost = 5
@@ -378,7 +377,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_militarized_schools_rs
-		icon = GFX_focus_mvlv_army_sov
+		icon = GFX_focus_mvlv_research_sov
 		prerequisite = { focus = SOV_collectivist_propaganda_rs }
 		x = 0
 		y = 1
@@ -397,7 +396,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_workers_culture_rs
-		icon = GFX_focus_mvlv_generic_sov
+		icon = GFX_focus_mvlv_research_sov
 		prerequisite = { focus = SOV_militarized_schools_rs }
 		x = 0
 		y = 1
@@ -435,7 +434,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_progress_cult_rs
-		icon = GFX_focus_mvlv_generic_sov
+		icon = GFX_focus_mvlv_research_sov
 		prerequisite = { focus = SOV_positive_heroism_rs }
 		x = 0
 		y = 1
@@ -455,7 +454,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_socialist_science_rs
-		icon = GFX_focus_mvlv_research_sov
+		icon = GFX_focus_mvlv_army_sov
 		prerequisite = { focus = SOV_progress_cult_rs }
 		x = 0
 		y = 1
@@ -545,7 +544,7 @@ focus_tree = {
 	
 	focus = {
 		id = SOV_army10
-		icon = GFX_focus_mvlv_armor_sov
+		icon = GFX_focus_mvlv_army_sov
 		prerequisite = { focus = SOV_army8 }
 		x = -2
 		y = 1
@@ -568,7 +567,7 @@ focus_tree = {
 	
 	focus = {
 		id = SOV_army11
-		icon = GFX_focus_mvlv_armor_sov
+		icon = GFX_focus_mvlv_army_sov
 		prerequisite = { focus = SOV_army8 }
 		x = 2
 		y = 1
@@ -937,7 +936,7 @@ focus_tree = {
 	
 	focus = {
 		id = SOV_rs10
-		icon = GFX_focus_mvlv_generic_sov
+		icon = GFX_focus_mvlv_tsf_sov
 		prerequisite = { focus = SOV_rs6 }
 
 		x = -2
@@ -1285,7 +1284,7 @@ focus_tree = {
 	
 	focus = {
 		id = SOV_rs23
-		icon = GFX_focus_mvlv_generic_sov
+		icon = GFX_focus_mvlv_liberation_sov
 		prerequisite = { focus = SOV_rs22 }
 		mutually_exclusive = { focus = SOV_rs24 }
 		x = -3
@@ -1305,7 +1304,7 @@ focus_tree = {
 	
 	focus = {
 		id = SOV_rs24
-		icon = GFX_focus_mvlv_generic_sov
+		icon = GFX_focus_mvlv_resources_sov
 		prerequisite = { focus = SOV_rs22 }
 		mutually_exclusive = { focus = SOV_rs23 }
 		available = {
@@ -1585,7 +1584,7 @@ focus_tree = {
 	
 	focus = {
 		id = SOV_ru7
-		icon = GFX_focus_mvlv_generic_sov
+		icon = GFX_focus_mvlv_laser_sov
 		prerequisite = { focus = SOV_ru4 }
 		prerequisite = { focus = SOV_ru5 }
 		x = 1
@@ -1684,5 +1683,181 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_INDUSTRY}
 		
 	}
-
+	#####################################################################
+	# The Far East Defense Line branch (added in MVLVEN)
+	#The Far East Defense Line
+	focus = {
+		id = SOV_lore_far_east_line
+		icon = GFX_focus_mvlv_fortification_sov
+		x = 37
+		y = 0
+		cost = 5.00
+		ai_will_do = { base = 50 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 25
+			add_ideas = SOV_idea_far_east_line
+		}
+	}
+	#Petropavlovsk-Kamchatsky Base
+	focus = {
+		id = SOV_lore_petropavlovsk
+		icon = GFX_focus_mvlv_navy_sov
+		x = -2
+		y = 1
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_far_east_line }
+		available = { controls_state = 637 }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			637 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+				add_building_construction = { type = air_base level = 2 instant_build = yes }
+			}
+		}
+	}
+	#Akula Supply Runs
+	focus = {
+		id = SOV_lore_akula
+		icon = GFX_focus_mvlv_rail_sov
+		x = 0
+		y = 1
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_far_east_line }
+		cost = 5.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			navy_experience = 15
+			add_ideas = SOV_idea_akula_supply
+		}
+	}
+	#The Non-Russian Battalions
+	focus = {
+		id = SOV_lore_zhar
+		icon = GFX_focus_mvlv_fortification_sov
+		x = 2
+		y = 1
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_far_east_line }
+		cost = 5.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		completion_reward = {
+			add_manpower = 40000
+			army_experience = 15
+			add_stability = -0.03
+		}
+	}
+	#Su-37 Terminator
+	focus = {
+		id = SOV_lore_su37
+		icon = GFX_focus_mvlv_tsf_sov
+		x = -2
+		y = 2
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_petropavlovsk }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = SOV_lore_su37
+				bonus = 1
+				uses = 2
+				technology = MVLV_research_tsf_2_heavy_framework
+				technology = MVLV_research_tsf_3_heavy_framework
+				technology = MVLV_research_head_heavy_2
+				technology = MVLV_research_head_heavy_3
+			}
+		}
+	}
+	#PROMINENCE on Kamchatka
+	focus = {
+		id = SOV_lore_prominence
+		icon = GFX_focus_mvlv_tsf_sov
+		x = 0
+		y = 2
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_akula }
+		cost = 5.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_political_power = 50
+			add_tech_bonus = {
+				name = SOV_lore_prominence
+				bonus = 1
+				uses = 1
+				technology = MVLV_research_tsf_3_light_framework
+				technology = MVLV_research_tsf_3_maneuver_framework
+				technology = MVLV_research_OS_3
+			}
+		}
+	}
+	#Su-47 Berkut
+	focus = {
+		id = SOV_lore_berkut
+		icon = GFX_focus_mvlv_tsf_sov
+		x = -3
+		y = 3
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_su37 }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = SOV_lore_berkut
+				bonus = 1
+				uses = 1
+				technology = MVLV_research_tsf_3_maneuver_framework
+				technology = MVLV_research_engine_maneuver_3
+				technology = MVLV_research_head_aerial_3
+			}
+		}
+	}
+	#The Idol Test Flight
+	focus = {
+		id = SOV_lore_idol
+		icon = GFX_focus_mvlv_alternative_sov
+		x = -1
+		y = 3
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_su37 }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			army_experience = 20
+			add_tech_bonus = {
+				name = SOV_lore_idol
+				bonus = 1
+				uses = 1
+				technology = MVLV_research_OS_close_2
+				technology = MVLV_research_OS_close_3
+				technology = MVLV_research_combat_sword
+			}
+		}
+	}
+	#Strike at the Evensk Hive
+	focus = {
+		id = SOV_lore_evensk
+		icon = GFX_focus_mvlv_hive_sov
+		x = 0
+		y = 4
+		relative_position_id = SOV_lore_far_east_line
+		prerequisite = { focus = SOV_lore_berkut focus = SOV_lore_idol }
+		prerequisite = { focus = SOV_lore_prominence }
+		prerequisite = { focus = SOV_lore_zhar }
+		cost = 10.00
+		ai_will_do = { base = 40 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			add_ideas = SOV_idea_evensk_offensive
+		}
+	}
 }

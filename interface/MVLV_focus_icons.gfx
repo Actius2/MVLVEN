@@ -21,6 +21,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_alternative_uni.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_mvlv_alternative_usa"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_alternative_usa.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_mvlv_armor_can"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_armor_can.dds"
 	}
@@ -357,10 +361,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_generic_eur.dds"
 	}
 	SpriteType = {
-		name = "GFX_focus_mvlv_generic_jap"
-		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_generic_jap.dds"
-	}
-	SpriteType = {
 		name = "GFX_focus_mvlv_generic_shared"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_generic_shared.dds"
 	}
@@ -369,12 +369,12 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_generic_soa.dds"
 	}
 	SpriteType = {
-		name = "GFX_focus_mvlv_generic_sov"
-		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_generic_sov.dds"
-	}
-	SpriteType = {
 		name = "GFX_focus_mvlv_generic_uni"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_generic_uni.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_mvlv_gravity_usa"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_gravity_usa.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_mvlv_hive_afr"
@@ -551,6 +551,10 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_mvlv_navy_soa"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_navy_soa.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_mvlv_navy_sov"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_navy_sov.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_mvlv_orbital_afr"
@@ -761,6 +765,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_resources_geu.dds"
 	}
 	SpriteType = {
+		name = "GFX_focus_mvlv_resources_sov"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_resources_sov.dds"
+	}
+	SpriteType = {
 		name = "GFX_focus_mvlv_resources_usa"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_resources_usa.dds"
 	}
@@ -843,6 +851,10 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_focus_mvlv_tsf_soa"
 		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_tsf_soa.dds"
+	}
+	SpriteType = {
+		name = "GFX_focus_mvlv_tsf_sov"
+		texturefile = "gfx/interface/goals/mvlv/focus_mvlv_tsf_sov.dds"
 	}
 	SpriteType = {
 		name = "GFX_focus_mvlv_tsf_uni"

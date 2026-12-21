@@ -1909,7 +1909,7 @@ focus_tree = {
 	#Seizing Yokohama
 	focus = {
 		id = mvlv_uni_nf101
-		icon = GFX_focus_mvlv_generic_uni
+		icon = GFX_focus_mvlv_alternative_uni
 		x = 11
 		y = 0
 		#relative_position_id = mvlv_jap_nf7
@@ -2071,7 +2071,7 @@ focus_tree = {
 	#More diplomats
 	focus = {
 		id = mvlv_uni_nf104
-		icon = GFX_focus_mvlv_generic_uni
+		icon = GFX_focus_mvlv_tsf_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf103
