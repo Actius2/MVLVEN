@@ -1,0 +1,35 @@
+# Which regional TSF subdoctrines a country may take.
+# original_tag keeps the doctrines for civil-war and released copies of a country.
+
+# United States and the nations that fly American machines
+MVLV_tsf_bloc_usa = {
+	OR = {
+		original_tag = USA
+		original_tag = CAN
+		original_tag = OSE
+	}
+}
+
+# European Union, fighting from Britain and Greenland to retake the continent
+MVLV_tsf_bloc_eu = {
+	original_tag = EUR
+}
+
+# Soviet Union and the Eastern bloc
+MVLV_tsf_bloc_sov = {
+	OR = {
+		original_tag = SOV
+		original_tag = EEA
+		original_tag = CHI
+	}
+}
+
+# Frontline and developing states making do with second-hand TSFs
+MVLV_tsf_bloc_third_world = {
+	OR = {
+		original_tag = AFR
+		original_tag = SOA
+		original_tag = CEA
+		original_tag = GEU
+	}
+}

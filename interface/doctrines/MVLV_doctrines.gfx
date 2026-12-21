@@ -98,5 +98,46 @@ spriteTypes = {
 		texturefile = "gfx/interface/doctrines/icons/sp_armored_lc_weapon_fire_control.dds"
 		alwaystransparent = yes
 	}
-}
 
+	#Regional TSF subdoctrines
+	SpriteType = {
+		name = "GFX_us_firepower_supremacy_medium"
+		texturefile = "gfx/interface/doctrines/icons/centralized_fire_control.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_us_orbital_descent_medium"
+		texturefile = "gfx/interface/doctrines/icons/infiltration_assault.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_eu_blade_armor_combat_medium"
+		texturefile = "gfx/interface/doctrines/icons/assault_breakthrough.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_eu_return_to_continent_medium"
+		texturefile = "gfx/interface/doctrines/icons/grand_assault.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_sov_motor_blade_assault_medium"
+		texturefile = "gfx/interface/doctrines/icons/schwerpunk.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_sov_deep_battle_medium"
+		texturefile = "gfx/interface/doctrines/icons/backhand_blow.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_tw_hand_me_down_fleets_medium"
+		texturefile = "gfx/interface/doctrines/icons/dispersed_support.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_tw_frontline_survival_medium"
+		texturefile = "gfx/interface/doctrines/icons/delay.dds"
+		alwaystransparent = yes
+	}
+}
