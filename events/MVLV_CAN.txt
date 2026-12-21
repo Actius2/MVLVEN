@@ -4,6 +4,7 @@ country_event = {
 	id = mvlv_can.1
 	desc = mvlv_can.1.d
 	title = mvlv_can.1.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -15,6 +16,7 @@ country_event = {
 	id = mvlv_can.2
 	desc = mvlv_can.2.d
 	title = mvlv_can.2.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -26,6 +28,7 @@ country_event = {
 	id = mvlv_can.3
 	desc = mvlv_can.3.d
 	title = mvlv_can.3.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -38,6 +41,7 @@ country_event = {
 	id = mvlv_can.4
 	desc = mvlv_can.4.d
 	title = mvlv_can.4.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 

@@ -16,7 +16,7 @@ focus_tree = {
 	focus = {
 		# Espionage in Japan
 		id = USA_support_japanese
-		icon = GFX_focus_jap_pacific_guardian
+		icon = GFX_focus_mvlv_intelligence_usa
 		x = 1
 		y = 0
 		available = {
@@ -43,7 +43,7 @@ focus_tree = {
 	#The happiest continent and the war against the BETA#
 	focus = {
 		id = USA_WarOrPeace
-		icon = GFX_focus_generic_attack_usa
+		icon = GFX_focus_mvlv_hive_usa
 		x = 8
 		y = 0
 		cost = 3
@@ -59,7 +59,7 @@ focus_tree = {
 	#Arsenal of democracy#
 	focus = {
 		id = USA_ArsenalofDemocracy
-		icon = GFX_focus_SOV_organize_wreckers
+		icon = GFX_focus_mvlv_politics_usa
 		prerequisite = {
 			focus = USA_WarOrPeace
 		}
@@ -102,7 +102,7 @@ focus_tree = {
 	#Lockheed
 	focus = {
 		id = USA_ExpandLockheed
-		icon = GFX_focus_SWE_landsverk
+		icon = GFX_focus_mvlv_expansion_usa
 		prerequisite = {
 			focus = USA_ArsenalofDemocracy
 		}
@@ -128,7 +128,7 @@ focus_tree = {
 	#General-purpose TSF development#
 	focus = {
 		id = USA_GeneralPurposeTSFDev
-		icon = GFX_focus_usa_escort_fighters
+		icon = GFX_focus_mvlv_tsf_usa
 		prerequisite = {
 			focus = USA_ExpandLockheed
 		}
@@ -164,7 +164,7 @@ focus_tree = {
 	#Advanced anti-BETA tanks#
 	focus = {
 		id = USA_Advanced_Anti_BETA_MBT
-		icon = GFX_focus_usa_tank_destroyer_doctrine
+		icon = GFX_focus_mvlv_hive_usa
 		prerequisite = {
 			focus = USA_ExpandLockheed
 		}
@@ -187,7 +187,7 @@ focus_tree = {
 	#F-15 modification program
 	focus = {
 		id = USA_EagleModiProject
-		icon = GFX_focus_SOV_organize_wreckers
+		icon = GFX_focus_mvlv_liberation_usa
 		prerequisite = {
 			focus = USA_GeneralPurposeTSFDev
 		}
@@ -229,7 +229,7 @@ focus_tree = {
 	#Support the UN forces
 	focus = {
 		id = USA_AidUNForces
-		icon = GFX_focus_GER_loyalty_to_the_fuhrer
+		icon = GFX_focus_mvlv_army_usa
 		prerequisite = {
 			focus = USA_EagleModiProject
 		}
@@ -259,7 +259,7 @@ focus_tree = {
 	#Form a pan-American army#
 	focus = {
 		id = USA_FormAmericaCoalitionForce
-		icon = GFX_focus_SMB_special_forces_option_3
+		icon = GFX_focus_mvlv_army_usa
 		prerequisite = {
 			focus = USA_EagleModiProject
 		}
@@ -330,7 +330,7 @@ focus_tree = {
 	#21st-century US armament plan#
 	focus = {
 		id = USA_21stCenturyArmsRace
-		icon = GFX_focus_NORDIC_com_civilian
+		icon = GFX_focus_mvlv_factory_usa
 		prerequisite = {
 			focus = USA_ArsenalofDemocracy
 		}
@@ -356,7 +356,7 @@ focus_tree = {
 	#Building an information-age military#
 	focus = {
 		id = USA_DataLinkArmyBuild
-		icon = GFX_focus_usa_recruit_the_free_corps
+		icon = GFX_focus_mvlv_intelligence_usa
 		prerequisite = {
 			focus = USA_21stCenturyArmsRace
 		}
@@ -375,7 +375,7 @@ focus_tree = {
 	#Unmanned support units#
 	focus = {
 		id = USA_UnmannedAidUnit
-		icon = GFX_focus_usa_build_the_pentagon
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_DataLinkArmyBuild
 		}
@@ -394,7 +394,7 @@ focus_tree = {
 	#The happiest nation#
 	focus = {
 		id = USA_PeaceAboveElse
-		icon = GFX_focus_usa_guarantee_the_american_dream
+		icon = GFX_focus_mvlv_refugee_usa
 		prerequisite = {
 			focus = USA_WarOrPeace
 		}
@@ -420,7 +420,7 @@ focus_tree = {
 	#Superpower#
 	focus = {
 		id = USA_Superpower
-		icon = GFX_focus_usa_union_representation_act
+		icon = GFX_focus_mvlv_expansion_usa
 		prerequisite = {
 			focus = USA_WarOrPeace
 		}
@@ -446,7 +446,7 @@ focus_tree = {
 	#Strike first
 	focus = {
 		id = USA_StrikeFirst
-		icon = GFX_focus_CONGO_copper_cartridges
+		icon = GFX_focus_mvlv_liberation_usa
 		prerequisite = {
 			focus = USA_Superpower
 		}
@@ -476,7 +476,7 @@ focus_tree = {
 	#Project Dawn#
 	focus = {
 		id = USA_ProjectDawn
-		icon = GFX_focus_FIN_weapon_caches
+		icon = GFX_focus_mvlv_independence_usa
 		#prerequisite = {
 		#	focus = USA_StrikeFirst
 		#}
@@ -504,7 +504,7 @@ focus_tree = {
 	#Expand the space force
 	focus = {
 		id = USA_ExpandUSSF
-		icon = GFX_focus_generic_air_research_boost
+		icon = GFX_focus_mvlv_orbital_usa
 		prerequisite = {
 			focus = USA_ProjectDawn
 			focus = USA_EvacuateFromEarth
@@ -526,7 +526,7 @@ focus_tree = {
 	#Industrial mobilization
 	focus = {
 		id = USA_IndustrialMobilization
-		icon = GFX_focus_generic_mass_production
+		icon = GFX_focus_mvlv_factory_usa
 		prerequisite = {
 			focus = USA_ProjectDawn
 		}
@@ -553,7 +553,7 @@ focus_tree = {
 	#An absolutely safe continent#
 	focus = {
 		id = USA_UntouchableHomefront
-		icon = GFX_focus_ICE_hrafninn_flygur
+		icon = GFX_focus_mvlv_fortification_usa
 		prerequisite = {
 			focus = USA_Superpower
 		}
@@ -576,7 +576,7 @@ focus_tree = {
 	#Project Lagrange#
 	focus = {
 		id = USA_EvacuateFromEarth
-		icon = GFX_focus_ARG_universidad_de_buenos_aires
+		icon = GFX_focus_mvlv_tactics_usa
 		#prerequisite = {
 		#	focus = USA_ExpandUSSF
 		#}
@@ -601,7 +601,7 @@ focus_tree = {
 	#The refugee problem#
 	focus = {
 		id = USA_RefugeeIssue
-		icon = GFX_focus_spr_masters_of_our_own_fate
+		icon = GFX_focus_mvlv_refugee_usa
 		prerequisite = {
 			focus = USA_PeaceAboveElse
 		}
@@ -624,7 +624,7 @@ focus_tree = {
 	#Special urban districts#
 	focus = {
 		id = USA_DetainZone
-		icon = GFX_focus_SWE_revoke_militia_law
+		icon = GFX_focus_mvlv_refugee_usa
 		prerequisite = {
 			focus = USA_RefugeeIssue
 		}
@@ -654,7 +654,7 @@ focus_tree = {
 	#Refugee service agreement#
 	focus = {
 		id = USA_RefugeeEnlistment
-		icon = GFX_focus_SWE_varnplikt
+		icon = GFX_focus_mvlv_refugee_usa
 		prerequisite = {
 			focus = USA_DetainZone
 		}
@@ -683,7 +683,7 @@ focus_tree = {
 	#Special war industry
 	focus = {
 		id = USA_RefugeeAssistedProduction
-		icon = GFX_focus_BEL_better_than_maginot
+		icon = GFX_focus_mvlv_factory_usa
 		prerequisite = {
 			focus = USA_RefugeeEnlistment
 		}
@@ -714,7 +714,7 @@ focus_tree = {
 	#Expand citizenship#
 	focus = {
 		id = USA_AcceptRefugees
-		icon = GFX_focus_generic_population_growth
+		icon = GFX_focus_mvlv_expansion_usa
 		prerequisite = {
 			focus = USA_RefugeeIssue
 		}
@@ -742,7 +742,7 @@ focus_tree = {
 	#A new homeland#
 	focus = {
 		id = USA_NewHomeland
-		icon = GFX_focus_CHL_address_the_mapuche_conflict
+		icon = GFX_focus_mvlv_refugee_usa
 		prerequisite = {
 			focus = USA_AcceptRefugees
 		}
@@ -768,7 +768,7 @@ focus_tree = {
 	#Construction mobilization#
 	focus = {
 		id = USA_ConstructionMobilization
-		icon = GFX_focus_CHL_domestic_production_of_the_willys_mb
+		icon = GFX_focus_mvlv_construction_usa
 		prerequisite = {
 			focus = USA_NewHomeland
 		}
@@ -791,7 +791,7 @@ focus_tree = {
 	#Americas energy and mineral development plan#
 	focus = {
 		id = USA_ContinentResourcesDev
-		icon = GFX_focus_CHL_work_on_the_panamerican_highway
+		icon = GFX_focus_mvlv_resources_usa
 		prerequisite = {
 			focus = USA_PeaceAboveElse
 		}
@@ -834,7 +834,7 @@ focus_tree = {
 	#Shale oil development
 	focus = {
 		id = USA_ShaleOilProduction
-		icon = GFX_focus_generic_offshore_oil_rig
+		icon = GFX_focus_mvlv_resources_usa
 		prerequisite = {
 			focus = USA_ContinentResourcesDev
 		}
@@ -878,7 +878,7 @@ focus_tree = {
 	#Expand the Amazon project
 	focus = {
 		id = USA_AmazonResourcesProduction
-		icon = GFX_focus_BRA_support_sugar_barons
+		icon = GFX_focus_mvlv_tactics_usa
 		prerequisite = {
 			focus = USA_ShaleOilProduction
 		}
@@ -925,7 +925,7 @@ focus_tree = {
 	#21st-century NATO conference#
 	focus = {
 		id = USA_NATOSummit
-		icon = GFX_focus_BRA_reach_out_to_military_dem
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_StrikeFirst
 		}
@@ -954,7 +954,7 @@ focus_tree = {
 	#Tactical coordination#
 	focus = {
 		id = USA_TacticalCoordination
-		icon = GFX_focus_BRA_reach_out_to_military_dem
+		icon = GFX_focus_mvlv_tactics_usa
 		prerequisite = {
 			focus = USA_NATOSummit
 		}
@@ -989,7 +989,7 @@ focus_tree = {
 	#Joint suppression in Operation H12
 	focus = {
 		id = USA_JointStrikeLyonHive
-		icon = GFX_focus_CZE_military_aeronautical_institute
+		icon = GFX_focus_mvlv_un_usa
 		prerequisite = {
 			focus = USA_TacticalCoordination
 		}
@@ -1020,7 +1020,7 @@ focus_tree = {
 	#Euro-American-African plan#
 	focus = {
 		id = USA_US_Euro_AfricaAlliance
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_NATOSummit
 		}
@@ -1058,7 +1058,7 @@ focus_tree = {
 	#Ocean route
 	focus = {
 		id = USA_AtlanticSupplyLine
-		icon = GFX_focus_AUS_courting_the_princess_of_industry
+		icon = GFX_focus_mvlv_island_usa
 		prerequisite = {
 			focus = USA_US_Euro_AfricaAlliance
 		}
@@ -1107,7 +1107,7 @@ focus_tree = {
 	#South Africa#
 	focus = {
 		id = USA_SouthAfricaDevelopment
-		icon = GFX_focus_AUS_raid_military_storages
+		icon = GFX_focus_mvlv_factory_usa
 		prerequisite = {
 			focus = USA_AtlanticSupplyLine
 		}
@@ -1152,7 +1152,7 @@ focus_tree = {
 	#Gold Coast#
 	focus = {
 		id = USA_WestAfricaDevelopment
-		icon = GFX_focus_generic_military_industry
+		icon = GFX_focus_mvlv_island_usa
 		prerequisite = {
 			focus = USA_AtlanticSupplyLine
 		}
@@ -1240,7 +1240,7 @@ focus_tree = {
 	#NATO African Union forces#
 	focus = {
 		id = USA_NATO_Africa_JointForces
-		icon = GFX_focus_GER_demonstration_of_military_achievements
+		icon = GFX_focus_mvlv_army_usa
 		prerequisite = {
 			focus = USA_SouthAfricaDevelopment
 		}
@@ -1274,7 +1274,7 @@ focus_tree = {
 	#Americas free trade treaty
 	focus = {
 		id = USA_AmericaFreeTradeTreaty
-		icon = GFX_focus_COG_the_ma_loango
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_UntouchableHomefront
 		}
@@ -1303,7 +1303,7 @@ focus_tree = {
 	#Central America plan
 	focus = {
 		id = USA_CentralAmericaDevelopment
-		icon = GFX_focus_CONGO_bakwanga_mine
+		icon = GFX_focus_mvlv_tactics_usa
 		prerequisite = {
 			focus = USA_AmericaFreeTradeTreaty
 		}
@@ -1389,7 +1389,7 @@ focus_tree = {
 	#Invest in Central America
 	focus = {
 		id = USA_InvestCentralAmerica
-		icon = GFX_focus_CONGO_gold_and_diamonds
+		icon = GFX_focus_mvlv_command_usa
 		prerequisite = {
 			focus = USA_CentralAmericaDevelopment
 		}
@@ -1419,7 +1419,7 @@ focus_tree = {
 	#South America plan#
 	focus = {
 		id = USA_SouthAmericaDevelopment
-		icon = GFX_focus_DEN_civilian_preparations
+		icon = GFX_focus_mvlv_tactics_usa
 		prerequisite = {
 			focus = USA_AmericaFreeTradeTreaty
 		}
@@ -1505,7 +1505,7 @@ focus_tree = {
 	#Invest in South America#
 	focus = {
 		id = USA_InvestSouthAmerica
-		icon = GFX_focus_DEN_no_regulations
+		icon = GFX_focus_mvlv_economy_usa
 		prerequisite = {
 			focus = USA_SouthAmericaDevelopment
 		}
@@ -1535,7 +1535,7 @@ focus_tree = {
 	#Asia-Pacific strategy
 	focus = {
 		id = USA_asia_pacific_strategy
-		icon = GFX_focus_jap_strike_south
+		icon = GFX_focus_mvlv_tactics_usa
 		
 		x = 24
 		y = 1
@@ -1564,7 +1564,7 @@ focus_tree = {
 	#Tokyo Protocol
 	focus = {
 		id = USA_tokyo_treaty
-		icon = GFX_focus_chi_collaboration_with_the_japanese
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_asia_pacific_strategy
 		}
@@ -1603,7 +1603,7 @@ focus_tree = {
 	#Repairing Japan-US relations
 	focus = {
 		id = USA_repair_relation_with_japan
-		icon = GFX_focus_ETH_support_from_the_japanese_communists
+		icon = GFX_focus_mvlv_reconstruction_usa
 		prerequisite = {
 			focus = USA_tokyo_treaty
 		}
@@ -1641,7 +1641,7 @@ focus_tree = {
 	#Japan-US cooperation
 	focus = {
 		id = USA_cooperation_with_japan
-		icon = GFX_focus_jap_spiritual_mobilization
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_repair_relation_with_japan
 		}
@@ -1687,7 +1687,7 @@ focus_tree = {
 	#Joint investment in Southeast Asia
 	focus = {
 		id = USA_joint_investment_in_geu
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_focus_mvlv_un_usa
 		prerequisite = {
 			focus = USA_cooperation_with_japan
 		}
@@ -1749,7 +1749,7 @@ focus_tree = {
 	#Japanese collaborators
 	focus = {
 		id = USA_cooperator_in_japan
-		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_asia_pacific_strategy
 		}
@@ -1781,7 +1781,7 @@ focus_tree = {
 	#Pacific Rim alliance
 	focus = {
 		id = USA_alliance_across_the_sea
-		icon = GFX_focus_ETH_ecole_militaire_haile_selassie_1er
+		icon = GFX_focus_mvlv_diplomacy_usa
 		prerequisite = {
 			focus = USA_cooperator_in_japan
 		}
@@ -1878,7 +1878,7 @@ focus_tree = {
 	#Asia-Pacific base
 	focus = {
 		id = USA_asia_pacific_base
-		icon = GFX_focus_FIN_finnish_federation_of_trade_unions
+		icon = GFX_focus_mvlv_island_usa
 		prerequisite = {
 			focus = USA_alliance_across_the_sea
 		}
@@ -1984,7 +1984,7 @@ focus_tree = {
 	#Leadership in Southeast Asia
 	focus = {
 		id = USA_guide_geu
-		icon = GFX_focus_ARG_the_american_push
+		icon = GFX_focus_mvlv_command_usa
 		prerequisite = {
 			focus = USA_asia_pacific_base
 		}
@@ -2034,7 +2034,7 @@ focus_tree = {
 	#Influence over the GEA
 	focus = {
 		id = USA_influence_geu
-		icon = GFX_focus_generic_annex_country_2
+		icon = GFX_focus_mvlv_expansion_usa
 		
 		prerequisite = {
 			focus = USA_asia_pacific_strategy
@@ -2086,7 +2086,7 @@ focus_tree = {
 	#Influence over Australia
 	focus = {
 		id = USA_influence_ose
-		icon = GFX_focus_NZL_bob_semple_tank
+		icon = GFX_focus_mvlv_island_usa
 		prerequisite = {
 			focus = USA_asia_pacific_strategy
 		}
@@ -2140,7 +2140,7 @@ focus_tree = {
 	#Influence over China
 	focus = {
 		id = USA_influence_china
-		icon = GFX_focus_chi_cooperation_with_the_nationalists
+		icon = GFX_focus_mvlv_expansion_usa
 		prerequisite = {
 			focus = USA_asia_pacific_strategy
 		}

@@ -9,7 +9,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_NF_underground
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		available = {
 			defficulty_hell_trigger = yes
 		}
@@ -27,7 +27,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_NF_tactical_improvements
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		available = {
 			OR = {
 				defficulty_hard_trigger = yes
@@ -60,7 +60,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_NF_super_heavy_laser_SOV
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		relative_position_id = BET_NF_tactical_improvements
 		available = {
 			AND = {
@@ -121,7 +121,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_NF_super_heavy_laser_world
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		relative_position_id = BET_NF_super_heavy_laser_SOV
 		available = {
 		}

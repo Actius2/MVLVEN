@@ -1,0 +1,8 @@
+# MVLVEN's additions to the base game's countrystateview.gfx. The base-game file itself is no longer
+# overridden, so every sprite added by later patches keeps loading.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_modifiers_radiation_state_modifier_X"
+		textureFile = "gfx/interface/state_modifiers/modifiers_radiation_state_modifier.dds"
+	}
+}

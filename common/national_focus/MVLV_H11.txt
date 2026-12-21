@@ -10,7 +10,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_srf11
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		x = 1
 		y = 0
 

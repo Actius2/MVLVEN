@@ -15,7 +15,7 @@ country_event = {
 	id = mvlv_h21.1
 	desc = mvlv_h21.1.d
 	title = mvlv_h21.1.t
-	picture = BETA_event_1.dds
+	picture = GFX_mvlv_ev_council
 	fire_only_once = yes
 	
 	trigger = {

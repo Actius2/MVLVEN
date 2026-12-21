@@ -16,7 +16,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_closer_to_EU
-		icon = GFX_focus_BRA_reach_out_to_military_dem
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 4
 		y = 0
 		cost = 5
@@ -33,7 +33,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Towards_reconstruction
-		icon = GFX_focus_BRA_rio_protocol
+		icon = GFX_focus_mvlv_reconstruction_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_closer_to_EU
@@ -55,7 +55,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Towards_independence
-		icon = GFX_focus_ICE_hrafninn_flygur
+		icon = GFX_focus_mvlv_independence_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Towards_reconstruction
@@ -109,7 +109,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Bring_back_refugees
-		icon = GFX_focus_BRA_rubber_war
+		icon = GFX_focus_mvlv_refugee_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Towards_independence
@@ -128,7 +128,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Breaking_from_vassalage
-		icon = GFX_focus_SWI_establish_pro_helvetia
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Bring_back_refugees
@@ -148,7 +148,7 @@ focus_tree = {
 	###
 	focus = {
 		id = CAN_Requesting_assistance_1
-		icon = GFX_focus_generic_reorient_production
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Breaking_from_vassalage
@@ -167,7 +167,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Research_Investment
-		icon = GFX_focus_research
+		icon = GFX_focus_mvlv_research_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Requesting_assistance_1
@@ -184,7 +184,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_To_Battle_against_BETA
-		icon = GFX_focus_generic_coastal_fort
+		icon = GFX_focus_mvlv_hive_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Research_Investment
@@ -222,7 +222,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Request_to_UNI
-		icon = GFX_focus_generic_university_2
+		icon = GFX_focus_mvlv_un_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_To_Battle_against_BETA
@@ -257,7 +257,7 @@ focus_tree = {
 	#####
 	focus = {
 		id = CAN_Approaching_France
-		icon = GFX_focus_DLC_la_resistance
+		icon = GFX_focus_mvlv_generic_can
 		x = 3
 		y = 1
 		relative_position_id = CAN_Breaking_from_vassalage
@@ -279,7 +279,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Merger_with_Fifth_Republic
-		icon = GFX_focus_fra_french_union
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Approaching_France
@@ -325,7 +325,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_French_Canadian_Union
-		icon = GFX_focus_generic_vatican_state
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Merger_with_Fifth_Republic
@@ -356,7 +356,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_French_Army_Exp
-		icon = GFX_focus_focus_fra_orleans_restoration
+		icon = GFX_focus_mvlv_army_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_French_Canadian_Union
@@ -374,7 +374,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Strengthening_elite_few
-		icon = GFX_focus_secret_rearmament
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_French_Army_Exp
@@ -396,7 +396,7 @@ focus_tree = {
 	###
 	focus = {
 		id = CAN_As_eldest_daughter_of_British
-		icon = GFX_focus_DLC_man_the_guns
+		icon = GFX_focus_mvlv_generic_can
 		x = 5
 		y = 1
 		relative_position_id = CAN_Breaking_from_vassalage
@@ -444,7 +444,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_British_aid
-		icon = GFX_focus_DEN_no_regulations
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_As_eldest_daughter_of_British
@@ -463,7 +463,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Canadian_tsf
-		icon = GFX_focus_generic_air_defense
+		icon = GFX_focus_mvlv_tsf_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_British_aid
@@ -488,7 +488,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_For_Britain
-		icon = GFX_focus_eng_imperial_federation
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Canadian_tsf
@@ -511,7 +511,7 @@ focus_tree = {
 	#############
 	focus = {
 		id = CAN_Negotiations_with_US
-		icon = GFX_focus_chi_mission_to_the_us
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 16
 		y = 0
 		mutually_exclusive = {
@@ -527,7 +527,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Negotiations_to_policies
-		icon = GFX_focus_POL_complete_april_constitution
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Negotiations_with_US
@@ -548,7 +548,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Request_for_assistance_from_US
-		icon = GFX_focus_usa_reestablish_the_gold_standard
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Negotiations_to_policies
@@ -566,7 +566,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Offer_militar_assistance
-		icon = GFX_focus_POL_beck_ribbentrop
+		icon = GFX_focus_mvlv_army_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Request_for_assistance_from_US
@@ -597,7 +597,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_For_closer_relationship
-		icon = GFX_focus_generic_university_2
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Offer_militar_assistance
@@ -621,7 +621,7 @@ focus_tree = {
 	##
 	focus = {
 		id = CAN_Conventional_Weapons_Based_Doctrine
-		icon = GFX_focus_generic_combined_arms
+		icon = GFX_focus_mvlv_tactics_can
 		x = -3
 		y = 1
 		relative_position_id = CAN_For_closer_relationship
@@ -651,7 +651,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_New_tank_design
-		icon = GFX_focus_generic_tank_production
+		icon = GFX_focus_mvlv_armor_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Conventional_Weapons_Based_Doctrine
@@ -673,7 +673,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Mass_production_model
-		icon = GFX_focus_generic_license_production
+		icon = GFX_focus_mvlv_factory_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_New_tank_design
@@ -690,7 +690,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Coincidental_data_provision
-		icon = GFX_focus_SWI_embrace_rote_drei
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Mass_production_model
@@ -711,7 +711,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_American_aid
-		icon = GFX_focus_generic_american_investments
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Coincidental_data_provision
@@ -743,7 +743,7 @@ focus_tree = {
 	##
 	focus = {
 		id = CAN_Request_for_assistance_from_UN_2
-		icon = GFX_focus_generic_little_entente
+		icon = GFX_focus_mvlv_un_can
 		x = 0
 		y = 2
 		relative_position_id = CAN_For_closer_relationship
@@ -776,7 +776,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Military_support
-		icon = GFX_focus_CHL_enlarge_the_textile_industries
+		icon = GFX_focus_mvlv_army_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Request_for_assistance_from_UN_2
@@ -795,7 +795,7 @@ focus_tree = {
 	###
 	focus = {
 		id = CAN_Technical_support_from_US
-		icon = GFX_focus_ARG_develop_the_electricity_sector
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = -5
 		y = 1
 		relative_position_id = CAN_For_closer_relationship
@@ -827,7 +827,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Negotiations_with_Northrock_Grumman
-		icon = GFX_focus_generic_treaty
+		icon = GFX_focus_mvlv_diplomacy_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Technical_support_from_US
@@ -868,7 +868,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Participation_in_Project_Prominence
-		icon = GFX_focus_generic_women_in_military
+		icon = GFX_focus_mvlv_tsf_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Negotiations_with_Northrock_Grumman
@@ -887,7 +887,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Gathering_operational_know_how
-		icon = GFX_focus_FIN_weapon_caches
+		icon = GFX_focus_mvlv_liberation_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Participation_in_Project_Prominence
@@ -913,7 +913,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Finishing_touches
-		icon = GFX_focus_GRE_bedrock_of_balkan_stability
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		relative_position_id = CAN_Gathering_operational_know_how
@@ -955,7 +955,7 @@ focus_tree = {
 	######
 	focus = {
 		id = CAN_Cleansed_land
-		icon = GFX_focus_spa_the_spanish_miracle
+		icon = GFX_focus_mvlv_generic_can
 		x = 10
 		y = 1
 		available = {
@@ -1004,7 +1004,7 @@ focus_tree = {
 	####
 	focus = {
 		id = CAN_A_lonely_journey
-		icon = GFX_focus_ARG_defense_and_democracy
+		icon = GFX_focus_mvlv_generic_can
 		x = 10
 		y = 2
 		available = {
@@ -1025,7 +1025,7 @@ focus_tree = {
 	
 	focus = {
 		id = CAN_Intensive_Reconstruction_Policy
-		icon = GFX_focus_hol_the_foundations_of_defense
+		icon = GFX_focus_mvlv_reconstruction_can
 		x = 8
 		y = 2
 		available = {
@@ -1051,7 +1051,7 @@ focus_tree = {
 	##
 	focus = {
 		id = CAN_Explore_Alaska
-		icon = GFX_focus_ARG_capitalize_the_beef_industry
+		icon = GFX_focus_mvlv_generic_can
 		x = -2
 		y = 1
 		available = {
@@ -1084,7 +1084,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Alaska_deposits
-		icon = GFX_focus_generic_aluminum
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		available = {
@@ -1116,7 +1116,7 @@ focus_tree = {
 	##
 	focus = {
 		id = CAN_Further_promoting
-		icon = GFX_focus_ITA_devaluate_the_lire
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		available = {
@@ -1144,7 +1144,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Full_power_laying
-		icon = GFX_focus_POL_warsaw_main_station
+		icon = GFX_focus_mvlv_reconstruction_can
 		x = 0
 		y = 1
 		available = {
@@ -1195,7 +1195,7 @@ focus_tree = {
 	###
 	focus = {
 		id = CAN_investment_plan
-		icon = GFX_focus_generic_low_cost_housing
+		icon = GFX_focus_mvlv_economy_can
 		x = 12
 		y = 2
 		available = {
@@ -1229,7 +1229,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Investing_in_Ct_Lorraine
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_economy_can
 		x = 2
 		y = 1
 		available = {
@@ -1262,7 +1262,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Investing_in_research
-		icon = GFX_focus_ARG_universidad_de_buenos_aires
+		icon = GFX_focus_mvlv_research_can
 		x = 0
 		y = 1
 		available = {
@@ -1284,7 +1284,7 @@ focus_tree = {
 	###
 	focus = {
 		id = CAN_Investing_in_Quebec
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_economy_can
 		x = 0
 		y = 1
 		available = {
@@ -1317,7 +1317,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Quebec_large_deposits
-		icon = GFX_focus_generic_mining_industry
+		icon = GFX_focus_mvlv_generic_can
 		x = 0
 		y = 1
 		available = {
@@ -1347,7 +1347,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Ontario_Industrial_Policy
-		icon = GFX_focus_generic_modernize_industry
+		icon = GFX_focus_mvlv_factory_can
 		x = -2
 		y = 1
 		available = {
@@ -1375,7 +1375,7 @@ focus_tree = {
 	}
 	focus = {
 		id = CAN_Ontario_Defense_Industry
-		icon = GFX_focus_generic_industry_3
+		icon = GFX_focus_mvlv_factory_can
 		x = 0
 		y = 1
 		available = {

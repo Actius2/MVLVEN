@@ -1,0 +1,570 @@
+# MVLVEN's additions to the base game's Technologies.gfx. The base-game file itself is no longer
+# overridden, so every sprite added by later patches keeps loading.
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_escort_patrols_medium"
+		texturefile = "gfx/interface/technologies/escort_patrols.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_carrier_battlegroups_medium"
+		texturefile = "gfx/interface/technologies/carrier_battlegroups.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_massed_strikes_medium"
+		texturefile = "gfx/interface/technologies/massed_strikes.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_carrier_task_forces_medium"
+		texturefile = "gfx/interface/technologies/carrier_task_forces.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_carrier_primacy_medium"
+		texturefile = "gfx/interface/technologies/carrier_primacy.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_base_strike_medium"
+		texturefile = "gfx/interface/technologies/base_strike.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_naval_air_operations_medium"
+		texturefile = "gfx/interface/technologies/naval_air_operations.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_carrier_operations_medium"
+		texturefile = "gfx/interface/technologies/carrier_operations.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_capital_ship_raiders_medium"
+		texturefile = "gfx/interface/technologies/capital_ship_raiders.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_raider_patrols_medium"
+		texturefile = "gfx/interface/technologies/raider_patrols.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_wolfpacks_medium"
+		texturefile = "gfx/interface/technologies/wolfpacks.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_unrestricted_submarine_warfare_medium"
+		texturefile = "gfx/interface/technologies/unrestricted_submarine_warfare.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_trade_interdiction_medium"
+		texturefile = "gfx/interface/technologies/trade_interdiction.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_submarine_offensive_medium"
+		texturefile = "gfx/interface/technologies/submarine_offensive.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_convoy_interdiction_medium"
+		texturefile = "gfx/interface/technologies/convoy_interdiction.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_undersea_blockade_medium"
+		texturefile = "gfx/interface/technologies/undersea_blockade.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_submarine_operations_medium"
+		texturefile = "gfx/interface/technologies/submarine_operations.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_escort_carriers_medium"
+		texturefile = "gfx/interface/technologies/escort_carriers.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_convoy_escorts_medium"
+		texturefile = "gfx/interface/technologies/convoy_escorts.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_convoy_sailing_medium"
+		texturefile = "gfx/interface/technologies/convoy_sailing.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_grand_battlefleet_medium"
+		texturefile = "gfx/interface/technologies/grand_battlefleet.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_floating_airfield_medium"
+		texturefile = "gfx/interface/technologies/floating_airfield.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_floating_fortress_medium"
+		texturefile = "gfx/interface/technologies/floating_fortress.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_hunter_killer_groups_medium"
+		texturefile = "gfx/interface/technologies/hunter_killer_groups.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_subsidiary_carrier_role_medium"
+		texturefile = "gfx/interface/technologies/subsidiary_carrier_role.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_battlefleet_concentration_medium"
+		texturefile = "gfx/interface/technologies/battlefleet_concentration.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_fleet_in_being_medium"
+		texturefile = "gfx/interface/technologies/fleet_in_being.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_naval_strike_torpedo_tactics_medium"
+		texturefile = "gfx/interface/technologies/naval_strike_torpedo_tactics.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_naval_strike_tactics_medium"
+		texturefile = "gfx/interface/technologies/naval_strike_tactics.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_mass_destruction_medium"
+		texturefile = "gfx/interface/technologies/mass_destruction.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_flying_fortress_medium"
+		texturefile = "gfx/interface/technologies/flying_fortress.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_escort_relay_system_medium"
+		texturefile = "gfx/interface/technologies/escort_relay_system.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_infiltration_bombing_medium"
+		texturefile = "gfx/interface/technologies/infiltration_bombing.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_night_bombing_medium"
+		texturefile = "gfx/interface/technologies/night_bombing.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_strategic_destruction_medium"
+		texturefile = "gfx/interface/technologies/strategic_destruction.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_ground_support_integration_medium"
+		texturefile = "gfx/interface/technologies/ground_support_integration.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_keypoint_bombing_medium"
+		texturefile = "gfx/interface/technologies/keypoint_bombing.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_carousel_bombing_medium"
+		texturefile = "gfx/interface/technologies/carousel_bombing.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_logistical_bombing_medium"
+		texturefile = "gfx/interface/technologies/logistical_bombing.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_infrastructure_destruction_medium"
+		texturefile = "gfx/interface/technologies/infrastructure_destruction.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_operational_destruction_medium"
+		texturefile = "gfx/interface/technologies/operational_destruction.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_combat_unit_destruction_medium"
+		texturefile = "gfx/interface/technologies/combat_unit_destruction.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_low_echelon_support_medium"
+		texturefile = "gfx/interface/technologies/low_echelon_support.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_hunt_and_destroy_medium"
+		texturefile = "gfx/interface/technologies/hunt_and_destroy.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_direct_ground_support_medium"
+		texturefile = "gfx/interface/technologies/direct_ground_support.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_dive_bombing_medium"
+		texturefile = "gfx/interface/technologies/dive_bombing.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_home_defence_medium"
+		texturefile = "gfx/interface/technologies/home_defence.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_air_skirmish_medium"
+		texturefile = "gfx/interface/technologies/air_skirmish.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_forward_interception_medium"
+		texturefile = "gfx/interface/technologies/forward_interception.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_force_rotation_medium"
+		texturefile = "gfx/interface/technologies/force_rotation.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_offensive_formations_medium"
+		texturefile = "gfx/interface/technologies/offensive_formations.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_air_offense_medium"
+		texturefile = "gfx/interface/technologies/air_offense.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_formation_flying_medium"
+		texturefile = "gfx/interface/technologies/formation_flying.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_SOV_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/SOV_fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/JAP_fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_EUR_CAS1_medium"
+		texturefile = "gfx/interface/technologies/Victor.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_EUR_CAS2_medium"
+		texturefile = "gfx/interface/technologies/Vulcan.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CHI_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/CHI_fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_AFR_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_OSE_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CAN_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_SOA_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CEA_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_EEA_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_jet_engines_2_medium"
+		texturefile = "gfx/interface/technologies/M_TSF_basic.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_decimetric_radar_medium"
+		texturefile = "gfx/interface/technologies/decimetric_radar.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_improved_decimetric_radar_medium"
+		texturefile = "gfx/interface/technologies/improved_decimetric_radar.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_improved_centimetric_radar_medium"
+		texturefile = "gfx/interface/technologies/improved_centimetric_radar.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_advanced_centimetric_radar_medium"
+		texturefile = "gfx/interface/technologies/advanced_centimetric_radar.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_EEA_CAS1_medium"
+		texturefile = "gfx/interface/technologies/Tu-16.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_EUR_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ENG_fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_USA_interwar_antiair_medium"
+		texturefile = "gfx/interface/technologies/AA_1_allies.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_EUR_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_UNI_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_AFR_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_GEU_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_OSE_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_EEA_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CAN_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_SOA_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_CEA_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/USA_strategic_bomber1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_USA_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/USA_fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_GEU_CAS1_medium"
+		texturefile = "gfx/interface/technologies/Tu-16.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_AFR_CAS1_medium"
+		texturefile = "gfx/interface/technologies/Victor.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_OSE_CAS1_medium"
+		texturefile = "gfx/interface/technologies/Victor.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_GEU_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_UNI_MVLV_AL_shell_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/fighter1.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_armored_spearhead_medium"
+		texturefile = "gfx/interface/technologies/armored_spearhead.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_mechanised_offensive1_medium"
+		texturefile = "gfx/interface/technologies/mechanised_offensive1.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_mechanised_offensive2_medium"
+		texturefile = "gfx/interface/technologies/mechanised_offensive2.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_blitzkrieg1_medium"
+		texturefile = "gfx/interface/technologies/blitzkrieg1.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_blitzkrieg2_medium"
+		texturefile = "gfx/interface/technologies/blitzkrieg2.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_overwhelming_firepower1_medium"
+		texturefile = "gfx/interface/technologies/overwhelming_firepower1.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_overwhelming_firepower2_medium"
+		texturefile = "gfx/interface/technologies/overwhelming_firepower2.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_regimental_combat_teams1_medium"
+		texturefile = "gfx/interface/technologies/regimental_combat_teams1.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_regimental_combat_teams2_medium"
+		texturefile = "gfx/interface/technologies/regimental_combat_teams2.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_regimental_combat_teams3_medium"
+		texturefile = "gfx/interface/technologies/regimental_combat_teams3.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_overwhelming_firepower3_medium"
+		texturefile = "gfx/interface/technologies/overwhelming_firepower3.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_nd_conscription_medium"
+		texturefile = "gfx/interface/technologies/nd_conscription.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_infantry_offensive_medium"
+		texturefile = "gfx/interface/technologies/large_front_operations.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_grand_assault_medium"
+		texturefile = "gfx/interface/technologies/human_wave_offensive.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_absolute_defense_line_medium"
+		texturefile = "gfx/interface/technologies/defence_in_depth.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_human_infantry_offensive_medium"
+		texturefile = "gfx/interface/technologies/infantry_offensive.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_guerilla_warfare_medium"
+		texturefile = "gfx/interface/technologies/guerilla_warfare.dds"
+		alwaystransparent = yes
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/Arty/Art_1_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Arty/Art_2_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_artillery_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Arty/Art_3_allies.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_rocket_artillery_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/Arty/rocket_artillery_equipment.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_rocket_artillery_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Arty/Rocket_Art_2_axis.dds"
+		}
+
+	SpriteType = {
+		name = "GFX_JAP_gwtank_medium"
+		texturefile = "gfx/interface/technologies/JAP_basic_main_tank.dds"
+		}
+}

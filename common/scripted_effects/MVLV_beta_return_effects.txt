@@ -1,4 +1,4 @@
-﻿# BETA return (post-war): effects. See MVLV_beta_return_triggers.txt and events/MVLV_beta_return.txt.
+# BETA return (post-war): effects. See MVLV_beta_return_triggers.txt and events/MVLV_beta_return.txt.
 
 # Called whenever the BETA side loses a war or a BETA country capitulates. Schedules one
 # check on a human nation; the check re-arms itself if BETA are not gone yet.

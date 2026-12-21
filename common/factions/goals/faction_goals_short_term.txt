@@ -36,7 +36,7 @@ faction_goal_guerilla_expansion = {
 	visible = {
 		FROM = {
 			has_war = yes
-			is_literally_china = yes
+			original_tag = CHI
 		}
 	}
 	completed = {

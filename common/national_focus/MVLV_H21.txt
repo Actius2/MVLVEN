@@ -11,7 +11,7 @@ focus_tree = {
 
 	focus = {
 		id = BET_not_broken_hive
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		x = 17
 		y = 0
 

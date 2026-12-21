@@ -15,7 +15,7 @@ focus_tree = {
 	reset_on_civilwar = no
 	focus = {
 		id = BET_human_game
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		x = 3
 		y = 5
 		mutually_exclusive = {
@@ -49,7 +49,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_single_game
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		x = 8
 		y = 5
 		mutually_exclusive = {
@@ -76,7 +76,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_ending_game
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		x = 9
 		y = 0
 		#mutually_exclusive = { focus = BET_broken_original_hive }
@@ -117,7 +117,7 @@ focus_tree = {
 	}
 	focus = {
 		id = BET_humankill
-		icon = GFX_focus_jap_zaibatsu
+		icon = GFX_focus_mvlv_hive_bet
 		x = 1
 		y = 0
 		available = {

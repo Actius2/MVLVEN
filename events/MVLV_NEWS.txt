@@ -398,6 +398,7 @@ news_event = {
 	id = mvlv_news.14
 	desc = mvlv_news.14.d
 	title = mvlv_news.14.t
+	picture = GFX_mvlv_news_ev_g_bomb
 	#picture = GFX_mvlv_hive_uncapitulation
 	
 	#Needs testing to see if it works correctly

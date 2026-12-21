@@ -3,6 +3,7 @@ country_event = {
 	id = mvlv_soa.1
 	desc = mvlv_soa.1.d
 	title = mvlv_soa.1.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -14,6 +15,7 @@ country_event = {
 	id = mvlv_soa.2
 	desc = mvlv_soa.2.d
 	title = mvlv_soa.2.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 
@@ -25,6 +27,7 @@ country_event = {
 	id = mvlv_soa.3
 	desc = mvlv_soa.3.d
 	title = mvlv_soa.3.t
+	picture = GFX_mvlv_ev_council
 	
 	is_triggered_only = yes
 	immediate = {

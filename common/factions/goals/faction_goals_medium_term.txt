@@ -681,10 +681,10 @@ faction_goal_control_chinese_metals = {
 	}
 	visible = {
 		FROM = {
-			is_independent_china_or_warlord = no
+			NOT = { original_tag = CHI }
 		}
 		all_allied_country = {
-			is_independent_china_or_warlord = no
+			NOT = { original_tag = CHI }
 		}
 		any_collection_element = {
 			collection = {

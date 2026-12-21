@@ -12,7 +12,7 @@ focus_tree = {
 	focus = {
 		#A true international alliance
 		id = UNI_theTrueUnitedNation
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_un_uni
 		x = 25
 		y = 0
 		mutually_exclusive = {
@@ -30,7 +30,7 @@ focus_tree = {
 	focus = {
 
 		id = UNI_NegotiateWithUSA
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_propaganda_uni
 		relative_position_id = UNI_theTrueUnitedNation
 		prerequisite = {
 			focus = UNI_theTrueUnitedNation
@@ -52,7 +52,7 @@ focus_tree = {
 	focus = {
 
 		id = UNI_strengthen_the_English_Channel_line
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_fortification_uni
 
 		relative_position_id = UNI_theTrueUnitedNation
 		prerequisite = {
@@ -84,7 +84,7 @@ focus_tree = {
 	focus = {
 
 		id = UNI_allayWithJapan
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_uni
 		relative_position_id = "UNI_theTrueUnitedNation"
 		prerequisite = {
 			focus = "UNI_theTrueUnitedNation"
@@ -106,7 +106,7 @@ focus_tree = {
 	focus = {
 
 		id = UNI_East_Asian_Emergency_transportation_policy
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_uni
 		relative_position_id = "UNI_theTrueUnitedNation"
 		prerequisite = {
 			focus = "UNI_theTrueUnitedNation"
@@ -135,7 +135,7 @@ focus_tree = {
 	focus = {
 		#Strengthen solidarity with Africa
 		id = "UNI_StrengthenAfricaFront"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_generic_uni
 		#text = 
 		relative_position_id = "UNI_theTrueUnitedNation"
 		prerequisite = {
@@ -161,7 +161,7 @@ focus_tree = {
 	focus = {
 		#Americas early mobilization law
 		id = UNI_Central_SouthAmericaMobilization
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_army_uni
 
 		relative_position_id = UNI_theTrueUnitedNation
 		prerequisite = {
@@ -199,7 +199,7 @@ focus_tree = {
 	focus = {
 
 		id = UNI_LessonsFromOperationLucifer
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_un_uni
 		#text = 
 		relative_position_id = "UNI_theTrueUnitedNation"
 		prerequisite = {
@@ -249,7 +249,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_JointResearch"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_research_uni
 		#text = 
 		relative_position_id = "UNI_LessonsFromOperationLucifer"
 		prerequisite = {
@@ -282,7 +282,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_JointIndustrialProduction"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_factory_uni
 		#text = 
 		relative_position_id = "UNI_JointResearch"
 		prerequisite = {
@@ -317,7 +317,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_StandardizedProductionSequence"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_factory_uni
 		#text = 
 		relative_position_id = "UNI_JointIndustrialProduction"
 		prerequisite = {
@@ -352,7 +352,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_JointTSFPilotTraining"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_LessonsFromOperationLucifer"
 		prerequisite = {
@@ -385,7 +385,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_StandardizedDataLink"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_army_uni
 		#text = 
 		relative_position_id = "UNI_JointTSFPilotTraining"
 		prerequisite = {
@@ -420,7 +420,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_JointCommandPost"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_command_uni
 		#text = 
 		relative_position_id = "UNI_StandardizedDataLink"
 		prerequisite = {
@@ -455,7 +455,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_AmericaIndustryConsolidation"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_factory_uni
 		#text = 
 		relative_position_id = "UNI_LessonsFromOperationLucifer"
 		prerequisite = {
@@ -505,7 +505,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_IncreaseAtlanticRegionFoodProduction"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_food_uni
 		#text = 
 		relative_position_id = "UNI_AmericaIndustryConsolidation"
 		prerequisite = {
@@ -573,7 +573,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_SEADevelopment"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_research_uni
 		#text = 
 		relative_position_id = "UNI_IncreaseAtlanticRegionFoodProduction"
 		prerequisite = {
@@ -617,7 +617,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_CooperateWithBolsheviks"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_uni
 		#text = 
 		relative_position_id = "UNI_JointCommandPost"
 		prerequisite = {
@@ -648,7 +648,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_EstablishContactInAlaska"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_hive_uni
 		#text = 
 		relative_position_id = "UNI_CooperateWithBolsheviks"
 		prerequisite = {
@@ -675,7 +675,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_allayWithUSSR"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_uni
 		#text = 
 		relative_position_id = "UNI_EstablishContactInAlaska"
 		prerequisite = {
@@ -702,7 +702,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_LookIntoTheFuture"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_independence_uni
 		#text = 
 		relative_position_id = "UNI_allayWithUSSR"
 		prerequisite = {
@@ -740,7 +740,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_allayWithUFC"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_diplomacy_uni
 		#text = 
 		relative_position_id = "UNI_CooperateWithBolsheviks"
 		prerequisite = {
@@ -767,7 +767,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_TaiwanConstructionProtocol"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_research_uni
 		#text = 
 		relative_position_id = "UNI_allayWithUFC"
 		prerequisite = {
@@ -803,7 +803,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_JointExerciseWithBaoFengTestFlight"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_liberation_uni
 		#text = 
 		relative_position_id = "UNI_TaiwanConstructionProtocol"
 		prerequisite = {
@@ -833,7 +833,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_ConsolidateAlternativePlans"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_alternative_uni
 		#text = 
 		relative_position_id = "UNI_JointExerciseWithBaoFengTestFlight"
 		prerequisite = {
@@ -863,7 +863,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_ReuseAL3"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_alternative_uni
 		#text = 
 		relative_position_id = "UNI_ConsolidateAlternativePlans"
 		prerequisite = {
@@ -892,7 +892,7 @@ focus_tree = {
 	focus = {
 
 		id = UNI_FruitofTheNewAL3
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tactics_uni
 		relative_position_id = UNI_ReuseAL3
 		prerequisite = {
 			focus = UNI_ReuseAL3
@@ -953,7 +953,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_AdditionalFundForAL4"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_alternative_uni
 		#text = 
 		relative_position_id = "UNI_ConsolidateAlternativePlans"
 		prerequisite = {
@@ -992,7 +992,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_EnhanceA01ValkyrieSquadron"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_AdditionalFundForAL4"
 		prerequisite = {
@@ -1024,7 +1024,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_PromoteIrinaPyatkh"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_command_uni
 		#text = 
 		relative_position_id = "UNI_EnhanceA01ValkyrieSquadron"
 		prerequisite = {
@@ -1051,7 +1051,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_AdjustAL5FocalPoint"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_alternative_uni
 		#text = 
 		relative_position_id = "UNI_ConsolidateAlternativePlans"
 		prerequisite = {
@@ -1084,7 +1084,7 @@ focus_tree = {
 	focus = {
 ###need_check
 		id = "UNI_EnhanceOrbitalCorps"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_orbital_uni
 		#text = 
 		relative_position_id = "UNI_AdjustAL5FocalPoint"
 		prerequisite = {
@@ -1111,7 +1111,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_UNSCJointCommand"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_orbital_uni
 		#text = 
 		relative_position_id = "UNI_EnhanceOrbitalCorps"
 		prerequisite = {
@@ -1140,7 +1140,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_AftermathOfOperationOuka"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_liberation_uni
 		relative_position_id = "UNI_UNSCJointCommand"
 		prerequisite = {
 			focus = "UNI_UNSCJointCommand"
@@ -1210,7 +1210,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_DawnWillCome"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_liberation_uni
 		#text = 
 		relative_position_id = "UNI_AftermathOfOperationOuka"
 		prerequisite = {
@@ -1244,7 +1244,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_UNIndustrialProductionReorganiseProtocol"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_factory_uni
 		#text = 
 		x = 35
 		y = 0
@@ -1268,7 +1268,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_FocusOnTSFProduction"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_UNIndustrialProductionReorganiseProtocol"
 		prerequisite = {
@@ -1297,7 +1297,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_ImproveTSFQuality"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_FocusOnTSFProduction"
 		prerequisite = {
@@ -1324,7 +1324,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_BalanacedProduction"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_factory_uni
 		#text = 
 		relative_position_id = "UNI_UNIndustrialProductionReorganiseProtocol"
 		prerequisite = {
@@ -1353,7 +1353,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_QuantityOverQuality"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_factory_uni
 		#text = 
 		relative_position_id = "UNI_BalanacedProduction"
 		prerequisite = {
@@ -1380,7 +1380,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_FocusOnCartridgeProduction"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_artillery_uni
 		#text = 
 		relative_position_id = "UNI_UNIndustrialProductionReorganiseProtocol"
 		prerequisite = {
@@ -1409,7 +1409,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_AbsorbExternalCartridgeProductionTech"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_research_uni
 		#text = 
 		relative_position_id = "UNI_FocusOnCartridgeProduction"
 		prerequisite = {
@@ -1436,7 +1436,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_NextGenTSFDevelopment"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_QuantityOverQuality"
 		prerequisite = {
@@ -1470,7 +1470,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_ClassifiedJointTSFDevWithUSA"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_NextGenTSFDevelopment"
 		prerequisite = {
@@ -1503,7 +1503,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_ClassifiedJointTSFDevWithJAP"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_NextGenTSFDevelopment"
 		prerequisite = {
@@ -1535,7 +1535,7 @@ focus_tree = {
 	}
 	focus = {
 		id = "UNI_InternalNextGenTSFDevelopment"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		#text = 
 		relative_position_id = "UNI_NextGenTSFDevelopment"
 		prerequisite = {
@@ -1564,7 +1564,7 @@ focus_tree = {
 	focus = {
 
 		id = "UNI_4thGenTSFDev"
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_mvlv_tsf_uni
 		relative_position_id = "UNI_ClassifiedJointTSFDevWithJAP"
 		prerequisite = {
 			focus = "UNI_ClassifiedJointTSFDevWithUSA"
@@ -1598,7 +1598,7 @@ focus_tree = {
 	#Start
 	focus = {
 		id = UNI_207
-		icon = GFX_focus_AST_rats_tobruk
+		icon = GFX_focus_mvlv_alternative_uni
 		x = 5
 		y = 0
 		cost = 4
@@ -1658,7 +1658,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UNI_xmos
-		icon = GFX_focus_AST_never_gallipoli
+		icon = GFX_focus_mvlv_tsf_uni
 		prerequisite = {
 			focus = UNI_207
 		}
@@ -1688,7 +1688,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UNI_00_unit
-		icon = GFX_focus_AST_squander_bug
+		icon = GFX_focus_mvlv_intelligence_uni
 		prerequisite = {
 			focus = UNI_xmos
 		}
@@ -1739,7 +1739,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UNI_sadogashima
-		icon = GFX_focus_attack_canada
+		icon = GFX_focus_mvlv_liberation_uni
 		prerequisite = {
 			focus = UNI_00_unit
 		}
@@ -1785,7 +1785,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UNI_operation_ouka
-		icon = GFX_focus_jap_cast_the_die
+		icon = GFX_focus_mvlv_un_uni
 		prerequisite = {
 			focus = UNI_sadogashima
 		}
@@ -1845,7 +1845,7 @@ focus_tree = {
 ###############################################
 	focus = {
 		id = UNI_a01
-		icon = GFX_focus_attack_india
+		icon = GFX_focus_mvlv_reconstruction_uni
 		x = 0
 		y = 1
 		prerequisite = {
@@ -1885,7 +1885,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UNI_vd
-		icon = GFX_focus_attack_france
+		icon = GFX_focus_mvlv_hive_uni
 		prerequisite = {
 			focus = UNI_a01
 		}
@@ -1909,7 +1909,7 @@ focus_tree = {
 	#Seizing Yokohama
 	focus = {
 		id = mvlv_uni_nf101
-		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		icon = GFX_focus_mvlv_generic_uni
 		x = 11
 		y = 0
 		#relative_position_id = mvlv_jap_nf7
@@ -1935,7 +1935,7 @@ focus_tree = {
 	#Building Yokohama Base
 	focus = {
 		id = mvlv_uni_nf102
-		icon = GFX_goal_continuous_non_factory_construct
+		icon = GFX_focus_mvlv_alternative_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf101
@@ -1981,7 +1981,7 @@ focus_tree = {
 	#Mutual evaluation test program
 	focus = {
 		id = mvlv_uni_nf103
-		icon = GFX_focus_AST_war_japan
+		icon = GFX_focus_mvlv_tactics_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf102
@@ -2005,7 +2005,7 @@ focus_tree = {
 	
 	focus = {
 		id = UNI_blue_flag
-		icon = GFX_focus_AST_war_japan
+		icon = GFX_focus_mvlv_research_uni
 		prerequisite = {
 			focus = mvlv_uni_nf103
 		}
@@ -2039,7 +2039,7 @@ focus_tree = {
 	}
 	focus = {
 		id = UNI_yukon_base
-		icon = GFX_focus_attack_australia
+		icon = GFX_focus_mvlv_reconstruction_uni
 		prerequisite = {
 			focus = UNI_blue_flag
 		}
@@ -2071,7 +2071,7 @@ focus_tree = {
 	#More diplomats
 	focus = {
 		id = mvlv_uni_nf104
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_focus_mvlv_generic_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf103
@@ -2086,7 +2086,7 @@ focus_tree = {
 	#Making good use of refugees
 	focus = {
 		id = mvlv_uni_nf105
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_focus_mvlv_refugee_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf104
@@ -2110,7 +2110,7 @@ focus_tree = {
 	#Refugee training
 	focus = {
 		id = mvlv_uni_nf106
-		icon = GFX_focus_RAJ_indianisation_of_army
+		icon = GFX_focus_mvlv_refugee_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf105
@@ -2134,7 +2134,7 @@ focus_tree = {
 	#Refugee volunteer army
 	focus = {
 		id = mvlv_uni_nf107
-		icon = GFX_focus_generic_little_entente
+		icon = GFX_focus_mvlv_refugee_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf106
@@ -2150,7 +2150,7 @@ focus_tree = {
 	#Nationwide weapons survey
 	focus = {
 		id = mvlv_uni_nf108
-		icon = GFX_goal_generic_production2
+		icon = GFX_focus_mvlv_propaganda_uni
 		x = 2
 		y = 1
 		relative_position_id = mvlv_uni_nf103
@@ -2184,7 +2184,7 @@ focus_tree = {
 	#Nationwide TSF survey
 	focus = {
 		id = mvlv_uni_nf109
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_focus_mvlv_tsf_uni
 		x = 0
 		y = 1
 		relative_position_id = mvlv_uni_nf108
@@ -2203,7 +2203,7 @@ focus_tree = {
 	#The ultimate TSF
 	focus = {
 		id = mvlv_uni_nf110
-		icon = GFX_focus_attack_france
+		icon = GFX_focus_mvlv_tsf_uni
 		x = 0
 		y = 4
 		relative_position_id = mvlv_uni_nf109
@@ -2227,7 +2227,7 @@ focus_tree = {
 	#Talks with refugee volunteer groups
 	focus = {
 		id = mvlv_uni_nf111
-		icon = GFX_goal_generic_major_alliance
+		icon = GFX_focus_mvlv_refugee_uni
 		x = -2
 		y = 1
 		relative_position_id = mvlv_uni_nf105
@@ -2246,7 +2246,7 @@ focus_tree = {
 	#Refugee self-reliance
 	focus = {
 		id = mvlv_uni_nf112
-		icon = GFX_goal_continuous_increase_nu
+		icon = GFX_focus_mvlv_refugee_uni
 		x = 0
 		y = 1
 		available = {

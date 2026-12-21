@@ -35,16 +35,16 @@ rule_group_geographical = {
 		joining_rule_neighbors_only
 		joining_rule_same_continent_only
 		joining_rule_china_only
-		joining_rule_east_asia_only
+		# not in MVLVEN: joining_rule_east_asia_only
 		joining_rule_asia_pacific_ocenania_only
 		joining_rule_asia_only
 		joining_rule_africa_only
 		joining_rule_americas_only
 		joining_rule_nordics_only
 		joining_rule_baltics_only
-		joining_rule_islamic_only
-		joining_rule_balkans_only
-		joining_rule_hispanic_only
+		# not in MVLVEN: joining_rule_islamic_only
+		# not in MVLVEN: joining_rule_balkans_only
+		# not in MVLVEN: joining_rule_hispanic_only
 	}
 }
 
@@ -164,10 +164,10 @@ rule_group_peace_rules = {
 		faction_peace_rule_puppeting_focus
 		faction_peace_rule_no_puppeting
 		faction_peace_rule_liberation_focus
-		faction_peace_rule_ideology_focus
+		# not in MVLVEN: faction_peace_rule_ideology_focus
 		faction_peace_rule_conquest_focus
 		faction_peace_take_claimed_focus
-		faction_peace_china_focus # New Order in East Asia 
+		# not in MVLVEN: faction_peace_china_focus # New Order in East Asia 
 	}
 }
 

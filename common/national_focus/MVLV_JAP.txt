@@ -24,7 +24,7 @@ focus_tree = {
 	#Operation Lucifer
 	focus = {
 		id = mvlv_jap_nf1
-		icon = GFX_focus_spr_torchbearers_of_tomorrow
+		icon = GFX_focus_mvlv_liberation_jap
 		x = 25
 		y = 0
 		cost = 1.00
@@ -63,7 +63,7 @@ focus_tree = {
 	#Reconstruction plan
 	focus = {
 		id = mvlv_jap_nf2
-		icon = GFX_goal_continuous_non_factory_construct
+		icon = GFX_focus_mvlv_reconstruction_jap
 		x = -2
 		y = 1
 		relative_position_id = mvlv_jap_nf1
@@ -84,7 +84,7 @@ focus_tree = {
 	#Skilled civil engineers
 	focus = {
 		id = mvlv_jap_nf3
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_mvlv_research_jap
 		x = -4
 		y = 1
 		relative_position_id = mvlv_jap_nf2
@@ -103,7 +103,7 @@ focus_tree = {
 	#Outstanding railway technology
 	focus = {
 		id = mvlv_jap_nf4
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_mvlv_research_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf3
@@ -126,7 +126,7 @@ focus_tree = {
 	#Optimizing custom units
 	focus = {
 		id = mvlv_jap_nf5
-		icon = GFX_focus_jap_manchurian_project
+		icon = GFX_focus_mvlv_generic_jap
 		x = 2
 		y = 1
 		relative_position_id = mvlv_jap_nf1
@@ -152,7 +152,7 @@ focus_tree = {
 	#Project XFJ
 	focus = {
 		id = mvlv_jap_nf6
-		icon = GFX_focus_attack_australia
+		icon = GFX_focus_mvlv_tsf_jap
 		x = 6
 		y = 1
 		relative_position_id = mvlv_jap_nf2
@@ -182,7 +182,7 @@ focus_tree = {
 	#Domestic reconstruction
 	focus = {
 		id = mvlv_jap_nf7
-		icon = GFX_goal_generic_intelligence_exchange
+		icon = GFX_focus_mvlv_reconstruction_jap
 		x = 2
 		y = 2
 		relative_position_id = mvlv_jap_nf2
@@ -207,7 +207,7 @@ focus_tree = {
 	#Japan Strategic Research Society
 	focus = {
 		id = mvlv_jap_nf8
-		icon = GFX_focus_generic_japanese_imperial_glory
+		icon = GFX_focus_mvlv_tactics_jap
 		x = -1
 		y = 2
 		relative_position_id = mvlv_jap_nf7
@@ -233,7 +233,7 @@ focus_tree = {
 	#Political reorganization
 	focus = {
 		id = mvlv_jap_nf9
-		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		icon = GFX_focus_mvlv_politics_jap
 		x = 1
 		y = 2
 		relative_position_id = mvlv_jap_nf7
@@ -254,7 +254,7 @@ focus_tree = {
 	#Empire of the Imperial Guard
 	focus = {
 		id = mvlv_jap_nf10
-		icon = GFX_focus_jap_spiritual_mobilization
+		icon = GFX_focus_mvlv_fortification_jap
 		x = 0
 		y = 2
 		relative_position_id = mvlv_jap_nf8
@@ -299,7 +299,7 @@ focus_tree = {
 	#Restoration of the Shogun
 	focus = {
 		id = mvlv_jap_nf11
-		icon = GFX_focus_man_claim_the_mandate_of_heaven
+		icon = GFX_focus_mvlv_reconstruction_jap
 		x = 0
 		y = 2
 		relative_position_id = mvlv_jap_nf9
@@ -333,7 +333,7 @@ focus_tree = {
 	#Railgun test
 	focus = {
 		id = mvlv_jap_nf12
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_focus_mvlv_artillery_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf6
@@ -359,7 +359,7 @@ focus_tree = {
 	#Japan-Soviet mutual agreement
 	focus = {
 		id = mvlv_jap_nf13
-		icon = GFX_focus_generic_socialist_science
+		icon = GFX_focus_mvlv_diplomacy_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf12
@@ -390,7 +390,7 @@ focus_tree = {
 	#European exchange deployment
 	focus = {
 		id = mvlv_jap_nf14
-		icon = GFX_focus_chi_british_cooperation
+		icon = GFX_focus_mvlv_generic_jap
 		x = -4
 		y = 1
 		relative_position_id = mvlv_jap_nf7
@@ -423,7 +423,7 @@ focus_tree = {
 	#Fortify the west
 	focus = {
 		id = mvlv_jap_nf15
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_fortification_jap
 		x = -2
 		y = 1
 		relative_position_id = mvlv_jap_nf7
@@ -463,7 +463,7 @@ focus_tree = {
 	#Fortify the north
 	focus = {
 		id = mvlv_jap_nf16
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_mvlv_fortification_jap
 		x = 2
 		y = 1
 		relative_position_id = mvlv_jap_nf7
@@ -503,7 +503,7 @@ focus_tree = {
 	#East Asian aid
 	focus = {
 		id = mvlv_jap_nf17
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_diplomacy_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf4
@@ -535,7 +535,7 @@ focus_tree = {
 	#Activate the Greater East Asia Belt
 	focus = {
 		id = mvlv_jap_nf17_b
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_generic_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf17
@@ -640,7 +640,7 @@ focus_tree = {
 	#Greater East Asia Belt defense line
 	focus = {
 		id = mvlv_jap_nf17_a
-		icon = GFX_focus_mex_privatisation
+		icon = GFX_focus_mvlv_fortification_jap
 		x = -2
 		y = 1
 		relative_position_id = mvlv_jap_nf17
@@ -689,7 +689,7 @@ focus_tree = {
 	#Japan-Europe technology agreement
 	focus = {
 		id = mvlv_jap_nf18
-		icon = GFX_goal_tfv_strengthen_commonwealth_ties
+		icon = GFX_focus_mvlv_research_jap
 		x = 0
 		y = 1
 		relative_position_id = mvlv_jap_nf14
@@ -727,7 +727,7 @@ focus_tree = {
 	#A reborn Empire of Japan
 	focus = {
 		id = mvlv_jap_nf19
-		icon = GFX_focus_jap_pacific_guardian
+		icon = GFX_focus_mvlv_generic_jap
 		x = 1
 		y = 1
 		relative_position_id = mvlv_jap_nf10
@@ -777,5 +777,214 @@ focus_tree = {
 				}
 			}
 		}	
+	}
+	#####################################################################
+	# Homeland Defense branch (added in MVLVEN)
+	#Reorganize the Imperial Army
+	focus = {
+		id = mvlv_jap_nf20
+		icon = GFX_focus_mvlv_army_jap
+		x = 9
+		y = 1
+		relative_position_id = mvlv_jap_nf1
+		prerequisite = { focus = mvlv_jap_nf1 }
+		cost = 5.00
+		ai_will_do = { base = 50 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 25
+			add_ideas = JAP_idea_army_reorganization
+		}
+	}
+	#Fubuki Training Program
+	focus = {
+		id = mvlv_jap_nf21
+		icon = GFX_focus_mvlv_army_jap
+		x = -1
+		y = 1
+		relative_position_id = mvlv_jap_nf20
+		prerequisite = { focus = mvlv_jap_nf20 }
+		cost = 5.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			army_experience = 15
+			add_tech_bonus = {
+				name = mvlv_jap_nf21
+				bonus = 1
+				uses = 2
+				technology = MVLV_research_tsf_2_light_framework
+				technology = MVLV_research_tsf_3_light_framework
+				technology = MVLV_research_OS_2
+				technology = MVLV_research_OS_3
+			}
+		}
+	}
+	#Sea of Japan Coastal Defense Line
+	focus = {
+		id = mvlv_jap_nf22
+		icon = GFX_focus_mvlv_fortification_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf20
+		prerequisite = { focus = mvlv_jap_nf20 }
+		cost = 7.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_coastal = yes
+					is_core_of = ROOT
+					is_fully_controlled_by = ROOT
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = { all_provinces = yes limit_to_coastal = yes }
+				}
+			}
+		}
+	}
+	#Close-Combat Doctrine of the Imperial Army
+	focus = {
+		id = mvlv_jap_nf23
+		icon = GFX_focus_mvlv_tactics_jap
+		x = 0
+		y = 1
+		relative_position_id = mvlv_jap_nf21
+		prerequisite = { focus = mvlv_jap_nf21 }
+		cost = 7.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_tech_bonus = {
+				name = mvlv_jap_nf23
+				bonus = 1
+				uses = 2
+				technology = MVLV_research_combat_sword
+				technology = MVLV_research_OS_close_1
+				technology = MVLV_research_OS_close_2
+				technology = MVLV_research_OS_close_3
+			}
+		}
+	}
+	#Imperial Navy Fire Support
+	focus = {
+		id = mvlv_jap_nf24
+		icon = GFX_focus_mvlv_navy_jap
+		x = 0
+		y = 1
+		relative_position_id = mvlv_jap_nf22
+		prerequisite = { focus = mvlv_jap_nf22 }
+		cost = 7.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		completion_reward = {
+			navy_experience = 25
+			add_ideas = JAP_idea_naval_fire_support
+		}
+	}
+	#Rebuild the Kansai Industrial Belt
+	focus = {
+		id = mvlv_jap_nf25
+		icon = GFX_focus_mvlv_factory_jap
+		x = -1
+		y = 1
+		relative_position_id = mvlv_jap_nf23
+		prerequisite = { focus = mvlv_jap_nf23 }
+		cost = 10.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = { building = industrial_complex size > 1 include_locked = yes }
+				}
+				prioritize = { 282 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	#Takemikazuchi Production Lines
+	focus = {
+		id = mvlv_jap_nf26
+		icon = GFX_focus_mvlv_factory_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf23
+		prerequisite = { focus = mvlv_jap_nf23 }
+		cost = 10.00
+		ai_will_do = { base = 20 }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { is_core_of = ROOT }
+				prioritize = { 282 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	#Student Pilot Conscription
+	focus = {
+		id = mvlv_jap_nf27
+		icon = GFX_focus_mvlv_tsf_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf24
+		prerequisite = { focus = mvlv_jap_nf24 }
+		cost = 5.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		completion_reward = {
+			add_manpower = 30000
+			add_ideas = JAP_idea_student_conscription
+		}
+	}
+	#Kou-21 Staging Area
+	focus = {
+		id = mvlv_jap_nf28
+		icon = GFX_focus_mvlv_hive_jap
+		x = 1
+		y = 1
+		relative_position_id = mvlv_jap_nf26
+		prerequisite = { focus = mvlv_jap_nf26 }
+		prerequisite = { focus = mvlv_jap_nf27 }
+		cost = 7.00
+		ai_will_do = { base = 10 }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		completion_reward = {
+			army_experience = 25
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = ROOT }
+			add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = ROOT }
+		}
+	}
+	#The Last Line of Humanity
+	focus = {
+		id = mvlv_jap_nf29
+		icon = GFX_focus_mvlv_fortification_jap
+		x = -1
+		y = 1
+		relative_position_id = mvlv_jap_nf28
+		prerequisite = { focus = mvlv_jap_nf25 }
+		prerequisite = { focus = mvlv_jap_nf28 }
+		cost = 10.00
+		ai_will_do = { base = 20 }
+		completion_reward = {
+			add_war_support = 0.1
+			add_ideas = JAP_idea_homeland_resolve
+		}
 	}
 }
