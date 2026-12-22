@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MVLVEN event picture tool</title>
+<style>
+:root{--bg:#14171a;--panel:#1c2125;--line:#343c42;--text:#e4e2da;--dim:#9aa3a6;--amber:#f0a43a;--green:#76c893;--red:#ef7b6c}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font:15px/1.45 "Segoe UI",system-ui,sans-serif}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+button{background:#2a3137;border:1px solid #48525a;border-radius:4px;padding:7px 14px;cursor:pointer}
+button:hover:not(:disabled){background:#364047}
+button:disabled{opacity:.45;cursor:default}
+button.main{background:var(--amber);border-color:var(--amber);color:#1a1408;font-weight:600}
+button.main:hover:not(:disabled){background:#ffb955}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+header{display:flex;gap:14px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+h1{font-size:17px;margin:0}
+#folder{color:var(--dim);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#start{margin:auto;max-width:560px;padding:24px}
+#start h2{margin:0 0 8px;font-size:24px}
+#start p{color:var(--dim)}
+#start .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+#app{flex:1;min-height:0;display:grid;grid-template-columns:minmax(300px,400px) 1fr}
+#left{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line);background:var(--panel)}
+#filters{padding:12px;display:grid;gap:8px;border-bottom:1px solid var(--line)}
+input[type=search],select{width:100%;background:var(--bg);border:1px solid #48525a;border-radius:4px;padding:7px 9px}
+#count{display:flex;justify-content:space-between;align-items:center;color:var(--dim);font-size:13px}
+.link{background:none;border:0;padding:2px 0;color:var(--amber);font-size:13px}
+.link:hover:not(:disabled){background:none;text-decoration:underline}
+#list{overflow:auto;flex:1;margin:0;padding:0;list-style:none}
+#list label{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:7px 12px;border-bottom:1px solid #262c31;cursor:pointer}
+#list label:hover{background:#242a2f}
+#list label.on{background:#3a3020}
+#list input{width:16px;height:16px;accent-color:var(--amber);margin:0}
+#list small{display:block;color:var(--dim);font-size:12px;overflow-wrap:anywhere}
+.tag{font-size:12px;color:var(--dim);white-space:nowrap}
+.tag.mine{color:var(--green)}
+#right{overflow:auto;padding:18px 22px 90px;min-width:0}
+#right h2{font-size:18px;margin:0 0 4px;overflow-wrap:anywhere}
+.dim{color:var(--dim)}
+#now{display:flex;gap:16px;align-items:flex-start;margin:12px 0 18px;flex-wrap:wrap}
+#now canvas{border:1px solid var(--line);max-width:100%;background:#000}
+#desc{max-width:62ch;max-height:9em;overflow:auto;white-space:pre-line;color:var(--dim);font-size:14px;flex:1;min-width:220px}
+#hint{border-left:3px solid var(--amber);padding:4px 12px;margin:0 0 16px}
+#drop{border:2px dashed #55606a;border-radius:6px;padding:26px;text-align:center}
+#drop.over{border-color:var(--amber);background:#2b261b}
+#drop button{margin-top:10px}
+.crop{margin:18px 0}
+.crop h3{font-size:15px;margin:0 0 8px}
+.crop .row{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.crop canvas.edit{cursor:grab;touch-action:none;max-width:100%;border:1px solid #55606a}
+.crop canvas.edit:active{cursor:grabbing}
+.crop label{display:flex;gap:10px;align-items:center;margin-top:8px;color:var(--dim)}
+.crop input[type=range]{width:240px;accent-color:var(--amber)}
+.warn{color:var(--amber)}
+#bar{position:sticky;bottom:-90px;margin:18px -22px -90px;padding:12px 22px;background:var(--panel);border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#msg{flex:1;min-width:200px}
+.ok{color:var(--green)}.err{color:var(--red)}
+@media(max-width:800px){#app{grid-template-columns:1fr;grid-template-rows:42vh 1fr}#left{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header><h1>Event picture tool</h1><span id="folder"></span><button id="reopen" hidden>Change folder</button></header>
+
+<div id="start">
+  <h2>Open your mod folder</h2>
+  <p>Pick the MVLVEN folder, the one with <b>events</b>, <b>gfx</b> and <b>interface</b> inside. Your browser will ask to let this page save changes there. Nothing is uploaded.</p>
+  <div class="row"><button class="main" id="open">Open mod folder</button><button id="last" hidden></button></div>
+  <p id="startMsg" role="status"></p>
+</div>
+
+<div id="app" hidden>
+  <section id="left" aria-label="Events">
+    <div id="filters">
+      <input type="search" id="q" placeholder="Search by title, text or id" aria-label="Search events">
+      <select id="show" aria-label="Which events to show">
+        <option value="all">All events</option>
+        <option value="mine">Events you changed</option>
+        <option value="todo">Events you haven't changed</option>
+        <option value="news">News events (wide)</option>
+      </select>
+      <select id="scene" aria-label="Scene from the screenshot list"><option value="">Pick a scene from the screenshot list…</option></select>
+      <div id="count"><span id="n"></span><button class="link" id="clear">Clear ticks</button></div>
+    </div>
+    <ul id="list"></ul>
+  </section>
+  <main id="right">
+    <h2 id="title">Tick one or more events</h2>
+    <div id="sub" class="dim">They will all get the same picture.</div>
+    <div id="now" hidden>
+      <div><canvas id="cur" width="210" height="176"></canvas><div class="dim" id="curName"></div>
+        <button class="link" id="same">Tick every event with this picture</button></div>
+      <div id="desc"></div>
+    </div>
+    <p id="hint" hidden></p>
+    <div id="drop">Drop a screenshot here, or paste one with Ctrl+V<br><button id="browse">Choose a file</button><input type="file" id="file" accept="image/*" hidden></div>
+    <div id="crops"></div>
+    <div id="bar"><button class="main" id="save" disabled>Save picture</button><button id="restore" disabled>Restore original</button><span id="msg" role="status"></span></div>
+  </main>
+</div>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const SIZES = {report: {w: 210, h: 176, label: "Normal event"}, news: {w: 397, h: 153, label: "News event (wide)"}};
+const PIC_DIR = "gfx/event_pictures/custom", GFX_FILE = "interface/MVLV_custom_event_pictures.gfx";
+const range = (p, a, b) => Array.from({length: b - a + 1}, (_, i) => p + (a + i));
+const SCENES = [
+  ["BETA charging, few or no humans", "Season 1, episode 1", ["BETA.5", "BETA.6", "mvlv_h21.1"]],
+  ["BETA coming ashore", "Season 1, episode 3", ["BETA.10", "mvlv_jap.4", "mvlv_jap.5"]],
+  ["Hive monument on the horizon", "Season 2, episodes 8–9", ["mvlv_canon.100", ...range("mvlv_canon.", 102, 126)]],
+  ["Hive monument blown apart", "Season 2, episode 9", ["mvlv_news.1", "mvlv_news.3", "mvlv_uni.38", "BETA.98"]],
+  ["Rebel TSFs in Tokyo", "Season 1, episode 8", ["mvlv_generic.8", "mvlv_generic.6"]],
+  ["Night pursuit of the Shogun", "Season 1, episodes 9–10", ["mvlv_generic.9", "mvlv_generic.10"]],
+  ["Yuuhi weak in the cockpit", "Season 1, episode 10", ["mvlv_generic.14"]],
+  ["BETA loose on the training ground", "Season 2, episode 2", ["mvlv_uni.25", "mvlv_uni.42"]],
+  ["Sumika, or Yuuko in the lab", "Season 2, episode 6", ["mvlv_uni.9", "mvlv_uni.26"]],
+  ["Takeru at the base gate", "Season 1, episode 2", ["mvlv_uni.41"]],
+  ["The 207th training with the new OS", "Season 1, episode 5 or season 2, episode 2", ["mvlv_uni.11", "mvlv_uni.12", "mvlv_uni.13"]],
+  ["The 207th's graduation", "Season 2, episode 1", ["mvlv_uni.1"]],
+  ["The Valkyries lined up", "Season 2, episode 5 or 7", ["mvlv_uni.24"]],
+  ["Orbital divers dropping", "Season 2, episode 8", ["mvlv_uni.29"]],
+  ["Orbital or fleet bombardment", "Season 2, episode 8", ["mvlv_uni.28"]],
+  ["Fighting around the stranded Susano-O", "Season 2, episode 10", ["mvlv_news.8"]],
+  ["Sadogashima destroyed", "Season 2, episode 11", ["mvlv_news.9"]],
+  ["Civilians evacuated by boat", "Season 1, episode 1", ["mvlv_chi.1", "mvlv_chi.2", "mvlv_chi.3"]],
+  ["Kyoto burning", "Total Eclipse, episodes 1–2", ["mvlv_canon.301"]],
+  ["Yui's Takemikazuchi", "Total Eclipse, episode 5", ["mvlv_canon.5"]],
+  ["Yukon Base or the Argos pilots", "Total Eclipse, episodes 3–4", ["mvlv_canon.6", "mvlv_flavor.64", "mvlv_canon_news.2"]],
+  ["Supply base overrun", "Total Eclipse, episodes 11–13", ["mvlv_canon.7"]],
+  ["F-22A Raptor", "Total Eclipse, episode 17", ["mvlv_canon_news.3"]],
+  ["Terrorists taking the base", "Total Eclipse, episode 20", ["mvlv_canon_news.6"]],
+  ["The 666th's TSFs, or Irisdina", "Schwarzesmarken, episode 1", ["mvlv_canon.21", "mvlv_flavor.52"]],
+];
+
+let root = null, events = [], sprites = new Map(), loc = new Map(), skipped = [];
+let ticked = new Set(), focusKey = null, image = null, imageName = "", crops = {}, busy = false;
+
+/* ---------- files ---------- */
+async function dirAt(path, create) {
+  let d = root;
+  for (const p of path.split("/").filter(Boolean)) d = await d.getDirectoryHandle(p, {create: !!create});
+  return d;
+}
+async function fileAt(path, create) {
+  const i = path.lastIndexOf("/");
+  return (await dirAt(path.slice(0, i), create)).getFileHandle(path.slice(i + 1), {create: !!create});
+}
+async function readBytes(path) { return (await (await fileAt(path)).getFile()).arrayBuffer(); }
+// ignoreBOM keeps a leading byte order mark in the text, so saving puts it back unchanged.
+const decode = buf => new TextDecoder("utf-8", {fatal: true, ignoreBOM: true}).decode(buf);
+async function writeFile(path, data) {
+  const w = await (await fileAt(path, true)).createWritable();
+  try { await w.write(data); await w.close(); } catch (e) { try { await w.abort(); } catch {} throw e; }
+}
+async function* walk(dir, ext, base) {
+  for await (const [name, h] of dir.entries()) {
+    const p = base + "/" + name;
+    if (h.kind === "directory") yield* walk(h, ext, p);
+    else if (name.toLowerCase().endsWith(ext)) yield [p, h];
+  }
+}
+
+/* ---------- Paradox script ---------- */
+// Same length as the input, with comments and quoted text blanked, so offsets still match.
+function blank(t) {
+  return t.replace(/"[^"\n]*"|#[^\n]*/g, m => m[0] === "#" ? " ".repeat(m.length) : '"' + " ".repeat(m.length - 2) + '"');
+}
+function parseEvents(text) {
+  const b = blank(text), out = [];
+  const re = /[{}]|(?<![\w.])(country_event|news_event|state_event|unit_leader_event|operative_leader_event)\s*=\s*\{/g;
+  let depth = 0, m;
+  while ((m = re.exec(b))) {
+    if (m[0] === "}") { depth = Math.max(0, depth - 1); continue; }
+    if (m[0] === "{" || depth > 0) { depth++; continue; }
+    let i = re.lastIndex, d = 1;
+    const start = i;
+    while (i < b.length && d) { if (b[i] === "{") d++; else if (b[i] === "}") d--; i++; }
+    re.lastIndex = i;
+    // Keep only what sits directly in the event, not in its options and triggers.
+    let flat = "", dd = 0;
+    for (let k = start; k < i - 1; k++) {
+      if (b[k] === "}") dd--;
+      flat += dd > 0 && b[k] !== "\n" ? " " : b[k];
+      if (b[k] === "{") dd++;
+    }
+    const value = key => {
+      const x = new RegExp("(?<![\\w.])" + key + "\\s*=\\s*(\"[^\"]*\"|[^\\s{}#\"]+|\\{)").exec(flat);
+      if (!x) return null;
+      const at = start + x.index + x[0].length - x[1].length;
+      if (x[1] === "{") {
+        const inner = /text\s*=\s*"?([\w.\-]+)/.exec(text.slice(at, i));
+        return {at, end: at, block: true, v: inner ? inner[1] : ""};
+      }
+      return {at, end: at + x[1].length, v: text.slice(at, at + x[1].length).replace(/"/g, "")};
+    };
+    const id = value("id"), hidden = value("hidden");
+    if (!id || (hidden && hidden.v === "yes")) continue;
+    out.push({id: id.v, idEnd: id.end, news: m[1] === "news_event", title: value("title"), desc: value("desc"), pic: value("picture")});
+  }
+  const seen = {};
+  for (const e of out) { seen[e.id] = (seen[e.id] || 0) + 1; e.nth = seen[e.id]; }
+  return out;
+}
+const WAS = /^"?[ \t]*# was (\S+)/;
+function originalOf(text, e) {
+  if (!e.pic || e.pic.block) return null;
+  const m = WAS.exec(text.slice(e.pic.end));
+  return m && e.pic.v.startsWith("GFX_custom_") ? {name: m[1], end: e.pic.end + m[0].length} : null;
+}
+function setPicture(text, e, sprite) {
+  if (e.pic && e.pic.block) throw new Error(e.id + " picks its picture with a trigger, so it has to be edited by hand.");
+  if (!e.pic) {
+    const nl = text.includes("\r\n") ? "\r\n" : "\n";
+    return text.slice(0, e.idEnd) + nl + "\tpicture = " + sprite + " # was none" + nl + text.slice(e.idEnd);
+  }
+  if (originalOf(text, e)) return text.slice(0, e.pic.at) + sprite + text.slice(e.pic.end);
+  return text.slice(0, e.pic.at) + sprite + " # was " + e.pic.v + text.slice(e.pic.end);
+}
+function restorePicture(text, e) {
+  const o = originalOf(text, e);
+  if (!o) return text;
+  if (o.name !== "none") return text.slice(0, e.pic.at) + o.name + text.slice(o.end);
+  // The tool added this line itself, so take the whole line out again.
+  const before = text.slice(0, e.pic.at).replace(/\r?\n[ \t]*picture\s*=\s*$/, "");
+  return before + text.slice(o.end).replace(/^\r?\n/, "");
+}
+function parseSprites(text) {
+  const t = text.replace(/#[^\n]*/g, ""), out = [];
+  for (const m of t.matchAll(/spriteType\s*=\s*\{([^{}]*)\}/gi)) {
+    const n = /\bname\s*=\s*"?([^"\s]+)/i.exec(m[1]), f = /\btexturefile\s*=\s*"?([^"\n]+)/i.exec(m[1]), k = /noOfFrames\s*=\s*(\d+)/i.exec(m[1]);
+    if (n && f) out.push([n[1], {file: f[1].trim().replace(/[\\/]+/g, "/"), frames: k ? +k[1] : 1}]);
+  }
+  return out;
+}
+
+/* ---------- DDS ---------- */
+function encodeDDS(img) {
+  const {width: w, height: h, data} = img, buf = new ArrayBuffer(128 + w * h * 4), v = new DataView(buf);
+  const u = (o, x) => v.setUint32(o, x, true);
+  u(0, 0x20534444); u(4, 124); u(8, 0x100F); u(12, h); u(16, w); u(20, w * 4);
+  u(76, 32); u(80, 0x41); u(88, 32); u(92, 0xFF0000); u(96, 0xFF00); u(100, 0xFF); u(104, 0xFF000000); u(108, 0x1000);
+  const out = new Uint8Array(buf, 128);
+  for (let i = 0; i < data.length; i += 4) { out[i] = data[i + 2]; out[i + 1] = data[i + 1]; out[i + 2] = data[i]; out[i + 3] = 255; }
+  return buf;
+}
+function decodeDDS(buf) {
+  const v = new DataView(buf), u = o => v.getUint32(o, true), h = u(12), w = u(16), cc = u(84), bits = u(88);
+  const img = new ImageData(w, h), d = img.data, s = new Uint8Array(buf, 128);
+  if (!(u(80) & 4)) {
+    const n = bits / 8;
+    if (n !== 3 && n !== 4) throw new Error("format");
+    const swap = u(92) === 0xFF;
+    for (let i = 0, p = 0; i < w * h; i++, p += n) {
+      d[i * 4] = s[p + (swap ? 0 : 2)]; d[i * 4 + 1] = s[p + 1]; d[i * 4 + 2] = s[p + (swap ? 2 : 0)];
+      d[i * 4 + 3] = n === 4 && u(104) ? s[p + 3] : 255;
+    }
+    return img;
+  }
+  const dxt1 = cc === 0x31545844, dxt3 = cc === 0x33545844, dxt5 = cc === 0x35545844;
+  if (!dxt1 && !dxt3 && !dxt5) throw new Error("format");
+  const c565 = c => [(c >> 11) * 255 / 31, (c >> 5 & 63) * 255 / 63, (c & 31) * 255 / 31];
+  let p = 0;
+  for (let y = 0; y < h; y += 4) for (let x = 0; x < w; x += 4) {
+    const alpha = new Array(16).fill(255);
+    if (dxt3) for (let i = 0; i < 16; i++) alpha[i] = (s[p + (i >> 1)] >> (i & 1) * 4 & 15) * 17;
+    if (dxt5) {
+      const a0 = s[p], a1 = s[p + 1], t = [a0, a1];
+      if (a0 > a1) for (let i = 1; i < 7; i++) t.push(((7 - i) * a0 + i * a1) / 7);
+      else { for (let i = 1; i < 5; i++) t.push(((5 - i) * a0 + i * a1) / 5); t.push(0, 255); }
+      for (let i = 0; i < 16; i++) { const bit = i * 3, k = p + 2 + (bit >> 3); alpha[i] = t[(s[k] | (k + 1 < p + 8 ? s[k + 1] << 8 : 0)) >> (bit & 7) & 7]; }
+    }
+    if (!dxt1) p += 8;
+    const a = s[p] | s[p + 1] << 8, b = s[p + 2] | s[p + 3] << 8, A = c565(a), B = c565(b), mix = (f, g) => A.map((q, i) => q * f + B[i] * g);
+    const pal = a > b || !dxt1 ? [A, B, mix(2 / 3, 1 / 3), mix(1 / 3, 2 / 3)] : [A, B, mix(.5, .5), null];
+    for (let i = 0; i < 16; i++) {
+      const px = x + (i & 3), py = y + (i >> 2);
+      if (px >= w || py >= h) continue;
+      const c = pal[s[p + 4 + (i >> 2)] >> (i & 3) * 2 & 3], o = (py * w + px) * 4;
+      if (c) { d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = alpha[i]; }
+    }
+    p += 8;
+  }
+  return img;
+}
+
+/* ---------- load ---------- */
+async function loadMod() {
+  for (const need of ["events", "gfx", "interface", "localisation"]) {
+    try { await root.getDirectoryHandle(need); }
+    catch { throw new Error('"' + root.name + '" has no "' + need + '" folder inside, so it isn\'t the mod folder. Pick the MVLVEN folder itself.'); }
+  }
+  events = []; sprites = new Map(); loc = new Map(); skipped = [];
+  const locs = [];
+  for await (const [p, h] of walk(await dirAt("localisation"), "_l_english.yml", "localisation")) locs.push([p, h]);
+  // Files under a "replace" folder win in game, so read them last.
+  locs.sort((a, b) => /\/replace\//.test(a[0]) - /\/replace\//.test(b[0]) || (a[0] < b[0] ? -1 : 1));
+  for (const [, h] of locs) for (const m of (await (await h.getFile()).text()).matchAll(/^\s*([\w.\-]+):\d*[ \t]*"(.*)"/gm)) loc.set(m[1], m[2]);
+  for await (const [, h] of walk(await dirAt("interface"), ".gfx", "interface")) for (const [n, s] of parseSprites(await (await h.getFile()).text())) sprites.set(n, s);
+  const files = [];
+  for await (const [p, h] of walk(await dirAt("events"), ".txt", "events")) files.push([p, h]);
+  files.sort((a, b) => a[0] < b[0] ? -1 : 1);
+  for (const [p, h] of files) {
+    let text;
+    try { text = decode(await (await h.getFile()).arrayBuffer()); } catch { skipped.push(p); continue; }
+    for (const e of parseEvents(text)) {
+      const o = originalOf(text, e), clean = k => (k && loc.get(k.v) || "").replace(/§./g, "").replace(/\\n/g, "\n").replace(/\\"/g, '"');
+      events.push({key: p + "|" + e.id + "|" + e.nth, file: p, id: e.id, nth: e.nth, news: e.news, block: !!(e.pic && e.pic.block),
+        pic: e.pic ? e.pic.v : "", was: o && o.name, title: clean(e.title) || "(no title)", desc: clean(e.desc)});
+    }
+  }
+  const keys = new Set(events.map(e => e.key));
+  ticked = new Set([...ticked].filter(k => keys.has(k)));
+  if (!keys.has(focusKey)) focusKey = null;
+}
+
+/* ---------- screen ---------- */
+function visible() {
+  const q = $("q").value.trim().toLowerCase(), s = $("show").value, sc = $("scene").value;
+  const ids = sc && new Set(SCENES[sc][2]);
+  return events.filter(e => (!ids || ids.has(e.id)) && (s === "all" || (s === "mine" && e.was) || (s === "todo" && !e.was) || (s === "news" && e.news))
+    && (!q || (e.title + " " + e.id + " " + e.desc).toLowerCase().includes(q)));
+}
+function drawList() {
+  const v = visible(), f = document.createDocumentFragment();
+  for (const e of v) {
+    const li = document.createElement("li"), l = document.createElement("label"), c = document.createElement("input"), t = document.createElement("span"), s = document.createElement("small"), g = document.createElement("span");
+    c.type = "checkbox"; c.checked = ticked.has(e.key); l.className = c.checked ? "on" : "";
+    c.onchange = () => { c.checked ? ticked.add(e.key) : ticked.delete(e.key); l.className = c.checked ? "on" : ""; focusKey = c.checked ? e.key : [...ticked].pop() || null; say(""); drawRight(); };
+    t.textContent = e.title; s.textContent = e.id; t.append(s);
+    g.className = "tag" + (e.was ? " mine" : ""); g.textContent = (e.was ? "changed" : "") + (e.was && e.news ? ", " : "") + (e.news ? "news" : "");
+    l.append(c, t, g); li.append(l); f.append(li);
+  }
+  $("list").replaceChildren(f);
+  drawCount(v.length);
+}
+function drawCount(n) { $("n").textContent = (n ?? visible().length) + " shown, " + ticked.size + " ticked"; $("clear").disabled = !ticked.size; }
+const chosen = () => events.filter(e => ticked.has(e.key));
+const kinds = () => ["report", "news"].filter(k => chosen().some(e => e.news === (k === "news")));
+
+async function drawRight() {
+  drawCount();
+  const sel = chosen(), e = events.find(x => x.key === focusKey);
+  $("title").textContent = !sel.length ? "Tick one or more events" : sel.length === 1 ? sel[0].title : sel.length + " events ticked";
+  $("sub").textContent = !sel.length ? "They will all get the same picture." : sel.length === 1 ? sel[0].id + " in " + sel[0].file : "They will all get the same picture. Showing: " + (e ? e.title : "");
+  $("now").hidden = !e;
+  const sc = e && SCENES.findIndex(s => s[2].includes(e.id));
+  $("hint").hidden = !e || sc < 0;
+  if (e && sc >= 0) $("hint").textContent = "Suggested scene " + (sc + 1) + ": " + SCENES[sc][0] + ". " + SCENES[sc][1] + ".";
+  $("save").disabled = busy || !sel.length || !image; $("restore").disabled = busy || !sel.some(x => x.was);
+  drawCrops();
+  if (!e) return;
+  $("desc").textContent = e.desc;
+  const n = events.filter(x => x.pic === e.pic).length;
+  $("same").hidden = !e.pic || n < 2; $("same").textContent = "Tick all " + n + " events with this picture";
+  const cv = $("cur"), key = e.key;
+  let img = null, note = e.pic ? "Now: " + e.pic : "No picture yet";
+  const sp = sprites.get(e.pic);
+  if (sp) try {
+    const b = await readBytes(sp.file);
+    img = /\.dds$/i.test(sp.file) ? await createImageBitmap(decodeDDS(b)) : await createImageBitmap(new Blob([b]));
+  } catch { note += " (can't be previewed)"; } else if (e.pic) note += " (from the base game)";
+  if (key !== focusKey) return;
+  const w = img ? Math.floor(img.width / sp.frames) : 210;
+  cv.width = w; cv.height = img ? img.height : 60;
+  if (img) cv.getContext("2d").drawImage(img, 0, 0);
+  $("curName").textContent = note;
+}
+
+function fresh() { return {x: .5, y: .5, zoom: 1}; }
+function rect(k) {
+  const {w, h} = SIZES[k], c = crops[k], s = Math.min(image.width / w, image.height / h) / c.zoom, rw = w * s, rh = h * s;
+  const cl = (v, r, m) => Math.min(Math.max(v * m, r / 2), m - r / 2);
+  const cx = cl(c.x, rw, image.width), cy = cl(c.y, rh, image.height);
+  c.x = cx / image.width; c.y = cy / image.height;
+  return [cx - rw / 2, cy - rh / 2, rw, rh];
+}
+function render(k, scale) {
+  const {w, h} = SIZES[k], [sx, sy, sw, sh] = rect(k), W = w * scale, H = h * scale;
+  // Shrink in halves so thin lines in a large screenshot stay smooth.
+  let cw = Math.round(sw), ch = Math.round(sh), src = image, r = [sx, sy, sw, sh];
+  while (cw / 2 > W) {
+    cw = Math.round(cw / 2); ch = Math.round(ch / 2);
+    const t = new OffscreenCanvas(cw, ch), g = t.getContext("2d");
+    g.imageSmoothingQuality = "high"; g.drawImage(src, ...r, 0, 0, cw, ch); src = t; r = [0, 0, cw, ch];
+  }
+  const o = new OffscreenCanvas(W, H), g = o.getContext("2d");
+  g.fillStyle = "#000"; g.fillRect(0, 0, W, H); g.imageSmoothingQuality = "high"; g.drawImage(src, ...r, 0, 0, W, H);
+  return o;
+}
+function drawCrops() {
+  const ks = image ? kinds() : [];
+  if (image && !ks.length) ks.push("report");
+  const box = $("crops");
+  if (box.dataset.k === ks.join() && box._img === image) return;
+  box.dataset.k = ks.join(); box._img = image; box.replaceChildren();
+  for (const k of ks) {
+    crops[k] ||= fresh();
+    const {w, h, label} = SIZES[k], d = document.createElement("div"); d.className = "crop";
+    d.innerHTML = '<h3></h3><div class="row"><div><canvas class="edit"></canvas><label>Zoom <input type="range" min="1" max="6" step="0.01"></label></div><div><canvas class="real"></canvas><div class="dim">Actual size</div></div></div><p class="warn" hidden>Zoomed in past the screenshot\'s detail, so this will look soft.</p>';
+    d.querySelector("h3").textContent = label + ": drag to move, scroll to zoom";
+    const ed = d.querySelector(".edit"), re = d.querySelector(".real"), z = d.querySelector("input"), c = crops[k];
+    ed.width = w * 2; ed.height = h * 2; re.width = w; re.height = h; z.value = c.zoom;
+    const paint = () => {
+      ed.getContext("2d").drawImage(render(k, 2), 0, 0); re.getContext("2d").drawImage(render(k, 1), 0, 0);
+      d.querySelector(".warn").hidden = rect(k)[2] >= w;
+    };
+    z.oninput = () => { c.zoom = +z.value; paint(); };
+    ed.addEventListener("wheel", ev => { ev.preventDefault(); c.zoom = Math.min(6, Math.max(1, c.zoom * Math.exp(-ev.deltaY / 600))); z.value = c.zoom; paint(); }, {passive: false});
+    let from = null;
+    ed.onpointerdown = ev => { from = [ev.clientX, ev.clientY]; ed.setPointerCapture(ev.pointerId); };
+    ed.onpointermove = ev => {
+      if (!from) return;
+      const r = rect(k), s = r[2] / ed.clientWidth;
+      c.x -= (ev.clientX - from[0]) * s / image.width; c.y -= (ev.clientY - from[1]) * s / image.height;
+      from = [ev.clientX, ev.clientY]; paint();
+    };
+    ed.onpointerup = ed.onpointercancel = () => from = null;
+    paint(); box.append(d);
+  }
+}
+function say(t, cls) { $("msg").textContent = t; $("msg").className = cls || ""; }
+
+async function useImage(file) {
+  if (!file || busy) return;
+  let bmp;
+  try { bmp = await createImageBitmap(file); } catch { say("That file isn't a picture this browser can open. Try a PNG or JPG.", "err"); return; }
+  image = bmp; imageName = file.name || "pasted"; crops = {};
+  const m = /^0*(\d{1,2})[a-z]?\.\w+$/i.exec(imageName), s = m && SCENES[m[1] - 1];
+  say("");
+  if (s && !ticked.size) { pickScene(m[1] - 1); say("Matched the file name to scene " + m[1] + "."); return; }
+  drawRight();
+}
+function pickScene(i) {
+  $("scene").value = i; $("q").value = ""; $("show").value = "all";
+  ticked = new Set(events.filter(e => SCENES[i][2].includes(e.id)).map(e => e.key));
+  focusKey = [...ticked][0] || null; drawList(); drawRight();
+}
+
+/* ---------- save ---------- */
+async function editEvents(sel, fn) {
+  const byFile = new Map();
+  for (const e of sel) byFile.set(e.file, [...(byFile.get(e.file) || []), e]);
+  const edits = [];
+  // Work out every edit first, from the files as they are now, so a problem stops the save before anything changes.
+  for (const [file, list] of byFile) {
+    const old = decode(await readBytes(file));
+    let text = old;
+    const found = parseEvents(text).filter(p => list.some(e => e.id === p.id && e.nth === p.nth));
+    if (found.length !== list.length) throw new Error(file + " changed since the folder was opened. Open the folder again and retry.");
+    for (const p of found.reverse()) text = fn(text, p);
+    if (text !== old) edits.push([file, text]);
+  }
+  return edits;
+}
+async function readCustom() {
+  try { return parseSprites(decode(await readBytes(GFX_FILE))); } catch (e) { if (e.name === "NotFoundError") return []; throw e; }
+}
+function customText(list) {
+  return "# Written by tools/event_pictures/event_picture_tool.html\nspriteTypes = {\n" +
+    list.map(([n, s]) => '\tspriteType = {\n\t\tname = "' + n + '"\n\t\ttexturefile = "' + s.file + '"\n\t}\n').join("") + "}\n";
+}
+// Remove pictures this tool made that no event uses any more.
+async function tidy() {
+  if (skipped.length) return;
+  const used = new Set(events.map(e => e.pic)), all = await readCustom(), gone = all.filter(([n]) => !used.has(n));
+  if (!gone.length) return;
+  await writeFile(GFX_FILE, customText(all.filter(([n]) => used.has(n))));
+  for (const [n, s] of gone) {
+    sprites.delete(n);
+    if (s.file.startsWith(PIC_DIR + "/")) try { await (await dirAt(PIC_DIR)).removeEntry(s.file.split("/").pop()); } catch {}
+  }
+}
+async function run(work) {
+  if (busy) return;
+  busy = true; $("save").disabled = $("restore").disabled = true; say("Saving…");
+  let done, cls = "ok";
+  try { done = await work(); await loadMod(); await tidy(); }
+  catch (e) {
+    cls = "err";
+    done = e.name === "NotAllowedError" ? "The browser wasn't allowed to save. Open the folder again and choose to allow changes." :
+      e.name === "NoModificationAllowedError" ? "A file is in use. Close the game or editor that has it open, then try again." : "Not finished: " + e.message;
+    try { await loadMod(); } catch {}
+  }
+  busy = false; drawList(); await drawRight(); say(done, cls);
+}
+const plural = n => n + (n === 1 ? " event" : " events");
+$("save").onclick = () => run(async () => {
+  const sel = chosen(), custom = await readCustom(), names = {}, stem = (imageName.replace(/\.\w+$/, "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "") || "picture").slice(0, 40);
+  const taken = new Set([...sprites.keys(), ...custom.map(c => c[0])].map(n => n.toLowerCase()));
+  for (const k of kinds()) {
+    let n = 1, name;
+    do name = "custom_" + stem + (k === "news" ? "_news" : "") + "_" + n++; while (taken.has("gfx_" + name));
+    names[k] = name;
+  }
+  const edits = await editEvents(sel, (t, p) => setPicture(t, p, "GFX_" + names[p.news ? "news" : "report"]));
+  // Pictures first, events last, so an event never points at a picture that isn't there.
+  for (const k in names) {
+    const {w, h} = SIZES[k], file = PIC_DIR + "/" + names[k] + ".dds";
+    await writeFile(file, encodeDDS(render(k, 1).getContext("2d").getImageData(0, 0, w, h)));
+    custom.push(["GFX_" + names[k], {file}]);
+  }
+  await writeFile(GFX_FILE, customText(custom));
+  for (const [f, t] of edits) await writeFile(f, t);
+  return "Saved to " + plural(sel.length) + ". Restart the game to see it.";
+});
+$("restore").onclick = () => run(async () => {
+  const sel = chosen().filter(e => e.was);
+  for (const [f, t] of await editEvents(sel, restorePicture)) await writeFile(f, t);
+  return "Restored the original picture on " + plural(sel.length) + ".";
+});
+
+/* ---------- folder ---------- */
+function db(mode, fn) {
+  return new Promise((ok, no) => {
+    const r = indexedDB.open("mvlven-event-pictures", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("s"); r.onerror = () => no(r.error);
+    r.onsuccess = () => { const q = fn(r.result.transaction("s", mode).objectStore("s")); q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); };
+  });
+}
+async function openFolder(h) {
+  $("startMsg").className = ""; $("startMsg").textContent = "Reading the mod…";
+  try {
+    root = h; ticked.clear(); await loadMod();
+    if (!events.length) throw new Error("No events were found in that folder.");
+  } catch (e) { $("app").hidden = true; $("start").hidden = false; $("startMsg").className = "err"; $("startMsg").textContent = e.message; return; }
+  db("readwrite", s => s.put(h, "dir")).catch(() => {});
+  $("start").hidden = true; $("app").hidden = false; $("reopen").hidden = false; $("folder").textContent = h.name + ", " + plural(events.length);
+  drawList(); drawRight();
+  say(skipped.length ? "Skipped, because the text isn't valid UTF-8: " + skipped.join(", ") : "", "err");
+}
+async function pick() {
+  try { await openFolder(await showDirectoryPicker({id: "mvlven", mode: "readwrite"})); }
+  catch (e) { if (e.name !== "AbortError") { $("startMsg").className = "err"; $("startMsg").textContent = e.message; } }
+}
+$("open").onclick = $("reopen").onclick = () => { if (!busy) pick(); };
+SCENES.forEach((s, i) => $("scene").add(new Option((i + 1) + ". " + s[0], i)));
+$("scene").onchange = () => $("scene").value === "" ? drawList() : (say(""), pickScene(+$("scene").value));
+$("q").oninput = $("show").onchange = drawList;
+$("clear").onclick = () => { ticked.clear(); focusKey = null; $("scene").value = ""; drawList(); drawRight(); };
+$("same").onclick = () => {
+  const e = events.find(x => x.key === focusKey);
+  $("scene").value = ""; for (const x of events) if (x.pic === e.pic) ticked.add(x.key);
+  drawList(); drawRight();
+};
+$("browse").onclick = () => $("file").click();
+$("file").onchange = () => { useImage($("file").files[0]); $("file").value = ""; };
+addEventListener("paste", e => { const f = [...e.clipboardData.files].find(x => x.type.startsWith("image/")); if (f && root) useImage(f); });
+addEventListener("dragover", e => { e.preventDefault(); $("drop").classList.add("over"); });
+addEventListener("dragleave", e => { if (!e.relatedTarget) $("drop").classList.remove("over"); });
+addEventListener("drop", e => { e.preventDefault(); $("drop").classList.remove("over"); if (root) useImage(e.dataTransfer.files[0]); });
+if (!window.showDirectoryPicker) {
+  $("open").disabled = true; $("startMsg").className = "err"; $("startMsg").textContent = "This browser can't save to a folder. Open this page in Chrome or Edge.";
+} else db("readonly", s => s.get("dir")).then(h => {
+  if (!h) return;
+  $("last").hidden = false; $("last").textContent = "Open " + h.name + " again";
+  $("last").onclick = async () => { if (await h.requestPermission({mode: "readwrite"}) === "granted") openFolder(h); };
+}).catch(() => {});
+</script>
+</body>
+</html>
